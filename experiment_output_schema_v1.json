@@ -1,0 +1,16 @@
+{
+  "case_id": "string",
+  "items": [
+    {
+      "factor": "string",
+      "item_type": "contextual_factor | causal_mechanism | institutional_practice | intersection | other",
+      "description": "string",
+      "causal_pathway": "string",
+      "contextual_relevance": "string",
+      "gc36_paragraphs": [
+        "string"
+      ],
+      "added_beyond_legal_text": "string"
+    }
+  ]
+}

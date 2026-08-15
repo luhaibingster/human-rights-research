@@ -1,0 +1,10 @@
+LLM Human Rights Analysis Summary
+===============================
+Runs analyzed: 30
+Cases: 2
+Providers: 3
+Runs per condition: 5
+
+Unique concepts:
+- unique factors: 247
+- factor mentions: 284

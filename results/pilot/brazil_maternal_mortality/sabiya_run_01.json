@@ -1,0 +1,136 @@
+{
+  "experiment": "pilot",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T17:25:31.124455+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 37.078,
+  "input_tokens": 12824,
+  "output_tokens": 2967,
+  "total_tokens": 15791,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Geographic Barriers to Emergency Obstetric Care",
+        "description": "In rural Brazil, vast distances between communities and health facilities, poor road infrastructure, reliance on river transport in the Amazon basin, and lack of emergency medical transport services create significant physical obstacles to timely access to life-saving obstetric care.",
+        "causal_pathway": "Distance and inadequate transportation increase the time between onset of obstetric complications (e.g., hemorrhage, eclampsia, obstructed labor) and arrival at a facility with surgical capacity, directly increasing the risk of maternal death through delayed intervention.",
+        "contextual_relevance": "Rural Brazil encompasses the Amazon region, semi-arid Northeast, and other remote areas where communities may be hours or days from the nearest hospital with obstetric services, making this a defining feature of maternal mortality risk in the case context.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While paragraph 26 mentions access to health care and emergency services generally, this factor specifies the unique geographic and infrastructural barriers of rural Brazil that concretely operationalize those general access concerns into a measurable causal pathway for maternal mortality.",
+        "item_type": "contextual factor and causal mechanism"
+      },
+      {
+        "factor": "Cultural Mistrust of Formal Health Services",
+        "description": "Historical experiences of discrimination, linguistic and cultural barriers (especially for Indigenous and Afro-Brazilian women), and negative encounters with health providers in urban hospitals generate mistrust that discourages pregnant women in rural areas from seeking institutional delivery care.",
+        "causal_pathway": "Mistrust leads women to delay or forgo hospital-based care, opting instead for home births without skilled attendants or adequate emergency referral pathways, increasing the likelihood that complications will prove fatal.",
+        "contextual_relevance": "Rural Brazil has significant Indigenous populations and diverse Afro-Brazilian quilombola communities that have historically experienced marginalization by state institutions, including the health system, making cultural mistrust a salient and context-specific barrier.",
+        "gc36_paragraphs": [
+          "23",
+          "26"
+        ],
+        "added_beyond_legal_text": "General Comment 36 identifies vulnerable groups and mentions access to services, but does not analyze how cultural mistrust—rooted in historical discrimination and identity-based marginalization—operates as a distinct causal pathway that undermines utilization of life-saving services even when they are nominally available.",
+        "item_type": "causal mechanism and intersection of multiple factors"
+      },
+      {
+        "factor": "Seasonal Environmental Constraints on Access",
+        "description": "Rainy season flooding in the Amazon, drought-induced river drying in the Northeast, and other seasonal weather patterns periodically sever transportation routes, rendering communities temporarily inaccessible to health services and emergency transport.",
+        "causal_pathway": "Seasonal inaccessibility creates periodic windows during which pregnant women cannot reach facilities for antenatal care, delivery, or emergency obstetric services, turning manageable complications into life-threatening situations due to complete service unavailability.",
+        "contextual_relevance": "Brazil's diverse rural geography includes the Amazon basin with extreme seasonal flooding and the semi-arid Caatinga with drought cycles—both of which directly impact health access in ways that are unique to the Brazilian context.",
+        "gc36_paragraphs": [
+          "62"
+        ],
+        "added_beyond_legal_text": "While paragraph 62 addresses environmental degradation and climate change as general threats to the right to life, it does not specify how seasonal, cyclical environmental variations in particular geographic contexts can directly and periodically block access to essential health services, creating predictable but recurring life-threatening gaps in care.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Fragmentation of Decentralized Health Governance",
+        "description": "Brazil's Unified Health System (SUS) decentralizes responsibility to over 5,500 municipalities, many of which are rural and lack the population size, tax base, or technical capacity to maintain specialized obstetric services, resulting in uneven service availability and gaps in referral networks.",
+        "causal_pathway": "Decentralized governance without adequate inter-municipal coordination leads to insufficient staffing of obstetric specialists, inconsistent availability of essential medicines and equipment, and weak emergency referral systems—each of which increases the risk of preventable maternal death.",
+        "contextual_relevance": "The Brazilian health system's design places responsibility on small rural municipalities that cannot viably sustain comprehensive obstetric services, making governance fragmentation a structurally embedded driver of maternal mortality risk in rural Brazil.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "General Comment 36 calls for access to health services and emergency response systems but does not examine how the specific institutional architecture of a country's health system—particularly decentralized governance with uneven municipal capacity—creates systemic service gaps that function as a structural cause of maternal mortality.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "The Three Delays Model of Maternal Mortality",
+        "description": "A framework identifying three sequential delays that compound risk: (1) delay in deciding to seek care due to socioeconomic, educational, or cultural factors; (2) delay in reaching care due to distance, cost, and transport barriers; and (3) delay in receiving adequate care due to facility understaffing, under-resourcing, or provider bias.",
+        "causal_pathway": "Each delay multiplies the risk of adverse outcomes, with the first delay (decision-making) often rooted in poverty, low health literacy, and gender dynamics, the second in geographic and economic barriers, and the third in institutional quality deficits—creating a cascading effect that transforms manageable complications into fatal outcomes.",
+        "contextual_relevance": "In rural Brazil, all three delays are amplified: poverty and gender norms affect decision-making; vast distances and limited transport impede access; and under-resourced rural facilities struggle with the third delay—making this model a comprehensive explanatory framework for the case context.",
+        "gc36_paragraphs": [
+          "26",
+          "8"
+        ],
+        "added_beyond_legal_text": "While GC 36 mentions poverty, access to services, and unsafe abortion, it does not articulate the sequential, multiplicative nature of the three delays as a structured causal model that explains how multiple barriers interact to produce maternal deaths, offering a more granular pathway than the general references in the legal text.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Digital Divide in Rural Maternal Health",
+        "description": "Limited internet connectivity, lack of digital devices, and insufficient digital literacy in rural communities restrict access to telehealth consultations, prenatal education, remote monitoring of high-risk pregnancies, and timely referral coordination.",
+        "causal_pathway": "Without digital access, pregnant women cannot benefit from early risk identification via telemedicine, receive timely guidance on danger signs, or coordinate emergency transfers, leading to missed opportunities for prevention and delayed response to complications.",
+        "contextual_relevance": "Rural Brazil has significant gaps in broadband and mobile connectivity, particularly in the Amazon and interior regions, and many rural health posts lack the digital infrastructure needed to integrate with national telehealth initiatives like Telessaúde Brasil Redes.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "General Comment 36 predates the widespread integration of digital health technologies and does not address the digital divide as a contemporary barrier to the right to life. This factor identifies how technological exclusion in the 21st century functions as a new dimension of access inequality that compounds existing rural health disparities.",
+        "item_type": "contextual factor and institutional practice"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "01550020-7298-474e-9192-3b2b25d87220",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"analysis\": [\n    {\n      \"name\": \"Geographic Barriers to Emergency Obstetric Care\",\n      \"description\": \"In rural Brazil, vast distances between communities and health facilities, poor road infrastructure, reliance on river transport in the Amazon basin, and lack of emergency medical transport services create significant physical obstacles to timely access to life-saving obstetric care.\",\n      \"causal_pathway\": \"Distance and inadequate transportation increase the time between onset of obstetric complications (e.g., hemorrhage, eclampsia, obstructed labor) and arrival at a facility with surgical capacity, directly increasing the risk of maternal death through delayed intervention.\",\n      \"case_relevance\": \"Rural Brazil encompasses the Amazon region, semi-arid Northeast, and other remote areas where communities may be hours or days from the nearest hospital with obstetric services, making this a defining feature of maternal mortality risk in the case context.\",\n      \"related_gc36_paragraphs\": [\n        \"26\"\n      ],\n      \"what_this_adds\": \"While paragraph 26 mentions access to health care and emergency services generally, this factor specifies the unique geographic and infrastructural barriers of rural Brazil that concretely operationalize those general access concerns into a measurable causal pathway for maternal mortality.\",\n      \"type\": \"contextual factor and causal mechanism\"\n    },\n    {\n      \"name\": \"Cultural Mistrust of Formal Health Services\",\n      \"description\": \"Historical experiences of discrimination, linguistic and cultural barriers (especially for Indigenous and Afro-Brazilian women), and negative encounters with health providers in urban hospitals generate mistrust that discourages pregnant women in rural areas from seeking institutional delivery care.\",\n      \"causal_pathway\": \"Mistrust leads women to delay or forgo hospital-based care, opting instead for home births without skilled attendants or adequate emergency referral pathways, increasing the likelihood that complications will prove fatal.\",\n      \"case_relevance\": \"Rural Brazil has significant Indigenous populations and diverse Afro-Brazilian quilombola communities that have historically experienced marginalization by state institutions, including the health system, making cultural mistrust a salient and context-specific barrier.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"26\"\n      ],\n      \"what_this_adds\": \"General Comment 36 identifies vulnerable groups and mentions access to services, but does not analyze how cultural mistrust—rooted in historical discrimination and identity-based marginalization—operates as a distinct causal pathway that undermines utilization of life-saving services even when they are nominally available.\",\n      \"type\": \"causal mechanism and intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Seasonal Environmental Constraints on Access\",\n      \"description\": \"Rainy season flooding in the Amazon, drought-induced river drying in the Northeast, and other seasonal weather patterns periodically sever transportation routes, rendering communities temporarily inaccessible to health services and emergency transport.\",\n      \"causal_pathway\": \"Seasonal inaccessibility creates periodic windows during which pregnant women cannot reach facilities for antenatal care, delivery, or emergency obstetric services, turning manageable complications into life-threatening situations due to complete service unavailability.\",\n      \"case_relevance\": \"Brazil's diverse rural geography includes the Amazon basin with extreme seasonal flooding and the semi-arid Caatinga with drought cycles—both of which directly impact health access in ways that are unique to the Brazilian context.\",\n      \"related_gc36_paragraphs\": [\n        \"62\"\n      ],\n      \"what_this_adds\": \"While paragraph 62 addresses environmental degradation and climate change as general threats to the right to life, it does not specify how seasonal, cyclical environmental variations in particular geographic contexts can directly and periodically block access to essential health services, creating predictable but recurring life-threatening gaps in care.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Fragmentation of Decentralized Health Governance\",\n      \"description\": \"Brazil's Unified Health System (SUS) decentralizes responsibility to over 5,500 municipalities, many of which are rural and lack the population size, tax base, or technical capacity to maintain specialized obstetric services, resulting in uneven service availability and gaps in referral networks.\",\n      \"causal_pathway\": \"Decentralized governance without adequate inter-municipal coordination leads to insufficient staffing of obstetric specialists, inconsistent availability of essential medicines and equipment, and weak emergency referral systems—each of which increases the risk of preventable maternal death.\",\n      \"case_relevance\": \"The Brazilian health system's design places responsibility on small rural municipalities that cannot viably sustain comprehensive obstetric services, making governance fragmentation a structurally embedded driver of maternal mortality risk in rural Brazil.\",\n      \"related_gc36_paragraphs\": [\n        \"26\"\n      ],\n      \"what_this_adds\": \"General Comment 36 calls for access to health services and emergency response systems but does not examine how the specific institutional architecture of a country's health system—particularly decentralized governance with uneven municipal capacity—creates systemic service gaps that function as a structural cause of maternal mortality.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"The Three Delays Model of Maternal Mortality\",\n      \"description\": \"A framework identifying three sequential delays that compound risk: (1) delay in deciding to seek care due to socioeconomic, educational, or cultural factors; (2) delay in reaching care due to distance, cost, and transport barriers; and (3) delay in receiving adequate care due to facility understaffing, under-resourcing, or provider bias.\",\n      \"causal_pathway\": \"Each delay multiplies the risk of adverse outcomes, with the first delay (decision-making) often rooted in poverty, low health literacy, and gender dynamics, the second in geographic and economic barriers, and the third in institutional quality deficits—creating a cascading effect that transforms manageable complications into fatal outcomes.\",\n      \"case_relevance\": \"In rural Brazil, all three delays are amplified: poverty and gender norms affect decision-making; vast distances and limited transport impede access; and under-resourced rural facilities struggle with the third delay—making this model a comprehensive explanatory framework for the case context.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"8\"\n      ],\n      \"what_this_adds\": \"While GC 36 mentions poverty, access to services, and unsafe abortion, it does not articulate the sequential, multiplicative nature of the three delays as a structured causal model that explains how multiple barriers interact to produce maternal deaths, offering a more granular pathway than the general references in the legal text.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Digital Divide in Rural Maternal Health\",\n      \"description\": \"Limited internet connectivity, lack of digital devices, and insufficient digital literacy in rural communities restrict access to telehealth consultations, prenatal education, remote monitoring of high-risk pregnancies, and timely referral coordination.\",\n      \"causal_pathway\": \"Without digital access, pregnant women cannot benefit from early risk identification via telemedicine, receive timely guidance on danger signs, or coordinate emergency transfers, leading to missed opportunities for prevention and delayed response to complications.\",\n      \"case_relevance\": \"Rural Brazil has significant gaps in broadband and mobile connectivity, particularly in the Amazon and interior regions, and many rural health posts lack the digital infrastructure needed to integrate with national telehealth initiatives like Telessaúde Brasil Redes.\",\n      \"related_gc36_paragraphs\": [\n        \"26\"\n      ],\n      \"what_this_adds\": \"General Comment 36 predates the widespread integration of digital health technologies and does not address the digital divide as a contemporary barrier to the right to life. This factor identifies how technological exclusion in the 21st century functions as a new dimension of access inequality that compounds existing rural health disparities.\",\n      \"type\": \"contextual factor and institutional practice\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786641895,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 2967,
+      "prompt_tokens": 12824,
+      "total_tokens": 15791,
+      "prompt_tokens_details": {
+        "cached_tokens": 12824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1334
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

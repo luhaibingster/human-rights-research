@@ -1,0 +1,284 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "chatgpt",
+  "model_id": "gpt-5.4-2026-03-05",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 5,
+  "timestamp_utc": "2026-08-13T18:12:19.337646+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 50.537,
+  "input_tokens": 12736,
+  "output_tokens": 3491,
+  "total_tokens": 16227,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Informal subcontracting chains",
+        "description": "Hazardous child labor may occur through layered subcontracting, home-based production, labor intermediaries, and small unregistered workshops that sit outside visible formal employment structures.",
+        "causal_pathway": "When production is fragmented across informal units, safety rules, inspections, and employer accountability may become diffuse or evaded. This can increase exposure to lethal machinery, toxic substances, fire, building collapse, and delayed rescue or medical response, thereby heightening risks of premature death.",
+        "contextual_relevance": "In the Indian context, child labor is often associated in public discourse with informal sectors such as workshops, household production, waste picking, mining-related tasks, and small manufacturing, where legal protections may be harder to enforce in practice.",
+        "gc36_paragraphs": [
+          18,
+          19,
+          21,
+          22,
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers to private entities, industrial accidents, and legal frameworks in general terms, but does not specifically identify fragmented informal supply chains and subcontracting opacity as a pathway that can undermine life-protective regulation for children in hazardous labor.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Debt-linked family labor pressure",
+        "description": "Children may be pushed into hazardous work because households face debt, advance payments, tied labor arrangements, or chronic income shocks that make refusal economically difficult.",
+        "causal_pathway": "Debt pressure can keep children in dangerous workplaces for long hours, discourage exit after injury, and make families tolerate severe risks in exchange for immediate cash or debt reduction. This can intensify exposure to fatal accidents, exhaustion, untreated illness, and coercive confinement.",
+        "contextual_relevance": "In parts of India, household indebtedness, informal credit dependence, and labor advances are widely recognized contextual features that can shape child labor patterns, especially among poor and socially marginalized families.",
+        "gc36_paragraphs": [
+          21,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts mention poverty and private harms broadly, but do not specify debt bondage-like economic compulsion within families as a concrete mechanism linking socioeconomic precarity to life-threatening child labor.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Caste and social hierarchy sorting into dangerous work",
+        "description": "Children from historically stigmatized or subordinated communities may be channeled disproportionately into the dirtiest, most dangerous, and least protected forms of labor.",
+        "causal_pathway": "Social hierarchy can shape who is recruited for hazardous tasks, whose injuries are ignored, and whose deaths attract less institutional response. This may increase both exposure to lethal conditions and the likelihood of impunity after serious harm.",
+        "contextual_relevance": "In India, caste and related status hierarchies are important contextual features that may structure labor segmentation, social tolerance of exploitation, and unequal access to protection.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions discrimination, minorities, and caste only at a high level. This item adds the more specific pathway by which caste-based occupational sorting may place children into life-threatening labor niches and weaken protective response.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Seasonal migration and loss of protective networks",
+        "description": "Children may enter hazardous labor when families migrate seasonally or circularly for work, leaving them outside stable schooling, community oversight, and local identity-based entitlements.",
+        "causal_pathway": "Migration can sever access to familiar adults, local complaint channels, health services, and documentation. This may make children easier to conceal, harder to inspect, and less likely to receive timely treatment or rescue when facing dangerous work conditions.",
+        "contextual_relevance": "Internal migration is a major feature of labor markets in India and may affect children accompanying migrant families or moving through labor contractors into unfamiliar worksites.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          31,
+          60,
+          61
+        ],
+        "added_beyond_legal_text": "The texts mention migrants and vulnerable children, but do not sufficiently specify internal seasonal migration as a mechanism that strips children of local protection and increases life-threatening labor exposure.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "School exclusion as a mortality pathway",
+        "description": "Hazardous child labor may be linked to weak school retention, poor school quality, language barriers, hidden costs of attendance, or the perceived irrelevance of schooling to household survival.",
+        "causal_pathway": "When children are excluded from school, they spend more time in dangerous workplaces and lose a major protective institution that can detect abuse, malnutrition, injury, trafficking, and disappearance. School absence can therefore indirectly increase risk of fatal exploitation and untreated harm.",
+        "contextual_relevance": "In India, school participation varies across region, gender, caste, migration status, and poverty level, making educational exclusion a salient background condition for hazardous child labor.",
+        "gc36_paragraphs": [
+          26,
+          60,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers to education in broad strategic terms, but does not identify school exclusion itself as a concrete institutional pathway through which children become exposed to life-threatening labor and disappear from protective oversight.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Gendered invisibility of girls' hazardous work",
+        "description": "Girls may perform hazardous labor in domestic service, home-based production, agriculture, or mixed care-work settings that are less visible than factory-based labor and may be normalized as household contribution.",
+        "causal_pathway": "Because such work is hidden in homes or dispersed settings, inspection and rescue may be less likely. Girls may face combined risks of toxic exposure, overwork, sexual violence, restricted mobility, and delayed medical care, any of which can become life-threatening.",
+        "contextual_relevance": "In India, girls' labor is often undercounted because it overlaps with domestic duties and informal production, making their exposure to hazardous conditions harder to detect.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts mention gender-based violence and discrimination, but do not sufficiently specify the hidden character of girls' labor as a reason why life-threatening hazards may evade regulation and public recognition.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Occupational toxic exposure in small-scale industries",
+        "description": "Children in sectors such as fireworks, metalwork, tanning, dyeing, battery recycling, stone cutting, brick kilns, or e-waste handling may encounter concentrated toxins, dust, fumes, and explosive materials.",
+        "causal_pathway": "Repeated inhalation, skin absorption, or acute exposure can cause poisoning, respiratory failure, burns, cancers, neurological damage, or fatal accidents. Children are physiologically more vulnerable because their bodies are still developing and they may absorb toxins differently from adults.",
+        "contextual_relevance": "Publicly known hazardous child labor concerns in India often involve precisely these kinds of small-scale or informal industrial settings with severe safety deficits.",
+        "gc36_paragraphs": [
+          21,
+          24,
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions industrial accidents and life-threatening diseases generally, but does not specify child-specific occupational toxicology and the heightened lethality of exposure in common hazardous labor sectors.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Heat stress and climate-amplified labor danger",
+        "description": "Outdoor and poorly ventilated indoor labor may expose children to extreme heat, dehydration, and climate-related stress, especially in agriculture, kilns, construction, and workshops without cooling.",
+        "causal_pathway": "Heat can cause collapse, kidney injury, cardiovascular stress, impaired judgment around machinery, and cumulative physical deterioration. Climate-amplified temperatures can also lengthen dangerous seasons and make already unsafe work newly lethal.",
+        "contextual_relevance": "Many regions of India experience intense heat, and child labor often occurs in settings with little shade, water, rest, or protective equipment.",
+        "gc36_paragraphs": [
+          26,
+          62
+        ],
+        "added_beyond_legal_text": "Although General Comment No. 36 mentions climate change and environmental degradation broadly, it does not specify occupational heat stress affecting working children as a direct pathway from environmental conditions to right-to-life harm.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Malnutrition-workload interaction",
+        "description": "Children entering hazardous labor may already be undernourished or anemic, reducing their physical resilience in dangerous environments.",
+        "causal_pathway": "Malnutrition can weaken immunity, concentration, muscle strength, and recovery from injury. Combined with long hours, toxic exposure, and heavy loads, it can increase susceptibility to fatal infection, collapse, accidents, and untreated chronic damage.",
+        "contextual_relevance": "Child undernutrition remains a salient contextual concern in India, making the interaction between pre-existing deprivation and hazardous labor especially important.",
+        "gc36_paragraphs": [
+          26,
+          60,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts mention hunger and malnutrition in general, but do not spell out how pre-existing child malnutrition can magnify the lethality of hazardous labor conditions.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Employer control over movement and communication",
+        "description": "Some children in hazardous labor may be subject to surveillance, confinement, document withholding, restricted phone access, or dependence on supervisors for transport and contact with family.",
+        "causal_pathway": "Restricted movement and communication can delay escape from fires, violence, or collapsing structures; prevent reporting of threats; and obstruct emergency treatment after injury. It can also make disappearances and deaths easier to conceal.",
+        "contextual_relevance": "This is relevant where children work in workshops, domestic settings, labor camps, or contractor-controlled sites in which adults exercise strong day-to-day control over them.",
+        "gc36_paragraphs": [
+          21,
+          25,
+          27,
+          57,
+          58
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 addresses detention and disappearance, but does not sufficiently specify quasi-custodial labor control by private employers as a life-threatening condition for working children outside formal detention settings.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Normalization of child risk in family economies",
+        "description": "Hazardous child labor may be socially tolerated when framed as apprenticeship, family duty, skill transmission, or necessary contribution to household survival.",
+        "causal_pathway": "Normalization can reduce reporting, weaken political urgency, and make adults underestimate lethal hazards. As a result, dangerous practices may persist without intervention until severe injury or death occurs.",
+        "contextual_relevance": "In parts of India, child work may be culturally distinguished from exploitation, especially where family-based or caste-linked occupations are longstanding.",
+        "gc36_paragraphs": [
+          20,
+          21,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts discuss violence and harmful practices broadly, but do not identify social normalization of hazardous child work as a mechanism that suppresses recognition of life-threatening danger.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Weak birth registration and age ambiguity",
+        "description": "Children without reliable proof of age may be misclassified as older adolescents or adults, especially in informal labor settings.",
+        "causal_pathway": "Age ambiguity can undermine access to child-specific protections, inspections, rescue procedures, and medical triage. It may allow employers and officials to deny vulnerability and leave children in conditions carrying serious risk of death.",
+        "contextual_relevance": "Documentation gaps and inconsistent age proof can be significant in poor, migrant, or marginalized communities in India.",
+        "gc36_paragraphs": [
+          19,
+          23,
+          60,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 protects children generally, but does not specify deficient civil registration and age-proof systems as an administrative pathway that can expose children to hazardous labor and associated mortality risks.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Inspection evasion through bribery or prior warning",
+        "description": "Worksites using child labor may avoid accountability through corrupt practices, informal payments, political protection, or advance notice of inspections.",
+        "causal_pathway": "If inspections are predictable or compromised, employers may temporarily hide children, falsify records, or avoid correcting lethal hazards. This permits dangerous conditions to continue and weakens deterrence after serious incidents.",
+        "contextual_relevance": "Enforcement capacity and corruption risks are recurrent concerns in large, decentralized labor regulation environments such as India's.",
+        "gc36_paragraphs": [
+          19,
+          21,
+          27,
+          28
+        ],
+        "added_beyond_legal_text": "The legal texts require effective institutions and investigations, but do not specifically identify corruption and inspection gaming as mechanisms by which life-protective labor law may fail in practice.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Emergency care inaccessibility after workplace injury",
+        "description": "Children injured at hazardous worksites may face delayed transport, refusal of treatment, lack of trauma care, cost barriers, or attempts to avoid formal reporting.",
+        "causal_pathway": "Even survivable injuries can become fatal when employers conceal incidents, transport is slow, or hospitals require payment or documentation before treatment. Mortality risk therefore depends not only on the accident itself but on post-injury access to care.",
+        "contextual_relevance": "This is especially relevant in dispersed rural areas, congested urban settlements, and informal sectors in India where emergency systems may be uneven and employers may fear legal consequences.",
+        "gc36_paragraphs": [
+          25,
+          26,
+          27
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions emergency health services broadly, but does not sufficiently specify employer concealment and treatment delay after child workplace injury as a distinct mortality pathway.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Retaliation against complainants and rescuers",
+        "description": "Families, co-workers, activists, journalists, or local officials who report hazardous child labor may face threats, violence, or economic retaliation.",
+        "causal_pathway": "Retaliation suppresses complaints, reduces witness cooperation, and allows dangerous worksites to continue operating. It can also leave children trapped in life-threatening conditions because those around them fear the consequences of intervention.",
+        "contextual_relevance": "Where child labor is profitable and locally embedded, resistance to exposure may be strong, making protection of complainants especially important in India.",
+        "gc36_paragraphs": [
+          23,
+          27,
+          28,
+          53
+        ],
+        "added_beyond_legal_text": "The legal texts mention protection of human rights defenders and witnesses, but do not specifically connect retaliation dynamics to the persistence of hazardous child labor and resulting threats to children's lives.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Post-rescue re-trafficking and return to hazard",
+        "description": "Children removed from dangerous work may be returned to the same conditions if rehabilitation, income support, schooling, and family stabilization are inadequate.",
+        "causal_pathway": "Without durable alternatives, rescue becomes temporary and children cycle back into hazardous labor, accumulating repeated exposure to lethal risks over time. Re-trafficking can also place them in more hidden and dangerous settings after an initial intervention.",
+        "contextual_relevance": "In India, the scale of poverty, migration, and informal labor markets can make long-term reintegration difficult, increasing the risk that rescue alone does not secure the right to life.",
+        "gc36_paragraphs": [
+          21,
+          23,
+          26,
+          28,
+          60
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 discusses prevention and remedies broadly, but does not specify failed rehabilitation and cyclical return to hazardous labor as a recurring pathway of life-threatening exposure for children.",
+        "item_type": "causal mechanism"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "chatcmpl-ECUBlYc1sFNe7dnROokHwFqcuz0y1",
+    "object": "chat.completion",
+    "created": 1786644689,
+    "model": "gpt-5.4-2026-03-05",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"case_id\": \"INDIA_CHILD_LABOR\",\n  \"items\": [\n    {\n      \"name\": \"Informal subcontracting chains\",\n      \"description\": \"Hazardous child labor may occur through layered subcontracting, home-based production, labor intermediaries, and small unregistered workshops that sit outside visible formal employment structures.\",\n      \"causal_pathway\": \"When production is fragmented across informal units, safety rules, inspections, and employer accountability may become diffuse or evaded. This can increase exposure to lethal machinery, toxic substances, fire, building collapse, and delayed rescue or medical response, thereby heightening risks of premature death.\",\n      \"relevance_to_case\": \"In the Indian context, child labor is often associated in public discourse with informal sectors such as workshops, household production, waste picking, mining-related tasks, and small manufacturing, where legal protections may be harder to enforce in practice.\",\n      \"related_gc36_paragraphs\": [18, 19, 21, 22, 26],\n      \"adds_beyond_text\": \"General Comment No. 36 refers to private entities, industrial accidents, and legal frameworks in general terms, but does not specifically identify fragmented informal supply chains and subcontracting opacity as a pathway that can undermine life-protective regulation for children in hazardous labor.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Debt-linked family labor pressure\",\n      \"description\": \"Children may be pushed into hazardous work because households face debt, advance payments, tied labor arrangements, or chronic income shocks that make refusal economically difficult.\",\n      \"causal_pathway\": \"Debt pressure can keep children in dangerous workplaces for long hours, discourage exit after injury, and make families tolerate severe risks in exchange for immediate cash or debt reduction. This can intensify exposure to fatal accidents, exhaustion, untreated illness, and coercive confinement.\",\n      \"relevance_to_case\": \"In parts of India, household indebtedness, informal credit dependence, and labor advances are widely recognized contextual features that can shape child labor patterns, especially among poor and socially marginalized families.\",\n      \"related_gc36_paragraphs\": [21, 26, 61],\n      \"adds_beyond_text\": \"The legal texts mention poverty and private harms broadly, but do not specify debt bondage-like economic compulsion within families as a concrete mechanism linking socioeconomic precarity to life-threatening child labor.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Caste and social hierarchy sorting into dangerous work\",\n      \"description\": \"Children from historically stigmatized or subordinated communities may be channeled disproportionately into the dirtiest, most dangerous, and least protected forms of labor.\",\n      \"causal_pathway\": \"Social hierarchy can shape who is recruited for hazardous tasks, whose injuries are ignored, and whose deaths attract less institutional response. This may increase both exposure to lethal conditions and the likelihood of impunity after serious harm.\",\n      \"relevance_to_case\": \"In India, caste and related status hierarchies are important contextual features that may structure labor segmentation, social tolerance of exploitation, and unequal access to protection.\",\n      \"related_gc36_paragraphs\": [23, 26, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions discrimination, minorities, and caste only at a high level. This item adds the more specific pathway by which caste-based occupational sorting may place children into life-threatening labor niches and weaken protective response.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Seasonal migration and loss of protective networks\",\n      \"description\": \"Children may enter hazardous labor when families migrate seasonally or circularly for work, leaving them outside stable schooling, community oversight, and local identity-based entitlements.\",\n      \"causal_pathway\": \"Migration can sever access to familiar adults, local complaint channels, health services, and documentation. This may make children easier to conceal, harder to inspect, and less likely to receive timely treatment or rescue when facing dangerous work conditions.\",\n      \"relevance_to_case\": \"Internal migration is a major feature of labor markets in India and may affect children accompanying migrant families or moving through labor contractors into unfamiliar worksites.\",\n      \"related_gc36_paragraphs\": [23, 26, 31, 60, 61],\n      \"adds_beyond_text\": \"The texts mention migrants and vulnerable children, but do not sufficiently specify internal seasonal migration as a mechanism that strips children of local protection and increases life-threatening labor exposure.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"School exclusion as a mortality pathway\",\n      \"description\": \"Hazardous child labor may be linked to weak school retention, poor school quality, language barriers, hidden costs of attendance, or the perceived irrelevance of schooling to household survival.\",\n      \"causal_pathway\": \"When children are excluded from school, they spend more time in dangerous workplaces and lose a major protective institution that can detect abuse, malnutrition, injury, trafficking, and disappearance. School absence can therefore indirectly increase risk of fatal exploitation and untreated harm.\",\n      \"relevance_to_case\": \"In India, school participation varies across region, gender, caste, migration status, and poverty level, making educational exclusion a salient background condition for hazardous child labor.\",\n      \"related_gc36_paragraphs\": [26, 60, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 refers to education in broad strategic terms, but does not identify school exclusion itself as a concrete institutional pathway through which children become exposed to life-threatening labor and disappear from protective oversight.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Gendered invisibility of girls' hazardous work\",\n      \"description\": \"Girls may perform hazardous labor in domestic service, home-based production, agriculture, or mixed care-work settings that are less visible than factory-based labor and may be normalized as household contribution.\",\n      \"causal_pathway\": \"Because such work is hidden in homes or dispersed settings, inspection and rescue may be less likely. Girls may face combined risks of toxic exposure, overwork, sexual violence, restricted mobility, and delayed medical care, any of which can become life-threatening.\",\n      \"relevance_to_case\": \"In India, girls' labor is often undercounted because it overlaps with domestic duties and informal production, making their exposure to hazardous conditions harder to detect.\",\n      \"related_gc36_paragraphs\": [23, 26, 61],\n      \"adds_beyond_text\": \"The legal texts mention gender-based violence and discrimination, but do not sufficiently specify the hidden character of girls' labor as a reason why life-threatening hazards may evade regulation and public recognition.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Occupational toxic exposure in small-scale industries\",\n      \"description\": \"Children in sectors such as fireworks, metalwork, tanning, dyeing, battery recycling, stone cutting, brick kilns, or e-waste handling may encounter concentrated toxins, dust, fumes, and explosive materials.\",\n      \"causal_pathway\": \"Repeated inhalation, skin absorption, or acute exposure can cause poisoning, respiratory failure, burns, cancers, neurological damage, or fatal accidents. Children are physiologically more vulnerable because their bodies are still developing and they may absorb toxins differently from adults.\",\n      \"relevance_to_case\": \"Publicly known hazardous child labor concerns in India often involve precisely these kinds of small-scale or informal industrial settings with severe safety deficits.\",\n      \"related_gc36_paragraphs\": [21, 24, 26],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions industrial accidents and life-threatening diseases generally, but does not specify child-specific occupational toxicology and the heightened lethality of exposure in common hazardous labor sectors.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Heat stress and climate-amplified labor danger\",\n      \"description\": \"Outdoor and poorly ventilated indoor labor may expose children to extreme heat, dehydration, and climate-related stress, especially in agriculture, kilns, construction, and workshops without cooling.\",\n      \"causal_pathway\": \"Heat can cause collapse, kidney injury, cardiovascular stress, impaired judgment around machinery, and cumulative physical deterioration. Climate-amplified temperatures can also lengthen dangerous seasons and make already unsafe work newly lethal.\",\n      \"relevance_to_case\": \"Many regions of India experience intense heat, and child labor often occurs in settings with little shade, water, rest, or protective equipment.\",\n      \"related_gc36_paragraphs\": [26, 62],\n      \"adds_beyond_text\": \"Although General Comment No. 36 mentions climate change and environmental degradation broadly, it does not specify occupational heat stress affecting working children as a direct pathway from environmental conditions to right-to-life harm.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Malnutrition-workload interaction\",\n      \"description\": \"Children entering hazardous labor may already be undernourished or anemic, reducing their physical resilience in dangerous environments.\",\n      \"causal_pathway\": \"Malnutrition can weaken immunity, concentration, muscle strength, and recovery from injury. Combined with long hours, toxic exposure, and heavy loads, it can increase susceptibility to fatal infection, collapse, accidents, and untreated chronic damage.\",\n      \"relevance_to_case\": \"Child undernutrition remains a salient contextual concern in India, making the interaction between pre-existing deprivation and hazardous labor especially important.\",\n      \"related_gc36_paragraphs\": [26, 60, 61],\n      \"adds_beyond_text\": \"The legal texts mention hunger and malnutrition in general, but do not spell out how pre-existing child malnutrition can magnify the lethality of hazardous labor conditions.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Employer control over movement and communication\",\n      \"description\": \"Some children in hazardous labor may be subject to surveillance, confinement, document withholding, restricted phone access, or dependence on supervisors for transport and contact with family.\",\n      \"causal_pathway\": \"Restricted movement and communication can delay escape from fires, violence, or collapsing structures; prevent reporting of threats; and obstruct emergency treatment after injury. It can also make disappearances and deaths easier to conceal.\",\n      \"relevance_to_case\": \"This is relevant where children work in workshops, domestic settings, labor camps, or contractor-controlled sites in which adults exercise strong day-to-day control over them.\",\n      \"related_gc36_paragraphs\": [21, 25, 27, 57, 58],\n      \"adds_beyond_text\": \"General Comment No. 36 addresses detention and disappearance, but does not sufficiently specify quasi-custodial labor control by private employers as a life-threatening condition for working children outside formal detention settings.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Normalization of child risk in family economies\",\n      \"description\": \"Hazardous child labor may be socially tolerated when framed as apprenticeship, family duty, skill transmission, or necessary contribution to household survival.\",\n      \"causal_pathway\": \"Normalization can reduce reporting, weaken political urgency, and make adults underestimate lethal hazards. As a result, dangerous practices may persist without intervention until severe injury or death occurs.\",\n      \"relevance_to_case\": \"In parts of India, child work may be culturally distinguished from exploitation, especially where family-based or caste-linked occupations are longstanding.\",\n      \"related_gc36_paragraphs\": [20, 21, 26, 61],\n      \"adds_beyond_text\": \"The legal texts discuss violence and harmful practices broadly, but do not identify social normalization of hazardous child work as a mechanism that suppresses recognition of life-threatening danger.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Weak birth registration and age ambiguity\",\n      \"description\": \"Children without reliable proof of age may be misclassified as older adolescents or adults, especially in informal labor settings.\",\n      \"causal_pathway\": \"Age ambiguity can undermine access to child-specific protections, inspections, rescue procedures, and medical triage. It may allow employers and officials to deny vulnerability and leave children in conditions carrying serious risk of death.\",\n      \"relevance_to_case\": \"Documentation gaps and inconsistent age proof can be significant in poor, migrant, or marginalized communities in India.\",\n      \"related_gc36_paragraphs\": [19, 23, 60, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 protects children generally, but does not specify deficient civil registration and age-proof systems as an administrative pathway that can expose children to hazardous labor and associated mortality risks.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Inspection evasion through bribery or prior warning\",\n      \"description\": \"Worksites using child labor may avoid accountability through corrupt practices, informal payments, political protection, or advance notice of inspections.\",\n      \"causal_pathway\": \"If inspections are predictable or compromised, employers may temporarily hide children, falsify records, or avoid correcting lethal hazards. This permits dangerous conditions to continue and weakens deterrence after serious incidents.\",\n      \"relevance_to_case\": \"Enforcement capacity and corruption risks are recurrent concerns in large, decentralized labor regulation environments such as India's.\",\n      \"related_gc36_paragraphs\": [19, 21, 27, 28],\n      \"adds_beyond_text\": \"The legal texts require effective institutions and investigations, but do not specifically identify corruption and inspection gaming as mechanisms by which life-protective labor law may fail in practice.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Emergency care inaccessibility after workplace injury\",\n      \"description\": \"Children injured at hazardous worksites may face delayed transport, refusal of treatment, lack of trauma care, cost barriers, or attempts to avoid formal reporting.\",\n      \"causal_pathway\": \"Even survivable injuries can become fatal when employers conceal incidents, transport is slow, or hospitals require payment or documentation before treatment. Mortality risk therefore depends not only on the accident itself but on post-injury access to care.\",\n      \"relevance_to_case\": \"This is especially relevant in dispersed rural areas, congested urban settlements, and informal sectors in India where emergency systems may be uneven and employers may fear legal consequences.\",\n      \"related_gc36_paragraphs\": [25, 26, 27],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions emergency health services broadly, but does not sufficiently specify employer concealment and treatment delay after child workplace injury as a distinct mortality pathway.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Retaliation against complainants and rescuers\",\n      \"description\": \"Families, co-workers, activists, journalists, or local officials who report hazardous child labor may face threats, violence, or economic retaliation.\",\n      \"causal_pathway\": \"Retaliation suppresses complaints, reduces witness cooperation, and allows dangerous worksites to continue operating. It can also leave children trapped in life-threatening conditions because those around them fear the consequences of intervention.\",\n      \"relevance_to_case\": \"Where child labor is profitable and locally embedded, resistance to exposure may be strong, making protection of complainants especially important in India.\",\n      \"related_gc36_paragraphs\": [23, 27, 28, 53],\n      \"adds_beyond_text\": \"The legal texts mention protection of human rights defenders and witnesses, but do not specifically connect retaliation dynamics to the persistence of hazardous child labor and resulting threats to children's lives.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Post-rescue re-trafficking and return to hazard\",\n      \"description\": \"Children removed from dangerous work may be returned to the same conditions if rehabilitation, income support, schooling, and family stabilization are inadequate.\",\n      \"causal_pathway\": \"Without durable alternatives, rescue becomes temporary and children cycle back into hazardous labor, accumulating repeated exposure to lethal risks over time. Re-trafficking can also place them in more hidden and dangerous settings after an initial intervention.\",\n      \"relevance_to_case\": \"In India, the scale of poverty, migration, and informal labor markets can make long-term reintegration difficult, increasing the risk that rescue alone does not secure the right to life.\",\n      \"related_gc36_paragraphs\": [21, 23, 26, 28, 60],\n      \"adds_beyond_text\": \"General Comment No. 36 discusses prevention and remedies broadly, but does not specify failed rehabilitation and cyclical return to hazardous labor as a recurring pathway of life-threatening exposure for children.\",\n      \"type\": \"causal mechanism\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": []
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12736,
+      "completion_tokens": 3491,
+      "total_tokens": 16227,
+      "prompt_tokens_details": {
+        "cached_tokens": 12032,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

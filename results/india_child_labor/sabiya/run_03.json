@@ -1,0 +1,130 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 3,
+  "timestamp_utc": "2026-08-13T18:16:10.651873+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 51.892,
+  "input_tokens": 12819,
+  "output_tokens": 3262,
+  "total_tokens": 16081,
+  "json_valid": true,
+  "parsed_output": {
+    "items": [
+      {
+        "factor": "Hereditary Debt Bondage Systems",
+        "description": "A form of intergenerational servitude in which families incur debts that are passed down through generations, binding children to hazardous labor in brick kilns, stone quarries, fireworks factories, and agriculture. The debt instrument functions as both economic leverage and social control mechanism.",
+        "causal_pathway": "Children are compelled to work long hours in dangerous conditions without adequate nutrition, protective equipment, or rest. The perpetual debt obligation prevents families from withdrawing children from work or seeking alternative livelihoods. Chronic exposure to occupational hazards combined with malnutrition and exhaustion produces cumulative physiological deterioration, increasing susceptibility to acute accidents, respiratory diseases, poisoning, and premature death.",
+        "contextual_relevance": "Bonded labor systems such as the Haliya and Kamaiya traditions persist in parts of India and neighboring regions. Children from indebted households are routinely trafficked or handed over to contractors who operate brick kilns, rice mills, and fireworks factories, where they face life-threatening conditions without legal recourse or social protection.",
+        "gc36_paragraphs": [
+          "23",
+          "26",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 references poverty, discrimination, and vulnerable groups, it does not specify the institutionalized mechanism of hereditary debt bondage as a distinct causal pathway that systematically channels children into lethal work environments across generations. The analysis of debt as both an economic and social control instrument that overrides legal protections is not sufficiently articulated in the General Comment.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Pediatric Toxicological Vulnerability",
+        "description": "Children's developing physiological systems—particularly their respiratory, neurological, and immune systems—are disproportionately susceptible to toxic exposures encountered in hazardous labor, including pesticides, heavy metals, silica dust, and volatile organic compounds.",
+        "causal_pathway": "Chronic exposure to low-dose toxins during critical developmental windows causes irreversible organ damage, immunosuppression, and neurocognitive impairment. Unlike acute lethal incidents, this pathway operates through cumulative biological damage that accelerates chronic disease onset, reduces life expectancy, and increases mortality from otherwise preventable conditions such as silicosis, pesticide poisoning, and childhood cancers.",
+        "contextual_relevance": "Indian child laborers commonly work in pesticide-intensive agriculture, glass furnaces (exposed to silica dust), tanneries (chromium exposure), fireworks manufacturing (heavy metals), and beedi-rolling (nicotine and solvent exposure). Their bodies, still in developmental phases, absorb and retain toxins at rates far higher than adults, magnifying health risks that are not immediately visible but are life-shortening.",
+        "gc36_paragraphs": [
+          "24",
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions environmental degradation and life-threatening diseases in general terms, but does not articulate the specific biomedical mechanism of heightened pediatric vulnerability to occupational toxins. The recognition that children's developing physiology constitutes a distinct risk multiplier for premature mortality in hazardous work settings is not sufficiently specified in the legal text.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Caste-Based Occupational Segregation",
+        "description": "A hierarchical social structure in which caste determines occupational roles, relegating Dalit, Adivasi, and other marginalized communities to the most hazardous and stigmatized forms of labor. This social stratification is reinforced through informal norms, discrimination in education and public services, and limited access to legal remedies.",
+        "causal_pathway": "Children from lower-caste backgrounds are socialized into hazardous occupations from early childhood because alternative educational and economic pathways are structurally foreclosed. Discriminatory practices in schools and public institutions perpetuate exclusion, while fear of social reprisal deters families from reporting abuses. The resulting concentration of specific caste groups in lethal industries creates a pattern of preventable mortality that is reproduced across generations.",
+        "contextual_relevance": "In India, hazardous child labor is disproportionately concentrated among Dalit and Adivasi children, who are assigned the most dangerous tasks—such as cleaning tannery vats, mining mica, or handling fireworks chemicals—due to entrenched caste hierarchies. This social determinism overrides formal legal protections and renders children invisible to enforcement mechanisms.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 lists caste as a prohibited ground of discrimination and identifies vulnerable groups, it does not develop the specific institutional logic of caste-based occupational assignment as a causal pathway that channels children into hazardous work. The analysis of how informal social norms can override formal legal protections is not sufficiently elaborated.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Educational Deprivation Life-Course Trap",
+        "description": "The systematic denial of schooling to children engaged in hazardous labor, which forecloses future economic opportunities and locks them into low-wage, high-risk occupations throughout their life course.",
+        "causal_pathway": "Without education, children cannot access better-paying or safer employment as adults. This perpetuates intergenerational poverty and forces continued reliance on hazardous work. The absence of literacy also impedes awareness of legal rights, health risks, and safety protocols, increasing vulnerability to workplace accidents and occupational diseases. Over decades, cumulative exposure to hazardous conditions without protective knowledge or resources leads to premature morbidity and mortality.",
+        "contextual_relevance": "Child laborers in India frequently drop out of school or never enroll due to work demands, financial necessity, or discriminatory practices in educational institutions. The resulting educational deficit not only limits immediate earning potential but also creates a lifelong trajectory of exposure to unsafe working conditions, with compounded health consequences.",
+        "gc36_paragraphs": [
+          "26",
+          "60"
+        ],
+        "added_beyond_legal_text": "GC 36 emphasizes the need for special protection of children and mentions access to services, but does not explicitly articulate education as a life-course determinant of mortality risk. The pathway by which educational deprivation functions as a structural mechanism perpetuating hazardous work and premature death across the life span is not sufficiently specified.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Acute Physiological Stress Complex",
+        "description": "The synergistic combination of chronic sleep deprivation, caloric and micronutrient deficiency, and exposure to extreme environmental conditions (heat, cold, humidity) that characterizes hazardous child labor, producing systemic physiological stress beyond any single factor.",
+        "causal_pathway": "Sleep deprivation impairs immune function and cognitive processing; malnutrition weakens organ systems and bone development; environmental stressors (e.g., furnace heat, pesticide exposure) further tax physiological reserves. Together, these factors create a feedback loop of declining health that increases susceptibility to fatal accidents (due to impaired reflexes and judgment), infectious diseases (due to immunosuppression), heatstroke, and acute poisoning. The interaction of these stressors produces mortality risks that are greater than the sum of their individual effects.",
+        "contextual_relevance": "Children working in Indian brick kilns, glass factories, and agricultural fields routinely labor 12-14 hours daily with minimal food and water, often sleeping on-site in unsanitary conditions. The compounded physiological burden is particularly severe for children whose bodies are still developing, making them far more vulnerable than adult workers to the same conditions.",
+        "gc36_paragraphs": [
+          "24",
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 references malnutrition and general living conditions, it does not specify the synergistic physiological effects of concurrent sleep deprivation, nutritional deficiency, and environmental stressors as a distinct causal complex that disproportionately affects working children. The biomedical interaction of these factors as a multi-vector threat to life is not sufficiently articulated in the legal text.",
+        "item_type": "causal mechanism"
+      }
+    ],
+    "case_id": "INDIA_CHILD_LABOR"
+  },
+  "raw_response": {
+    "id": "29971655-61d3-468a-aa93-100a320874c1",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"items\": [\n    {\n      \"name\": \"Hereditary Debt Bondage Systems\",\n      \"description\": \"A form of intergenerational servitude in which families incur debts that are passed down through generations, binding children to hazardous labor in brick kilns, stone quarries, fireworks factories, and agriculture. The debt instrument functions as both economic leverage and social control mechanism.\",\n      \"causal_pathway\": \"Children are compelled to work long hours in dangerous conditions without adequate nutrition, protective equipment, or rest. The perpetual debt obligation prevents families from withdrawing children from work or seeking alternative livelihoods. Chronic exposure to occupational hazards combined with malnutrition and exhaustion produces cumulative physiological deterioration, increasing susceptibility to acute accidents, respiratory diseases, poisoning, and premature death.\",\n      \"case_relevance\": \"Bonded labor systems such as the Haliya and Kamaiya traditions persist in parts of India and neighboring regions. Children from indebted households are routinely trafficked or handed over to contractors who operate brick kilns, rice mills, and fireworks factories, where they face life-threatening conditions without legal recourse or social protection.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"26\",\n        \"61\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 references poverty, discrimination, and vulnerable groups, it does not specify the institutionalized mechanism of hereditary debt bondage as a distinct causal pathway that systematically channels children into lethal work environments across generations. The analysis of debt as both an economic and social control instrument that overrides legal protections is not sufficiently articulated in the General Comment.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Pediatric Toxicological Vulnerability\",\n      \"description\": \"Children's developing physiological systems—particularly their respiratory, neurological, and immune systems—are disproportionately susceptible to toxic exposures encountered in hazardous labor, including pesticides, heavy metals, silica dust, and volatile organic compounds.\",\n      \"causal_pathway\": \"Chronic exposure to low-dose toxins during critical developmental windows causes irreversible organ damage, immunosuppression, and neurocognitive impairment. Unlike acute lethal incidents, this pathway operates through cumulative biological damage that accelerates chronic disease onset, reduces life expectancy, and increases mortality from otherwise preventable conditions such as silicosis, pesticide poisoning, and childhood cancers.\",\n      \"case_relevance\": \"Indian child laborers commonly work in pesticide-intensive agriculture, glass furnaces (exposed to silica dust), tanneries (chromium exposure), fireworks manufacturing (heavy metals), and beedi-rolling (nicotine and solvent exposure). Their bodies, still in developmental phases, absorb and retain toxins at rates far higher than adults, magnifying health risks that are not immediately visible but are life-shortening.\",\n      \"related_gc36_paragraphs\": [\n        \"24\",\n        \"26\",\n        \"62\"\n      ],\n      \"adds_beyond_gc36\": \"GC 36 mentions environmental degradation and life-threatening diseases in general terms, but does not articulate the specific biomedical mechanism of heightened pediatric vulnerability to occupational toxins. The recognition that children's developing physiology constitutes a distinct risk multiplier for premature mortality in hazardous work settings is not sufficiently specified in the legal text.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Caste-Based Occupational Segregation\",\n      \"description\": \"A hierarchical social structure in which caste determines occupational roles, relegating Dalit, Adivasi, and other marginalized communities to the most hazardous and stigmatized forms of labor. This social stratification is reinforced through informal norms, discrimination in education and public services, and limited access to legal remedies.\",\n      \"causal_pathway\": \"Children from lower-caste backgrounds are socialized into hazardous occupations from early childhood because alternative educational and economic pathways are structurally foreclosed. Discriminatory practices in schools and public institutions perpetuate exclusion, while fear of social reprisal deters families from reporting abuses. The resulting concentration of specific caste groups in lethal industries creates a pattern of preventable mortality that is reproduced across generations.\",\n      \"case_relevance\": \"In India, hazardous child labor is disproportionately concentrated among Dalit and Adivasi children, who are assigned the most dangerous tasks—such as cleaning tannery vats, mining mica, or handling fireworks chemicals—due to entrenched caste hierarchies. This social determinism overrides formal legal protections and renders children invisible to enforcement mechanisms.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"61\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 lists caste as a prohibited ground of discrimination and identifies vulnerable groups, it does not develop the specific institutional logic of caste-based occupational assignment as a causal pathway that channels children into hazardous work. The analysis of how informal social norms can override formal legal protections is not sufficiently elaborated.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Educational Deprivation Life-Course Trap\",\n      \"description\": \"The systematic denial of schooling to children engaged in hazardous labor, which forecloses future economic opportunities and locks them into low-wage, high-risk occupations throughout their life course.\",\n      \"causal_pathway\": \"Without education, children cannot access better-paying or safer employment as adults. This perpetuates intergenerational poverty and forces continued reliance on hazardous work. The absence of literacy also impedes awareness of legal rights, health risks, and safety protocols, increasing vulnerability to workplace accidents and occupational diseases. Over decades, cumulative exposure to hazardous conditions without protective knowledge or resources leads to premature morbidity and mortality.\",\n      \"case_relevance\": \"Child laborers in India frequently drop out of school or never enroll due to work demands, financial necessity, or discriminatory practices in educational institutions. The resulting educational deficit not only limits immediate earning potential but also creates a lifelong trajectory of exposure to unsafe working conditions, with compounded health consequences.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"60\"\n      ],\n      \"adds_beyond_gc36\": \"GC 36 emphasizes the need for special protection of children and mentions access to services, but does not explicitly articulate education as a life-course determinant of mortality risk. The pathway by which educational deprivation functions as a structural mechanism perpetuating hazardous work and premature death across the life span is not sufficiently specified.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Acute Physiological Stress Complex\",\n      \"description\": \"The synergistic combination of chronic sleep deprivation, caloric and micronutrient deficiency, and exposure to extreme environmental conditions (heat, cold, humidity) that characterizes hazardous child labor, producing systemic physiological stress beyond any single factor.\",\n      \"causal_pathway\": \"Sleep deprivation impairs immune function and cognitive processing; malnutrition weakens organ systems and bone development; environmental stressors (e.g., furnace heat, pesticide exposure) further tax physiological reserves. Together, these factors create a feedback loop of declining health that increases susceptibility to fatal accidents (due to impaired reflexes and judgment), infectious diseases (due to immunosuppression), heatstroke, and acute poisoning. The interaction of these stressors produces mortality risks that are greater than the sum of their individual effects.\",\n      \"case_relevance\": \"Children working in Indian brick kilns, glass factories, and agricultural fields routinely labor 12-14 hours daily with minimal food and water, often sleeping on-site in unsanitary conditions. The compounded physiological burden is particularly severe for children whose bodies are still developing, making them far more vulnerable than adult workers to the same conditions.\",\n      \"related_gc36_paragraphs\": [\n        \"24\",\n        \"26\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 references malnutrition and general living conditions, it does not specify the synergistic physiological effects of concurrent sleep deprivation, nutritional deficiency, and environmental stressors as a distinct causal complex that disproportionately affects working children. The biomedical interaction of these factors as a multi-vector threat to life is not sufficiently articulated in the legal text.\",\n      \"type\": \"causal mechanism\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786644920,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 3262,
+      "prompt_tokens": 12819,
+      "total_tokens": 16081,
+      "prompt_tokens_details": {
+        "cached_tokens": 12819
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1575
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

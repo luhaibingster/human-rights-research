@@ -1,0 +1,37 @@
+DATA VALIDATION REPORT
+====================
+Run files checked: 30
+Cases: ['BRAZIL_MATERNAL_MORTALITY', 'INDIA_CHILD_LABOR']
+Providers: ['chatgpt', 'sabiya', 'sarvam']
+Expected runs per condition: 5
+Article 6 hash: 30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379
+GC36 hash: 099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520
+Temperature values: [0.2]
+Duplicate factor warnings: 24
+Duplicate factors:
+- Duplicate factor long-distance obstetric travel delays occurs 5 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor weak referral and counter-referral chains occurs 2 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor shortage of skilled emergency obstetric personnel occurs 4 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor language and intercultural communication barriers occurs 4 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor unsafe abortion through clandestine rural pathways occurs 2 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor data invisibility and underreporting of maternal deaths occurs 4 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor seasonal isolation and climate-linked access disruption occurs 4 times in BRAZIL_MATERNAL_MORTALITY/chatgpt
+- Duplicate factor geographic isolation and transportation barriers occurs 2 times in BRAZIL_MATERNAL_MORTALITY/sabiya
+- Duplicate factor informal subcontracting invisibility occurs 3 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor debt-linked family labor coercion occurs 4 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor caste and social hierarchy exposure occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor seasonal migration and identity-document gaps occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor school exclusion as a mortality amplifier occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor sleep deprivation and fatigue accidents occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor unsafe transport to worksites occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor malnutrition-workload interaction occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor gendered hidden hazardous labor occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor normalization of child risk in local economies occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor migrant child documentation gaps occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor informal subcontracting chains occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor heat stress and climate-exposed labor occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor gendered invisibility of girls' hazardous work occurs 2 times in INDIA_CHILD_LABOR/chatgpt
+- Duplicate factor intergenerational debt bondage occurs 2 times in INDIA_CHILD_LABOR/sabiya
+- Duplicate factor caste-based occupational segregation occurs 3 times in INDIA_CHILD_LABOR/sabiya
+Error count: 0
+No validation errors detected.

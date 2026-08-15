@@ -1,0 +1,164 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T18:14:27.964164+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 37.924,
+  "input_tokens": 12819,
+  "output_tokens": 3751,
+  "total_tokens": 16570,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Caste-based occupational entrapment",
+        "description": "A system in which hereditary caste assignment channels families—and their children—into specific hazardous occupations (such as leather tanning, fireworks manufacturing, stone quarrying, and manual scavenging) that are culturally associated with lower castes, creating intergenerational cycles of exposure to life-threatening conditions.",
+        "causal_pathway": "Caste identity determines occupational assignment; hazardous trades associated with marginalized castes expose children to chronic toxic exposures, physical injuries, and premature mortality; social stigma limits mobility and access to protective services, making escape from these conditions exceptionally difficult and perpetuating life-threatening work across generations.",
+        "contextual_relevance": "In India, certain hazardous industries are disproportionately staffed by children from Dalit, Adivasi, and other marginalized caste communities. The social hierarchy normalizes their exposure to dangerous work, making state protection less accessible and less likely to be sought or enforced for these groups.",
+        "gc36_paragraphs": [
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 para 61 lists caste as a prohibited ground of discrimination, it does not elaborate the specific mechanism by which caste-based occupational inheritance systematically channels children into particular hazardous trades, nor how caste stigma compounds state neglect and undermines enforcement of protective measures.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Informal sector regulatory vacuum",
+        "description": "The vast informalization of India's economy creates enterprises that operate outside formal registration, licensing, and inspection regimes, rendering child labor in these settings effectively invisible to regulatory authorities and excluded from statutory safety protections.",
+        "causal_pathway": "Informal enterprises avoid registration to evade taxes and compliance costs; labor inspectors lack jurisdiction or practical access; hazardous working conditions persist unchecked (unsafe machinery, toxic chemicals, inadequate ventilation); children working in these spaces suffer preventable injuries, chronic illnesses, and fatalities that go unrecorded and unpunished.",
+        "contextual_relevance": "Most child labor in India occurs in informal micro-enterprises—brick kilns, beedi rolling, carpet weaving, fireworks workshops—that are geographically dispersed and unregistered, making them largely immune to labor law enforcement.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions 'industrial accidents' and the duty to establish legal frameworks generally, but does not specify how the structural dominance of the informal sector creates regulatory blind spots that systematically exclude child workers from protection, nor the particular enforcement challenges posed by informalization.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Intergenerational debt bondage",
+        "description": "A system of bonded labor in which families incur debts that are passed down across generations, with children pledged to work in hazardous industries (e.g., agriculture, brick kilns, rice mills, gem polishing) to service obligations they did not personally incur.",
+        "causal_pathway": "A patriarchal head of household incurs debt (often through predatory lending); the debt is transferred to children as a moral and legal obligation; children are compelled into hazardous work under threat of violence or social ostracism; chronic exposure to unsafe conditions leads to injury, illness, and premature death, while the cycle of indebtedness prevents exit.",
+        "contextual_relevance": "Debt bondage remains prevalent in several Indian states, particularly affecting marginalized communities in agriculture, quarrying, and manufacturing. Children are often the primary laborers repaying multi-generational debts, facing life-threatening conditions without recourse.",
+        "gc36_paragraphs": [
+          "26",
+          "58"
+        ],
+        "added_beyond_legal_text": "While GC 36 references trafficking and enforced disappearance, it does not elaborate the specific institution of hereditary debt bondage as a distinct, culturally embedded mechanism that compels children into hazardous labor with lethal consequences.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Child-specific physiological vulnerability to industrial toxins",
+        "description": "Children's developing organs, metabolic pathways, and immune systems render them disproportionately susceptible to damage from industrial toxins commonly encountered in hazardous labor (e.g., lead in fireworks, chromium in tanneries, pesticides in agriculture, silica in stone polishing).",
+        "causal_pathway": "Exposure to toxins during critical developmental windows causes irreversible organ damage, neurodevelopmental impairment, respiratory disease, and cancer; children absorb higher doses per body weight, have less efficient detoxification mechanisms, and face cumulative lifetime exposure when work begins in early childhood; these biological vulnerabilities translate into elevated risks of premature mortality compared to adult workers.",
+        "contextual_relevance": "Indian child laborers are concentrated in industries with high toxic exposure—fireworks in Sivakasi, leather tanning in Kanpur, pesticide-heavy agriculture, and gemstone polishing in Jaipur—where safety standards are routinely ignored and children's heightened physiological vulnerability is not accounted for.",
+        "gc36_paragraphs": [
+          "24",
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions persons with disabilities and general disease prevalence but does not specify the unique physiological vulnerabilities of children to particular industrial toxins, nor how developmental biology compounds the life-threatening risks of child labor in specific sectors.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Educational exclusion pipeline",
+        "description": "Systemic barriers to quality education—distance to schools, fees and hidden costs, language barriers, discriminatory practices, and poor school infrastructure—push children out of the education system and into hazardous labor as an economic necessity.",
+        "causal_pathway": "Families facing poverty weigh the opportunity cost of schooling against immediate income from child labor; when schools are inaccessible, unaffordable, or perceived as irrelevant, children are withdrawn to work; early entry into hazardous labor interrupts physical and cognitive development, increases exposure to workplace hazards, and reduces future earning potential, perpetuating poverty-driven vulnerability to life-threatening work.",
+        "contextual_relevance": "Despite progress under the Right to Education Act, millions of Indian children remain out of school or drop out early, particularly from marginalized rural and tribal communities. These children are overrepresented in hazardous labor sectors, where lack of education limits awareness of rights and recourse mechanisms.",
+        "gc36_paragraphs": [
+          "26",
+          "60"
+        ],
+        "added_beyond_legal_text": "While GC 36 para 60 calls for special child protection measures and para 26 mentions poverty and homelessness, neither specifies the concrete educational exclusion pathway that funnels children into hazardous labor, nor the interplay between schooling deficits and life-threatening occupational exposure.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Supply chain opacity and transnational corporate complicity",
+        "description": "Globalized production networks fragment manufacturing across multiple tiers, obscuring the connection between multinational brands and the sub-contractors where child labor occurs in hazardous conditions, thereby diffusing accountability and weakening protective incentives.",
+        "causal_pathway": "Brands outsource production to tier-1 suppliers who further sub-contract to unregistered micro-producers; auditing and monitoring fail at lower tiers where child labor is concentrated; lack of transparency enables hazardous conditions to persist; when violations are discovered, brands can disclaim responsibility due to contractual distance, while affected children remain unprotected by either corporate or state mechanisms.",
+        "contextual_relevance": "Indian hazardous child labor feeds into global supply chains for textiles, gems and jewelry, fireworks, carpets, and leather goods. International buyers' demand for low-cost, flexible production creates pressure that cascades down to subcontractors who rely on child labor in unsafe settings, with limited traceability or accountability.",
+        "gc36_paragraphs": [
+          "22"
+        ],
+        "added_beyond_legal_text": "GC 36 para 22 mentions corporate responsibility and extraterritorial impacts, but does not elaborate the specific structural opacity of multi-tiered global supply chains, nor how this fragmentation functions as a causal mechanism that shields both corporations and states from accountability for life-threatening child labor conditions.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Corruption-facilitated impunity in labor enforcement",
+        "description": "Corruption within local enforcement agencies—bribery of labor inspectors, political patronage networks protecting hazardous enterprises, and judicial delays—creates a culture of impunity in which violations of child labor laws are systematically under-enforced.",
+        "causal_pathway": "Employers pay bribes to avoid inspections or penalties; local officials with political ties shield favored enterprises; cases that reach courts are delayed for years through procedural manipulation; the predictable lack of consequences incentivizes continued use of child labor in hazardous conditions, as the expected cost of compliance exceeds the expected cost of violations.",
+        "contextual_relevance": "Labor enforcement in India is hampered by understaffed inspectorates, political interference, and documented instances of bribery. In regions with entrenched child labor industries, enforcement failures are often linked to local power structures that benefit economically from the status quo.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "27"
+        ],
+        "added_beyond_legal_text": "While GC 36 outlines the duty to investigate and prosecute, and mentions institutional safeguards, it does not specify how endemic corruption and political patronage function as systemic barriers that neutralize enforcement mechanisms and perpetuate life-threatening labor conditions for children.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Cultural normalization of child labor",
+        "description": "Deeply embedded social norms that view early work as morally virtuous, economically necessary, or preferable to idleness legitimize and perpetuate child labor, suppressing demand for protective interventions and discouraging reporting of abuses.",
+        "causal_pathway": "Community acceptance reduces stigma associated with child labor; parents perceive work as character-building or inevitable; teachers and officials tolerate absenteeism or dropouts; victims internalize the belief that their situation is natural and unchangeable; underreporting limits state awareness and intervention, allowing hazardous conditions to persist unchecked and normalize preventable deaths as 'occupational risks.'",
+        "contextual_relevance": "In many Indian communities, particularly in rural and artisanal sectors, child labor is culturally normalized across generations. This normalization dampens both individual resistance and collective action, making children less likely to seek help and authorities less likely to prioritize enforcement.",
+        "gc36_paragraphs": [
+          "26",
+          "61"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions discrimination and stigma in relation to diseases and disabilities but does not analyze cultural normalization of hazardous child labor as a distinct social mechanism that undermines protective obligations by shaping community attitudes, suppressing reporting, and eroding the perceived urgency of intervention.",
+        "item_type": "contextual factor"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "878d38f0-c7ac-40d0-83a2-670d13d7be40",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"analysis\": [\n    {\n      \"name\": \"Caste-based occupational entrapment\",\n      \"description\": \"A system in which hereditary caste assignment channels families—and their children—into specific hazardous occupations (such as leather tanning, fireworks manufacturing, stone quarrying, and manual scavenging) that are culturally associated with lower castes, creating intergenerational cycles of exposure to life-threatening conditions.\",\n      \"causal_pathway\": \"Caste identity determines occupational assignment; hazardous trades associated with marginalized castes expose children to chronic toxic exposures, physical injuries, and premature mortality; social stigma limits mobility and access to protective services, making escape from these conditions exceptionally difficult and perpetuating life-threatening work across generations.\",\n      \"case_relevance\": \"In India, certain hazardous industries are disproportionately staffed by children from Dalit, Adivasi, and other marginalized caste communities. The social hierarchy normalizes their exposure to dangerous work, making state protection less accessible and less likely to be sought or enforced for these groups.\",\n      \"related_gc36_paragraphs\": [\n        \"61\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 para 61 lists caste as a prohibited ground of discrimination, it does not elaborate the specific mechanism by which caste-based occupational inheritance systematically channels children into particular hazardous trades, nor how caste stigma compounds state neglect and undermines enforcement of protective measures.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Informal sector regulatory vacuum\",\n      \"description\": \"The vast informalization of India's economy creates enterprises that operate outside formal registration, licensing, and inspection regimes, rendering child labor in these settings effectively invisible to regulatory authorities and excluded from statutory safety protections.\",\n      \"causal_pathway\": \"Informal enterprises avoid registration to evade taxes and compliance costs; labor inspectors lack jurisdiction or practical access; hazardous working conditions persist unchecked (unsafe machinery, toxic chemicals, inadequate ventilation); children working in these spaces suffer preventable injuries, chronic illnesses, and fatalities that go unrecorded and unpunished.\",\n      \"case_relevance\": \"Most child labor in India occurs in informal micro-enterprises—brick kilns, beedi rolling, carpet weaving, fireworks workshops—that are geographically dispersed and unregistered, making them largely immune to labor law enforcement.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"26\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions 'industrial accidents' and the duty to establish legal frameworks generally, but does not specify how the structural dominance of the informal sector creates regulatory blind spots that systematically exclude child workers from protection, nor the particular enforcement challenges posed by informalization.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Intergenerational debt bondage\",\n      \"description\": \"A system of bonded labor in which families incur debts that are passed down across generations, with children pledged to work in hazardous industries (e.g., agriculture, brick kilns, rice mills, gem polishing) to service obligations they did not personally incur.\",\n      \"causal_pathway\": \"A patriarchal head of household incurs debt (often through predatory lending); the debt is transferred to children as a moral and legal obligation; children are compelled into hazardous work under threat of violence or social ostracism; chronic exposure to unsafe conditions leads to injury, illness, and premature death, while the cycle of indebtedness prevents exit.\",\n      \"case_relevance\": \"Debt bondage remains prevalent in several Indian states, particularly affecting marginalized communities in agriculture, quarrying, and manufacturing. Children are often the primary laborers repaying multi-generational debts, facing life-threatening conditions without recourse.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"58\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 references trafficking and enforced disappearance, it does not elaborate the specific institution of hereditary debt bondage as a distinct, culturally embedded mechanism that compels children into hazardous labor with lethal consequences.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Child-specific physiological vulnerability to industrial toxins\",\n      \"description\": \"Children's developing organs, metabolic pathways, and immune systems render them disproportionately susceptible to damage from industrial toxins commonly encountered in hazardous labor (e.g., lead in fireworks, chromium in tanneries, pesticides in agriculture, silica in stone polishing).\",\n      \"causal_pathway\": \"Exposure to toxins during critical developmental windows causes irreversible organ damage, neurodevelopmental impairment, respiratory disease, and cancer; children absorb higher doses per body weight, have less efficient detoxification mechanisms, and face cumulative lifetime exposure when work begins in early childhood; these biological vulnerabilities translate into elevated risks of premature mortality compared to adult workers.\",\n      \"case_relevance\": \"Indian child laborers are concentrated in industries with high toxic exposure—fireworks in Sivakasi, leather tanning in Kanpur, pesticide-heavy agriculture, and gemstone polishing in Jaipur—where safety standards are routinely ignored and children's heightened physiological vulnerability is not accounted for.\",\n      \"related_gc36_paragraphs\": [\n        \"24\",\n        \"26\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions persons with disabilities and general disease prevalence but does not specify the unique physiological vulnerabilities of children to particular industrial toxins, nor how developmental biology compounds the life-threatening risks of child labor in specific sectors.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Educational exclusion pipeline\",\n      \"description\": \"Systemic barriers to quality education—distance to schools, fees and hidden costs, language barriers, discriminatory practices, and poor school infrastructure—push children out of the education system and into hazardous labor as an economic necessity.\",\n      \"causal_pathway\": \"Families facing poverty weigh the opportunity cost of schooling against immediate income from child labor; when schools are inaccessible, unaffordable, or perceived as irrelevant, children are withdrawn to work; early entry into hazardous labor interrupts physical and cognitive development, increases exposure to workplace hazards, and reduces future earning potential, perpetuating poverty-driven vulnerability to life-threatening work.\",\n      \"case_relevance\": \"Despite progress under the Right to Education Act, millions of Indian children remain out of school or drop out early, particularly from marginalized rural and tribal communities. These children are overrepresented in hazardous labor sectors, where lack of education limits awareness of rights and recourse mechanisms.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"60\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 para 60 calls for special child protection measures and para 26 mentions poverty and homelessness, neither specifies the concrete educational exclusion pathway that funnels children into hazardous labor, nor the interplay between schooling deficits and life-threatening occupational exposure.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Supply chain opacity and transnational corporate complicity\",\n      \"description\": \"Globalized production networks fragment manufacturing across multiple tiers, obscuring the connection between multinational brands and the sub-contractors where child labor occurs in hazardous conditions, thereby diffusing accountability and weakening protective incentives.\",\n      \"causal_pathway\": \"Brands outsource production to tier-1 suppliers who further sub-contract to unregistered micro-producers; auditing and monitoring fail at lower tiers where child labor is concentrated; lack of transparency enables hazardous conditions to persist; when violations are discovered, brands can disclaim responsibility due to contractual distance, while affected children remain unprotected by either corporate or state mechanisms.\",\n      \"case_relevance\": \"Indian hazardous child labor feeds into global supply chains for textiles, gems and jewelry, fireworks, carpets, and leather goods. International buyers' demand for low-cost, flexible production creates pressure that cascades down to subcontractors who rely on child labor in unsafe settings, with limited traceability or accountability.\",\n      \"related_gc36_paragraphs\": [\n        \"22\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 para 22 mentions corporate responsibility and extraterritorial impacts, but does not elaborate the specific structural opacity of multi-tiered global supply chains, nor how this fragmentation functions as a causal mechanism that shields both corporations and states from accountability for life-threatening child labor conditions.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Corruption-facilitated impunity in labor enforcement\",\n      \"description\": \"Corruption within local enforcement agencies—bribery of labor inspectors, political patronage networks protecting hazardous enterprises, and judicial delays—creates a culture of impunity in which violations of child labor laws are systematically under-enforced.\",\n      \"causal_pathway\": \"Employers pay bribes to avoid inspections or penalties; local officials with political ties shield favored enterprises; cases that reach courts are delayed for years through procedural manipulation; the predictable lack of consequences incentivizes continued use of child labor in hazardous conditions, as the expected cost of compliance exceeds the expected cost of violations.\",\n      \"case_relevance\": \"Labor enforcement in India is hampered by understaffed inspectorates, political interference, and documented instances of bribery. In regions with entrenched child labor industries, enforcement failures are often linked to local power structures that benefit economically from the status quo.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"27\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 outlines the duty to investigate and prosecute, and mentions institutional safeguards, it does not specify how endemic corruption and political patronage function as systemic barriers that neutralize enforcement mechanisms and perpetuate life-threatening labor conditions for children.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Cultural normalization of child labor\",\n      \"description\": \"Deeply embedded social norms that view early work as morally virtuous, economically necessary, or preferable to idleness legitimize and perpetuate child labor, suppressing demand for protective interventions and discouraging reporting of abuses.\",\n      \"causal_pathway\": \"Community acceptance reduces stigma associated with child labor; parents perceive work as character-building or inevitable; teachers and officials tolerate absenteeism or dropouts; victims internalize the belief that their situation is natural and unchangeable; underreporting limits state awareness and intervention, allowing hazardous conditions to persist unchecked and normalize preventable deaths as 'occupational risks.'\",\n      \"case_relevance\": \"In many Indian communities, particularly in rural and artisanal sectors, child labor is culturally normalized across generations. This normalization dampens both individual resistance and collective action, making children less likely to seek help and authorities less likely to prioritize enforcement.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"61\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions discrimination and stigma in relation to diseases and disabilities but does not analyze cultural normalization of hazardous child labor as a distinct social mechanism that undermines protective obligations by shaping community attitudes, suppressing reporting, and eroding the perceived urgency of intervention.\",\n      \"type\": \"contextual factor\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786644831,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 3751,
+      "prompt_tokens": 12819,
+      "total_tokens": 16570,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1434
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

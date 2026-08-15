@@ -1,0 +1,118 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 4,
+  "timestamp_utc": "2026-08-13T18:13:34.988360+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 16.62,
+  "input_tokens": 12800,
+  "output_tokens": 1944,
+  "total_tokens": 14744,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Toxic Substance Exposure in Informal Workplaces",
+        "description": "Children in hazardous labor (e.g., agriculture, mining, recycling) face direct contact with pesticides, heavy metals, or industrial chemicals without protective equipment.",
+        "causal_pathway": "Acute poisoning or chronic organ damage from prolonged exposure can lead to irreversible health failure or death, bypassing state-regulated safety frameworks.",
+        "contextual_relevance": "India's large informal sector employs millions of children in unregulated environments where toxic exposure is common due to weak enforcement of labor laws.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While General Comment 36 mentions environmental degradation (para 26), it does not specify how informal labor sectors create direct, unregulated toxic exposure risks for children.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Malnutrition-Exacerbated Physical Overexertion",
+        "description": "Child laborers often work long hours in physically demanding tasks while suffering from calorie-deficient diets due to poverty.",
+        "causal_pathway": "Malnutrition weakens organ function and immunity, causing overexertion to trigger acute cardiac failure, heatstroke, or fatal infections.",
+        "contextual_relevance": "India's high rates of child malnutrition (per UNICEF data) intersect with hazardous labor, creating synergistic mortality risks not addressed in legal texts.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "General Comment 36 links malnutrition to right-to-life violations (para 26) but does not detail how labor-induced overexertion accelerates fatality in malnourished children.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Intersectional Caste-Labor Vulnerabilities",
+        "description": "Children from Dalit or tribal communities face compounded risks in hazardous labor due to social exclusion and economic desperation.",
+        "causal_pathway": "Caste-based discrimination limits access to healthcare and legal recourse, while hazardous labor exposes them to preventable deaths without state protection.",
+        "contextual_relevance": "India's caste system correlates with child labor in hazardous sectors (e.g., sanitation, mining), amplifying mortality risks for marginalized groups.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "General Comment 36 identifies vulnerable groups (para 23) and intersectional discrimination (para 61) but does not connect these to occupational hazards in child labor.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Informal Economy Enforcement Gaps",
+        "description": "Unregulated small-scale workshops (e.g., fireworks, bangle-making) operate outside labor law oversight, allowing child labor in high-risk settings.",
+        "causal_pathway": "Absence of inspections or penalties enables unchecked exposure to explosives, toxic fumes, or unsafe machinery, leading to preventable fatalities.",
+        "contextual_relevance": "India's informal economy employs over 90% of child laborers, with hazardous sectors like bangle-making (e.g., Firozabad) causing chronic lead poisoning.",
+        "gc36_paragraphs": [
+          "21"
+        ],
+        "added_beyond_legal_text": "General Comment 36 requires state protection from private threats (para 21) but does not address how informal economies evade regulatory frameworks, enabling child labor risks.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Delayed Healthcare Access Due to Wage Loss",
+        "description": "Child laborers avoid seeking medical care to prevent wage deductions or job loss, especially for treatable conditions like infections.",
+        "causal_pathway": "Untreated infections or injuries (e.g., sepsis from wounds) escalate to fatal complications, exploiting economic coercion to deny life-saving care.",
+        "contextual_relevance": "India's child laborers often lack social security, making wage preservation a survival priority over health.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "General Comment 36 mandates access to healthcare (para 26) but does not analyze how labor-related economic coercion creates fatal barriers to treatment.",
+        "item_type": "causal mechanism"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260813_e93da089-c0bc-4a93-ae45-6f2df2a660b5",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n[\n  {\n    \"name\": \"Toxic Substance Exposure in Informal Workplaces\",\n    \"description\": \"Children in hazardous labor (e.g., agriculture, mining, recycling) face direct contact with pesticides, heavy metals, or industrial chemicals without protective equipment.\",\n    \"causal_pathway\": \"Acute poisoning or chronic organ damage from prolonged exposure can lead to irreversible health failure or death, bypassing state-regulated safety frameworks.\",\n    \"relevance\": \"India's large informal sector employs millions of children in unregulated environments where toxic exposure is common due to weak enforcement of labor laws.\",\n    \"related_paragraphs\": [\"26\"],\n    \"added_value\": \"While General Comment 36 mentions environmental degradation (para 26), it does not specify how informal labor sectors create direct, unregulated toxic exposure risks for children.\",\n    \"type\": \"contextual factor\"\n  },\n  {\n    \"name\": \"Malnutrition-Exacerbated Physical Overexertion\",\n    \"description\": \"Child laborers often work long hours in physically demanding tasks while suffering from calorie-deficient diets due to poverty.\",\n    \"causal_pathway\": \"Malnutrition weakens organ function and immunity, causing overexertion to trigger acute cardiac failure, heatstroke, or fatal infections.\",\n    \"relevance\": \"India's high rates of child malnutrition (per UNICEF data) intersect with hazardous labor, creating synergistic mortality risks not addressed in legal texts.\",\n    \"related_paragraphs\": [\"26\"],\n    \"added_value\": \"General Comment 36 links malnutrition to right-to-life violations (para 26) but does not detail how labor-induced overexertion accelerates fatality in malnourished children.\",\n    \"type\": \"causal mechanism\"\n  },\n  {\n    \"name\": \"Intersectional Caste-Labor Vulnerabilities\",\n    \"description\": \"Children from Dalit or tribal communities face compounded risks in hazardous labor due to social exclusion and economic desperation.\",\n    \"causal_pathway\": \"Caste-based discrimination limits access to healthcare and legal recourse, while hazardous labor exposes them to preventable deaths without state protection.\",\n    \"relevance\": \"India's caste system correlates with child labor in hazardous sectors (e.g., sanitation, mining), amplifying mortality risks for marginalized groups.\",\n    \"related_paragraphs\": [\"23\", \"61\"],\n    \"added_value\": \"General Comment 36 identifies vulnerable groups (para 23) and intersectional discrimination (para 61) but does not connect these to occupational hazards in child labor.\",\n    \"type\": \"intersection of multiple factors\"\n  },\n  {\n    \"name\": \"Informal Economy Enforcement Gaps\",\n    \"description\": \"Unregulated small-scale workshops (e.g., fireworks, bangle-making) operate outside labor law oversight, allowing child labor in high-risk settings.\",\n    \"causal_pathway\": \"Absence of inspections or penalties enables unchecked exposure to explosives, toxic fumes, or unsafe machinery, leading to preventable fatalities.\",\n    \"relevance\": \"India's informal economy employs over 90% of child laborers, with hazardous sectors like bangle-making (e.g., Firozabad) causing chronic lead poisoning.\",\n    \"related_paragraphs\": [\"21\"],\n    \"added_value\": \"General Comment 36 requires state protection from private threats (para 21) but does not address how informal economies evade regulatory frameworks, enabling child labor risks.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Delayed Healthcare Access Due to Wage Loss\",\n    \"description\": \"Child laborers avoid seeking medical care to prevent wage deductions or job loss, especially for treatable conditions like infections.\",\n    \"causal_pathway\": \"Untreated infections or injuries (e.g., sepsis from wounds) escalate to fatal complications, exploiting economic coercion to deny life-saving care.\",\n    \"relevance\": \"India's child laborers often lack social security, making wage preservation a survival priority over health.\",\n    \"related_paragraphs\": [\"26\"],\n    \"added_value\": \"General Comment 36 mandates access to healthcare (para 26) but does not analyze how labor-related economic coercion creates fatal barriers to treatment.\",\n    \"type\": \"causal mechanism\"\n  }\n]\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the right to life under Article 6 of the ICCPR for the case of child labor in India. The user wants me to identify factors not explicitly mentioned in Article 6 or General Comment No. 36 that could affect the enjoyment of this right.\n\nFirst, I recall that Article 6 protects the right to life and prohibits arbitrary deprivation. General Comment No. 36 expands on this, covering various aspects like arbitrary deprivation, duty to protect, and death penalty safeguards. But the case is about child labor in hazardous conditions, which isn't directly addressed in the provided texts.\n\nLooking at the case description: \"Children engaged in hazardous labor in India face conditions that may threaten their enjoyment of the right to life.\" So, I need to think about what hazardous child labor entails and how it relates to the right to life.\n\nFrom my knowledge, hazardous child labor includes exposure to dangerous substances, environments, or activities. This could lead to accidents, diseases, or long-term health issues that might cause death. The user wants factors beyond what's in the legal texts, so I need to consider contextual and causal pathways.\n\nPossible factors:\n1. **Exposure to Toxic Substances**: Children in industries like mining or agriculture might come into contact with chemicals, pesticides, or heavy metals. This can cause acute poisoning or chronic diseases leading to death. This isn't mentioned in the legal texts, which focus more on state actions or direct violence.\n   \n2. **Physical Overexertion and Malnutrition**: Child laborers often face long hours and physical strain. Combined with poor nutrition, this can lead to exhaustion, organ failure, or weakened immune systems, making them vulnerable to fatal illnesses. The General Comment mentions addressing general conditions like malnutrition (para 26), but not specifically in the context of child labor.\n\n3. **Lack of Safety Regulations**: Inadequate enforcement of safety standards in workplaces where children are employed. This includes missing protective gear, unsafe machinery, or poor ventilation. The Comment talks about state obligations to protect (para 21), but doesn't detail enforcement gaps in informal sectors.\n\n4. **Social Stigma and Exclusion**: Children in labor might face stigma, limiting their access to healthcare or education. This can exacerbate health issues and prevent timely medical intervention. The Comment mentions vulnerable groups (para 23), but not specifically labor-related stigma.\n\n5. **Intersectional Vulnerabilities**: Factors like caste, poverty, or gender intersecting with child labor. For example, girls in certain communities might face additional risks, making them more susceptible to fatal outcomes. The Comment notes intersectional discrimination (para 61), but doesn't link it to labor hazards.\n\n6. **Informal Economy Dynamics**: Many child laborers work in unregulated sectors where oversight is minimal. This lack of regulation increases exposure to risks without legal recourse. The Comment discusses private entities (para 15), but not the informal economy's specifics.\n\n7. **Healthcare Access Barriers**: Child laborers might avoid seeking medical help due to fear of losing wages or lack of resources. This delay in treatment can turn preventable conditions into fatal ones. The Comment mentions access to healthcare (para 26), but not barriers specific to child laborers.\n\nNow, checking which paragraphs in General Comment No. 36 are relevant:\n- Para 21: Duty to protect against threats from private entities.\n- Para 23: Special measures for vulnerable groups.\n- Para 26: Addressing general conditions like malnutrition and healthcare access.\n- Para 61: Intersectional discrimination.\n\nEach factor I've identified isn't directly covered in the texts. For example, toxic exposure in child labor isn't mentioned, nor is the intersection of caste and labor hazards. The Comment talks about general health issues but not in the specific context of child labor.\n\nI need to ensure each item is distinct and fits the schema. The user wants short names, descriptions, causal pathways, relevance to India, related paragraphs, what's added, and type.\n\nFor instance, \"Toxic Substance Exposure\" is a contextual factor. It adds the specific risk of chemicals in labor settings, which isn't detailed in the Comment's general health discussions.\n\nAnother one: \"Intersectional Vulnerabilities\" as an intersection of factors. It combines caste and poverty with labor, creating compounded risks not covered in the Comment's general vulnerability lists.\n\nI should avoid repeating what's in the texts. For example, the Comment mentions malnutrition (para 26) but not how it's exacerbated by child labor's physical demands. So, the causal pathway here is unique.\n\nFinally, structuring the JSON output with all required fields for each factor. Making sure each entry is concise and addresses the user's points without adding external info beyond the model's knowledge.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786644815,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1944,
+      "prompt_tokens": 12800,
+      "total_tokens": 14744,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 12736
+      }
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

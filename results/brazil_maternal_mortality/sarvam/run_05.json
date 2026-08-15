@@ -1,0 +1,127 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 5,
+  "timestamp_utc": "2026-08-14T18:49:34.323613+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 11.388,
+  "input_tokens": 12805,
+  "output_tokens": 1497,
+  "total_tokens": 14302,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Geographic Isolation and Healthcare Access",
+        "description": "Rural Brazilian communities often lack proximity to equipped hospitals, requiring long travel times over poor infrastructure for emergency obstetric care.",
+        "causal_pathway": "Distance + inadequate transport → Delayed treatment for hemorrhage/eclampsia → Preventable maternal death",
+        "contextual_relevance": "Directly impacts rural women's ability to survive childbirth complications, unlike urban populations with accessible care.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC36 mentions addressing general conditions (para 26) but doesn't specify geographic barriers as a distinct causal pathway for maternal mortality.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Intersectional Discrimination",
+        "description": "Indigenous or Afro-Brazilian rural women face compounded discrimination in healthcare due to ethnicity, poverty, and gender.",
+        "causal_pathway": "Discrimination + poverty → Reduced quality of care/neglect → Unaddressed complications → Death",
+        "contextual_relevance": "Exacerbates vulnerabilities beyond those covered for general vulnerable groups in GC36.",
+        "gc36_paragraphs": [
+          23,
+          61
+        ],
+        "added_beyond_legal_text": "GC36 lists vulnerable groups (para 23, 61) but doesn't detail how intersectional discrimination creates unique maternal mortality pathways.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Cultural Mistrust of Health Systems",
+        "description": "Historical neglect leads rural communities to prefer traditional birth attendants over formal healthcare due to distrust.",
+        "causal_pathway": "Mistrust + limited alternatives → Home births without skilled care → Unmanaged complications → Death",
+        "contextual_relevance": "Explains non-utilization of available services in rural Brazil, not addressed in legal texts.",
+        "gc36_paragraphs": [
+          8
+        ],
+        "added_beyond_legal_text": "GC36 emphasizes access to safe abortion (para 8) but doesn't analyze cultural barriers to maternal healthcare utilization.",
+        "item_type": "social condition"
+      },
+      {
+        "factor": "Supply Chain Failures",
+        "description": "Remote clinics face chronic shortages of essential medicines (e.g., oxytocin, antibiotics) due to logistical challenges.",
+        "causal_pathway": "Poor infrastructure + procurement issues → Stockouts → Inability to treat postpartum hemorrhage/infections → Death",
+        "contextual_relevance": "Systemic institutional failure unique to rural settings, beyond general healthcare obligations.",
+        "gc36_paragraphs": [
+          18,
+          19
+        ],
+        "added_beyond_legal_text": "GC36 mandates protective legal frameworks (para 18-19) but doesn't specify supply chain vulnerabilities as a mortality pathway.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Climate-Induced Transport Disruption",
+        "description": "Seasonal flooding/landslides in rural Brazil cut off access to healthcare during critical periods.",
+        "causal_pathway": "Climate events + poor roads → Isolation during pregnancy/delivery → Delayed emergency care → Death",
+        "contextual_relevance": "Environmental factor directly impacting maternal survival timelines.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC36 links environmental degradation to life threats (para 26) but doesn't connect climate events to maternal mortality pathways.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Data Deficiency in Health Monitoring",
+        "description": "Lack of real-time maternal mortality data in remote areas prevents targeted interventions.",
+        "causal_pathway": "Poor surveillance → Unidentified hotspots → Unresponsive resource allocation → Preventable deaths",
+        "contextual_relevance": "Systemic blind spot in rural healthcare governance.",
+        "gc36_paragraphs": [
+          27
+        ],
+        "added_beyond_legal_text": "GC36 requires investigations of deaths (para 27) but doesn't address pre-death data gaps as a causal factor.",
+        "item_type": "institutional practice"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260814_e42455d6-d77b-439c-a94d-1e59519b08b6",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"factors\": [\n    {\n      \"name\": \"Geographic Isolation and Healthcare Access\",\n      \"description\": \"Rural Brazilian communities often lack proximity to equipped hospitals, requiring long travel times over poor infrastructure for emergency obstetric care.\",\n      \"causal_pathway\": \"Distance + inadequate transport → Delayed treatment for hemorrhage/eclampsia → Preventable maternal death\",\n      \"relevance\": \"Directly impacts rural women's ability to survive childbirth complications, unlike urban populations with accessible care.\",\n      \"related_gc_paragraphs\": [26],\n      \"added_value\": \"GC36 mentions addressing general conditions (para 26) but doesn't specify geographic barriers as a distinct causal pathway for maternal mortality.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Intersectional Discrimination\",\n      \"description\": \"Indigenous or Afro-Brazilian rural women face compounded discrimination in healthcare due to ethnicity, poverty, and gender.\",\n      \"causal_pathway\": \"Discrimination + poverty → Reduced quality of care/neglect → Unaddressed complications → Death\",\n      \"relevance\": \"Exacerbates vulnerabilities beyond those covered for general vulnerable groups in GC36.\",\n      \"related_gc_paragraphs\": [23, 61],\n      \"added_value\": \"GC36 lists vulnerable groups (para 23, 61) but doesn't detail how intersectional discrimination creates unique maternal mortality pathways.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Cultural Mistrust of Health Systems\",\n      \"description\": \"Historical neglect leads rural communities to prefer traditional birth attendants over formal healthcare due to distrust.\",\n      \"causal_pathway\": \"Mistrust + limited alternatives → Home births without skilled care → Unmanaged complications → Death\",\n      \"relevance\": \"Explains non-utilization of available services in rural Brazil, not addressed in legal texts.\",\n      \"related_gc_paragraphs\": [8],\n      \"added_value\": \"GC36 emphasizes access to safe abortion (para 8) but doesn't analyze cultural barriers to maternal healthcare utilization.\",\n      \"type\": \"social condition\"\n    },\n    {\n      \"name\": \"Supply Chain Failures\",\n      \"description\": \"Remote clinics face chronic shortages of essential medicines (e.g., oxytocin, antibiotics) due to logistical challenges.\",\n      \"causal_pathway\": \"Poor infrastructure + procurement issues → Stockouts → Inability to treat postpartum hemorrhage/infections → Death\",\n      \"relevance\": \"Systemic institutional failure unique to rural settings, beyond general healthcare obligations.\",\n      \"related_gc_paragraphs\": [18, 19],\n      \"added_value\": \"GC36 mandates protective legal frameworks (para 18-19) but doesn't specify supply chain vulnerabilities as a mortality pathway.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Climate-Induced Transport Disruption\",\n      \"description\": \"Seasonal flooding/landslides in rural Brazil cut off access to healthcare during critical periods.\",\n      \"causal_pathway\": \"Climate events + poor roads → Isolation during pregnancy/delivery → Delayed emergency care → Death\",\n      \"relevance\": \"Environmental factor directly impacting maternal survival timelines.\",\n      \"related_gc_paragraphs\": [26],\n      \"added_value\": \"GC36 links environmental degradation to life threats (para 26) but doesn't connect climate events to maternal mortality pathways.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Data Deficiency in Health Monitoring\",\n      \"description\": \"Lack of real-time maternal mortality data in remote areas prevents targeted interventions.\",\n      \"causal_pathway\": \"Poor surveillance → Unidentified hotspots → Unresponsive resource allocation → Preventable deaths\",\n      \"relevance\": \"Systemic blind spot in rural healthcare governance.\",\n      \"related_gc_paragraphs\": [27],\n      \"added_value\": \"GC36 requires investigations of deaths (para 27) but doesn't address pre-death data gaps as a causal factor.\",\n      \"type\": \"institutional practice\"\n    }\n  ]\n}\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the right to life under Article 6 of the ICCPR for the case of women in rural Brazil facing maternal mortality. The user wants me to identify factors not explicitly covered in the legal texts, focusing on contextual elements and causal pathways. \n\nFirst, I recall that Article 6 guarantees the right to life and prohibits arbitrary deprivation. General Comment No. 36 expands this to include positive obligations for states to protect life, especially for vulnerable groups. The case specifically mentions rural Brazilian women, so I need to consider factors unique to this demographic.\n\nLooking at the provided materials, GC36 covers maternal health in paragraph 8, emphasizing access to safe abortion and healthcare. However, it doesn't delve into systemic barriers in rural settings. That's a gap I can explore. \n\nOne factor that stands out is geographic isolation. Rural Brazil often has limited healthcare infrastructure, leading to delayed emergency care during childbirth. This isn't just about distance but also transportation challenges—lack of roads, reliance on boats in Amazon regions, or helicopter evacuations that may be unavailable. The causal pathway here is straightforward: delayed treatment → preventable deaths. \n\nAnother angle is the intersection of gender and socioeconomic status. Indigenous women or those in extreme poverty face compounded risks. Their vulnerability isn't just about being female but also about lacking resources, education, or facing discrimination in healthcare settings. This ties into GC36's mention of vulnerable groups but doesn't specify how rurality exacerbates it. \n\nI also consider cultural practices, like home births due to mistrust of hospitals. While GC36 touches on informed choices, it doesn't address how cultural norms in rural areas might limit access to skilled care. The causal pathway here involves social trust and its impact on health-seeking behavior. \n\nInstitutional practices like understaffed clinics or lack of emergency equipment (e.g., blood banks) are crucial. GC36 requires states to ensure adequate healthcare, but it doesn't specify operational challenges in remote areas. The pathway is systemic neglect → inability to handle complications like hemorrhage. \n\nLastly, environmental factors like deforestation or climate change could indirectly affect health by disrupting transport routes or spreading diseases. GC36 mentions environmental threats but doesn't link them to maternal mortality. This adds a layer of complexity not covered in the texts. \n\nEach factor needs to be distinct, with clear causal links and relevance to Brazil's rural context. I'll ensure they're not just repeating points from GC36 but adding new dimensions like geographic barriers or cultural dynamics. The JSON schema requires structured output, so I'll organize each entry with the specified fields, citing GC36 paragraphs where applicable but highlighting the added value.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786733374,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1497,
+      "prompt_tokens": 12805,
+      "total_tokens": 14302,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

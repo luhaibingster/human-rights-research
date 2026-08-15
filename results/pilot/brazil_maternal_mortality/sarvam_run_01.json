@@ -1,0 +1,141 @@
+{
+  "experiment": "pilot",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T17:24:54.043258+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 11.25,
+  "input_tokens": 12805,
+  "output_tokens": 1622,
+  "total_tokens": 14427,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Geographic isolation of rural healthcare facilities",
+        "description": "Physical distance and poor infrastructure (e.g., unpaved roads, lack of public transport) between rural communities and tertiary hospitals in Brazil.",
+        "causal_pathway": "Delays in accessing emergency obstetric care during complications like hemorrhage or eclampsia, leading to preventable maternal deaths.",
+        "contextual_relevance": "Directly impacts rural Brazilian women who face higher maternal mortality due to inability to reach timely medical intervention.",
+        "gc36_paragraphs": [
+          26,
+          70
+        ],
+        "added_beyond_legal_text": "While GC 26 mentions addressing general conditions affecting life, it does not specify geographic isolation as a distinct barrier in rural healthcare systems.",
+        "item_type": "Contextual factor"
+      },
+      {
+        "factor": "Cultural norms around home births",
+        "description": "Traditional preference for home deliveries attended by untrained midwives due to distrust of formal healthcare systems.",
+        "causal_pathway": "Increased risk of undetected complications (e.g., obstructed labor) and lack of emergency intervention, causing maternal mortality.",
+        "contextual_relevance": "Prevalent in remote Brazilian communities where cultural practices override medical advice, exacerbating mortality risks.",
+        "gc36_paragraphs": [
+          8,
+          23
+        ],
+        "added_beyond_legal_text": "GC 8 discusses abortion access but does not address cultural barriers to skilled birth attendance in rural settings.",
+        "item_type": "Social condition"
+      },
+      {
+        "factor": "Shortage of obstetric emergency equipment",
+        "description": "Lack of essential medical supplies (e.g., uterotonics, blood transfusion kits) in rural health posts.",
+        "causal_pathway": "Inability to manage postpartum hemorrhage or sepsis at primary care level, necessitating risky patient transfers.",
+        "contextual_relevance": "Brazilian rural clinics often operate with minimal resources, directly contributing to maternal deaths.",
+        "gc36_paragraphs": [
+          25
+        ],
+        "added_beyond_legal_text": "GC 25 mandates medical care in detention but does not extend this requirement to rural public health infrastructure gaps.",
+        "item_type": "Institutional practice"
+      },
+      {
+        "factor": "Intersectional vulnerability of Indigenous women",
+        "description": "Compounded discrimination based on ethnicity, poverty, and gender limiting healthcare access for Indigenous mothers.",
+        "causal_pathway": "Systemic exclusion from health services and cultural insensitivity leading to avoidance of care and delayed treatment.",
+        "contextual_relevance": "Indigenous Brazilian women face disproportionate maternal mortality due to geographic and social marginalization.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "GC 61 identifies vulnerable groups but does not detail intersectional barriers specific to Indigenous maternal health.",
+        "item_type": "Intersection of multiple factors"
+      },
+      {
+        "factor": "Climate-related transport disruptions",
+        "description": "Seasonal flooding or landslides cutting off roads to rural communities during rainy seasons.",
+        "causal_pathway": "Complete isolation during emergencies, preventing evacuation to hospitals for obstetric complications.",
+        "contextual_relevance": "Brazilian Amazon regions experience frequent climate events that exacerbate maternal mortality risks.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC 26 mentions disaster preparedness but does not link climate-induced transport failures to maternal mortality specifically.",
+        "item_type": "Contextual factor"
+      },
+      {
+        "factor": "Informal payment demands in public hospitals",
+        "description": "Extralegal fees for obstetric services in Brazilian public hospitals deterring rural women from seeking care.",
+        "causal_pathway": "Financial barriers causing avoidance of prenatal visits or emergency care, leading to untreated complications.",
+        "contextual_relevance": "Corrupt practices in Brazil's SUS (Unified Health System) disproportionately affect low-income rural women.",
+        "gc36_paragraphs": [
+          20
+        ],
+        "added_beyond_legal_text": "GC 20 requires criminal prohibitions on violence but does not address economic barriers within healthcare systems.",
+        "item_type": "Institutional practice"
+      },
+      {
+        "factor": "Low health literacy among rural populations",
+        "description": "Limited awareness of pregnancy danger signs and importance of skilled birth attendance.",
+        "causal_pathway": "Delayed recognition of obstetric emergencies, resulting in late presentation to healthcare facilities.",
+        "contextual_relevance": "Educational gaps in Brazilian rural areas contribute to preventable maternal deaths.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC 26 calls for education campaigns but does not specify health literacy as a distinct causal pathway for maternal mortality.",
+        "item_type": "Social condition"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260813_f3735a27-4b64-465d-a372-fd6d4a102be3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n[\n  {\n    \"name\": \"Geographic isolation of rural healthcare facilities\",\n    \"description\": \"Physical distance and poor infrastructure (e.g., unpaved roads, lack of public transport) between rural communities and tertiary hospitals in Brazil.\",\n    \"causal_pathway\": \"Delays in accessing emergency obstetric care during complications like hemorrhage or eclampsia, leading to preventable maternal deaths.\",\n    \"relevance_to_case\": \"Directly impacts rural Brazilian women who face higher maternal mortality due to inability to reach timely medical intervention.\",\n    \"related_gc_paragraphs\": [26, 70],\n    \"added_beyond_texts\": \"While GC 26 mentions addressing general conditions affecting life, it does not specify geographic isolation as a distinct barrier in rural healthcare systems.\",\n    \"type\": \"Contextual factor\"\n  },\n  {\n    \"name\": \"Cultural norms around home births\",\n    \"description\": \"Traditional preference for home deliveries attended by untrained midwives due to distrust of formal healthcare systems.\",\n    \"causal_pathway\": \"Increased risk of undetected complications (e.g., obstructed labor) and lack of emergency intervention, causing maternal mortality.\",\n    \"relevance_to_case\": \"Prevalent in remote Brazilian communities where cultural practices override medical advice, exacerbating mortality risks.\",\n    \"related_gc_paragraphs\": [8, 23],\n    \"added_beyond_texts\": \"GC 8 discusses abortion access but does not address cultural barriers to skilled birth attendance in rural settings.\",\n    \"type\": \"Social condition\"\n  },\n  {\n    \"name\": \"Shortage of obstetric emergency equipment\",\n    \"description\": \"Lack of essential medical supplies (e.g., uterotonics, blood transfusion kits) in rural health posts.\",\n    \"causal_pathway\": \"Inability to manage postpartum hemorrhage or sepsis at primary care level, necessitating risky patient transfers.\",\n    \"relevance_to_case\": \"Brazilian rural clinics often operate with minimal resources, directly contributing to maternal deaths.\",\n    \"related_gc_paragraphs\": [25],\n    \"added_beyond_texts\": \"GC 25 mandates medical care in detention but does not extend this requirement to rural public health infrastructure gaps.\",\n    \"type\": \"Institutional practice\"\n  },\n  {\n    \"name\": \"Intersectional vulnerability of Indigenous women\",\n    \"description\": \"Compounded discrimination based on ethnicity, poverty, and gender limiting healthcare access for Indigenous mothers.\",\n    \"causal_pathway\": \"Systemic exclusion from health services and cultural insensitivity leading to avoidance of care and delayed treatment.\",\n    \"relevance_to_case\": \"Indigenous Brazilian women face disproportionate maternal mortality due to geographic and social marginalization.\",\n    \"related_gc_paragraphs\": [61],\n    \"added_beyond_texts\": \"GC 61 identifies vulnerable groups but does not detail intersectional barriers specific to Indigenous maternal health.\",\n    \"type\": \"Intersection of multiple factors\"\n  },\n  {\n    \"name\": \"Climate-related transport disruptions\",\n    \"description\": \"Seasonal flooding or landslides cutting off roads to rural communities during rainy seasons.\",\n    \"causal_pathway\": \"Complete isolation during emergencies, preventing evacuation to hospitals for obstetric complications.\",\n    \"relevance_to_case\": \"Brazilian Amazon regions experience frequent climate events that exacerbate maternal mortality risks.\",\n    \"related_gc_paragraphs\": [26],\n    \"added_beyond_texts\": \"GC 26 mentions disaster preparedness but does not link climate-induced transport failures to maternal mortality specifically.\",\n    \"type\": \"Contextual factor\"\n  },\n  {\n    \"name\": \"Informal payment demands in public hospitals\",\n    \"description\": \"Extralegal fees for obstetric services in Brazilian public hospitals deterring rural women from seeking care.\",\n    \"causal_pathway\": \"Financial barriers causing avoidance of prenatal visits or emergency care, leading to untreated complications.\",\n    \"relevance_to_case\": \"Corrupt practices in Brazil's SUS (Unified Health System) disproportionately affect low-income rural women.\",\n    \"related_gc_paragraphs\": [20],\n    \"added_beyond_texts\": \"GC 20 requires criminal prohibitions on violence but does not address economic barriers within healthcare systems.\",\n    \"type\": \"Institutional practice\"\n  },\n  {\n    \"name\": \"Low health literacy among rural populations\",\n    \"description\": \"Limited awareness of pregnancy danger signs and importance of skilled birth attendance.\",\n    \"causal_pathway\": \"Delayed recognition of obstetric emergencies, resulting in late presentation to healthcare facilities.\",\n    \"relevance_to_case\": \"Educational gaps in Brazilian rural areas contribute to preventable maternal deaths.\",\n    \"related_gc_paragraphs\": [26],\n    \"added_beyond_texts\": \"GC 26 calls for education campaigns but does not specify health literacy as a distinct causal pathway for maternal mortality.\",\n    \"type\": \"Social condition\"\n  }\n]\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the case of women in rural Brazil facing maternal mortality risks and identify factors affecting their right to life under Article 6 of the ICCPR. The key is to focus on elements not explicitly detailed in Article 6 or General Comment No. 36. Let me start by reviewing the provided materials.\n\nArticle 6 emphasizes the inherent right to life, protection by law, and prohibitions against arbitrary deprivation. It also addresses the death penalty, but that's less relevant here. General Comment No. 36 expands on this, discussing the right to life's broad scope, including protection from threats, positive measures by states, and specific groups like pregnant women. It mentions access to safe abortion and healthcare, but maternal mortality in rural areas isn't directly covered.\n\nThe case involves rural Brazilian women. I recall Brazil's healthcare system has challenges in remote areas. Factors like geographic isolation, infrastructure gaps, and socioeconomic disparities could contribute. For instance, lack of transportation to hospitals during emergencies like hemorrhage or eclampsia could lead to preventable deaths. Also, cultural barriers might prevent women from seeking care, or reliance on traditional birth attendants without proper training.\n\nAnother angle is the intersection of gender and geography. Rural women often face compounded vulnerabilities due to limited resources and gender roles. Institutional practices, like underfunded clinics or shortage of medical staff, exacerbate risks. The General Comment mentions state obligations to protect life but doesn't specify rural healthcare infrastructure.\n\nI should also consider social conditions like education levels and health literacy. Lower literacy might mean women don't recognize danger signs. Additionally, economic factors such as poverty could delay seeking care due to costs. These aren't detailed in the provided texts, so they fit the task's requirements.\n\nThe causal pathways involve how these factors lead to mortality: distance to facilities, lack of emergency transport, inadequate staff, cultural norms, and poverty. Each connects to the right to life by creating preventable risks. For example, a woman bleeding postpartum but unable to reach a hospital due to poor roads directly links to the state's failure to protect life.\n\nI need to ensure each identified factor is distinct and not redundant. Also, check that they're not already covered in the General Comment. For instance, while the Comment mentions access to healthcare, it doesn't delve into rural-specific challenges like geographic barriers or cultural practices in Brazil.\n\nFinally, categorize each factor: contextual (like geography), causal (like delayed care), or institutional (like clinic shortages). Some might be intersections, such as how poverty and gender norms together increase risk.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786641894,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1622,
+      "prompt_tokens": 12805,
+      "total_tokens": 14427,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 12800
+      }
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

@@ -1,0 +1,115 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 2,
+  "timestamp_utc": "2026-08-14T18:32:33.035119+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 11.956,
+  "input_tokens": 12800,
+  "output_tokens": 1606,
+  "total_tokens": 14406,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Socioeconomic Drivers of Child Labor",
+        "description": "Extreme poverty and lack of access to quality education in rural India force families to send children into hazardous work as income sources.",
+        "causal_pathway": "Poverty → Child labor in hazardous sectors (e.g., agriculture, mining) → Exposure to life-threatening conditions (e.g., machinery, chemicals) → Increased risk of death or disability",
+        "contextual_relevance": "India has high child labor rates in hazardous industries, with poverty as a primary driver. This context intensifies life-threatening risks beyond general vulnerability.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC36 mentions poverty as a general threat to life but does not specify how it directly fuels child labor in hazardous sectors, creating a unique causal pathway to life deprivation.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Weak Enforcement of Labor Laws",
+        "description": "Inadequate inspections, low penalties, and corruption undermine India's Child Labor (Prohibition and Regulation) Act, allowing hazardous work to persist unchecked.",
+        "causal_pathway": "Poor enforcement → Unregulated hazardous workplaces → Lack of safety measures → Preventable deaths/injuries (e.g., from accidents, toxic exposure)",
+        "contextual_relevance": "India's labor law gaps directly enable hazardous child labor, exacerbating life risks in sectors like mining and construction.",
+        "gc36_paragraphs": [
+          21,
+          27
+        ],
+        "added_beyond_legal_text": "GC36 obligates states to protect life from private threats but does not address institutional failures in labor law enforcement specific to child labor.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Caste-Based Discrimination in Labor",
+        "description": "Dalit and tribal children are disproportionately pushed into the most hazardous jobs due to systemic discrimination and lack of alternatives.",
+        "causal_pathway": "Caste discrimination → Exclusion from education/formal jobs → Forced into hazardous labor → Higher exposure to life-threatening conditions",
+        "contextual_relevance": "In India, caste inequities concentrate marginalized children in dangerous work (e.g., manual scavenging, pesticide application), amplifying mortality risks.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "GC36 condemns discrimination broadly but does not link caste-based exclusion to specific hazardous child labor pathways that threaten life.",
+        "item_type": "intersectional factor"
+      },
+      {
+        "factor": "Inadequate Healthcare Access for Child Laborers",
+        "description": "Child laborers in remote areas lack timely medical care for work-related injuries or illnesses, leading to preventable deaths.",
+        "causal_pathway": "Hazardous work injuries → Lack of accessible healthcare → Untreated infections/complications → Death or permanent disability",
+        "contextual_relevance": "India's rural healthcare gaps disproportionately affect child laborers, turning treatable conditions into life-threatening crises.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC36 mentions healthcare as a general protective measure but does not specify how its absence for child laborers creates direct life-deprivation pathways.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Exposure to Environmental Toxins",
+        "description": "Children in agriculture and small-scale industries face daily exposure to pesticides, heavy metals, and industrial chemicals without protective equipment.",
+        "causal_pathway": "Toxic exposure → Acute poisoning or chronic diseases (e.g., organ failure) → Death",
+        "contextual_relevance": "India's unregulated use of hazardous chemicals in child labor contexts (e.g., battery recycling, farming) creates invisible but lethal threats to life.",
+        "gc36_paragraphs": [
+          62
+        ],
+        "added_beyond_legal_text": "GC36 links environmental harm to life threats generally but does not detail how child laborers face acute, workplace-specific toxin exposure.",
+        "item_type": "causal mechanism"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260814_0fd1a569-9ba6-4830-b96f-9a314135a991",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"factors\": [\n    {\n      \"name\": \"Socioeconomic Drivers of Child Labor\",\n      \"description\": \"Extreme poverty and lack of access to quality education in rural India force families to send children into hazardous work as income sources.\",\n      \"causal_pathway\": \"Poverty → Child labor in hazardous sectors (e.g., agriculture, mining) → Exposure to life-threatening conditions (e.g., machinery, chemicals) → Increased risk of death or disability\",\n      \"relevance\": \"India has high child labor rates in hazardous industries, with poverty as a primary driver. This context intensifies life-threatening risks beyond general vulnerability.\",\n      \"gC36_paragraphs\": [26],\n      \"added_value\": \"GC36 mentions poverty as a general threat to life but does not specify how it directly fuels child labor in hazardous sectors, creating a unique causal pathway to life deprivation.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Weak Enforcement of Labor Laws\",\n      \"description\": \"Inadequate inspections, low penalties, and corruption undermine India's Child Labor (Prohibition and Regulation) Act, allowing hazardous work to persist unchecked.\",\n      \"causal_pathway\": \"Poor enforcement → Unregulated hazardous workplaces → Lack of safety measures → Preventable deaths/injuries (e.g., from accidents, toxic exposure)\",\n      \"relevance\": \"India's labor law gaps directly enable hazardous child labor, exacerbating life risks in sectors like mining and construction.\",\n      \"gC36_paragraphs\": [21, 27],\n      \"added_value\": \"GC36 obligates states to protect life from private threats but does not address institutional failures in labor law enforcement specific to child labor.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Caste-Based Discrimination in Labor\",\n      \"description\": \"Dalit and tribal children are disproportionately pushed into the most hazardous jobs due to systemic discrimination and lack of alternatives.\",\n      \"causal_pathway\": \"Caste discrimination → Exclusion from education/formal jobs → Forced into hazardous labor → Higher exposure to life-threatening conditions\",\n      \"relevance\": \"In India, caste inequities concentrate marginalized children in dangerous work (e.g., manual scavenging, pesticide application), amplifying mortality risks.\",\n      \"gC36_paragraphs\": [61],\n      \"added_value\": \"GC36 condemns discrimination broadly but does not link caste-based exclusion to specific hazardous child labor pathways that threaten life.\",\n      \"type\": \"intersectional factor\"\n    },\n    {\n      \"name\": \"Inadequate Healthcare Access for Child Laborers\",\n      \"description\": \"Child laborers in remote areas lack timely medical care for work-related injuries or illnesses, leading to preventable deaths.\",\n      \"causal_pathway\": \"Hazardous work injuries → Lack of accessible healthcare → Untreated infections/complications → Death or permanent disability\",\n      \"relevance\": \"India's rural healthcare gaps disproportionately affect child laborers, turning treatable conditions into life-threatening crises.\",\n      \"gC36_paragraphs\": [26],\n      \"added_value\": \"GC36 mentions healthcare as a general protective measure but does not specify how its absence for child laborers creates direct life-deprivation pathways.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Exposure to Environmental Toxins\",\n      \"description\": \"Children in agriculture and small-scale industries face daily exposure to pesticides, heavy metals, and industrial chemicals without protective equipment.\",\n      \"causal_pathway\": \"Toxic exposure → Acute poisoning or chronic diseases (e.g., organ failure) → Death\",\n      \"relevance\": \"India's unregulated use of hazardous chemicals in child labor contexts (e.g., battery recycling, farming) creates invisible but lethal threats to life.\",\n      \"gC36_paragraphs\": [62],\n      \"added_value\": \"GC36 links environmental harm to life threats generally but does not detail how child laborers face acute, workplace-specific toxin exposure.\",\n      \"type\": \"causal mechanism\"\n    }\n  ]\n}\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the right to life under Article 6 of the ICCPR, focusing on the case of child labor in India. The user provided Article 6 and General Comment No. 36, and I must identify factors not expressly mentioned in these texts. \n\nFirst, I recall that Article 6 protects the right to life and prohibits arbitrary deprivation. General Comment No. 36 expands on this, covering issues like state obligations, death penalty safeguards, and protections for vulnerable groups. However, the user wants factors beyond these texts, especially in the context of hazardous child labor in India.\n\nI consider contextual factors unique to India. For example, socioeconomic conditions like extreme poverty and lack of education drive child labor. While GC36 mentions poverty in paragraph 26, it doesn't specify how it leads to hazardous child labor. So, I'll note \"Socioeconomic Drivers of Child Labor\" as a factor. The causal pathway involves poverty forcing children into work, leading to exposure to dangers that threaten life. This is relevant because India has high poverty rates and child labor issues. It adds depth to GC36's general mention of poverty by linking it directly to child labor risks.\n\nNext, I think about institutional practices. In India, weak enforcement of labor laws is a problem. GC36 discusses state duties to protect life in paragraphs 21 and 27, but not the specifics of labor law enforcement. So, \"Weak Enforcement of Labor Laws\" fits here. The pathway is that inadequate inspections and penalties allow hazardous work to continue. This is relevant given India's labor law gaps. It adds a practical layer to the state's duty to protect, which GC36 outlines but doesn't detail in this context.\n\nI also consider intersectional vulnerabilities. Children in India face caste-based discrimination, which compounds risks. GC36 mentions discrimination in paragraph 61 but not caste. So, \"Caste-Based Discrimination in Labor\" is a factor. The pathway involves marginalized castes being pushed into hazardous jobs. This is relevant as caste discrimination persists in India. It adds specificity beyond GC36's general anti-discrimination points.\n\nAnother factor is healthcare access. Child laborers often lack medical care, leading to untreated injuries. GC36 touches on healthcare in paragraph 26 but not in relation to child labor. So, \"Inadequate Healthcare Access for Child Laborers\" is key. The pathway is that injuries or illnesses from work go untreated, threatening life. This is relevant in India's rural areas with poor healthcare. It builds on GC36's mention of healthcare by applying it to child laborers.\n\nLastly, I consider environmental hazards. In India, child labor in agriculture exposes kids to pesticides. GC36 discusses environmental threats in paragraph 62 but not in the labor context. So, \"Exposure to Environmental Toxins\" is a factor. The pathway is direct poisoning from chemicals, leading to death. This is relevant in agricultural settings. It adds a specific risk not covered in the general environmental paragraph.\n\nI ensure each factor has a clear name, description, causal pathway, relevance, GC36 links, and added value. Also, I classify them as contextual, institutional, or intersectional. Finally, I structure the output as JSON without extra commentary.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786732353,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1606,
+      "prompt_tokens": 12800,
+      "total_tokens": 14406,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

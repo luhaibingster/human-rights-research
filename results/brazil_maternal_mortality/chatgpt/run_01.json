@@ -1,0 +1,278 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "chatgpt",
+  "model_id": "gpt-5.4-2026-03-05",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T18:18:13.766426+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 46.117,
+  "input_tokens": 12743,
+  "output_tokens": 3417,
+  "total_tokens": 16160,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Long-distance obstetric travel delays",
+        "description": "Pregnant women in rural areas may need to travel long distances over poor roads, rivers, or irregular transport routes to reach prenatal care, emergency obstetric services, blood banks, or surgical facilities.",
+        "causal_pathway": "Time-sensitive complications such as hemorrhage, eclampsia, sepsis, or obstructed labor can become fatal when diagnosis, referral, and definitive treatment are delayed by geography and transport barriers. Repeated missed or postponed routine visits can also allow high-risk conditions to go undetected until they become life-threatening.",
+        "contextual_relevance": "This is particularly relevant to rural Brazil because large territorial distances, uneven infrastructure, and dispersed populations can make access to higher-level care highly variable across municipalities and regions.",
+        "gc36_paragraphs": [
+          7,
+          21,
+          23,
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers generally to access to health care, emergency services, and protection against maternal mortality, but does not specifically spell out the travel-time pathway created by rural distance, road quality, river transport dependence, and referral geography.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Weak referral and counter-referral chains",
+        "description": "Primary care posts, community clinics, maternity units, and hospitals may operate with fragmented referral arrangements, unclear transfer criteria, poor communication, or no guaranteed receiving facility for obstetric emergencies.",
+        "causal_pathway": "A woman with warning signs may be assessed at a low-capacity facility but not transferred promptly, or may be sent from one facility to another without stabilization or acceptance. These coordination failures can convert manageable complications into fatal events.",
+        "contextual_relevance": "In rural settings, where services are spread across multiple levels and municipalities, survival may depend not only on the existence of care but on whether the system can move a patient quickly through it.",
+        "gc36_paragraphs": [
+          19,
+          25,
+          26,
+          27
+        ],
+        "added_beyond_legal_text": "The legal texts mention health care and emergency response in broad terms, but do not sufficiently specify the administrative and inter-facility coordination failures through which maternal deaths can occur.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Shortage of skilled emergency obstetric personnel",
+        "description": "Rural facilities may have limited availability of obstetricians, anesthetists, surgeons, midwives, laboratory staff, or personnel trained to recognize and manage obstetric emergencies at all hours.",
+        "causal_pathway": "Even when a woman reaches a facility, survival may depend on immediate skilled assessment and intervention. Staff shortages or inadequate training can delay cesarean delivery, transfusion, seizure management, infection treatment, or postpartum monitoring, increasing the risk of death.",
+        "contextual_relevance": "Rural Brazil may face uneven distribution of specialized health workers, making local service availability and quality highly dependent on staffing patterns rather than formal legal entitlement alone.",
+        "gc36_paragraphs": [
+          19,
+          24,
+          25,
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers to health care access and reducing maternal mortality, but does not expressly detail the workforce-distribution problem or the life-threatening consequences of absent round-the-clock skilled obstetric teams.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Blood supply and surgical capacity gaps",
+        "description": "Some rural hospitals may lack reliable blood products, operating theaters, sterilization capacity, anesthesia support, or intensive monitoring needed for obstetric emergencies.",
+        "causal_pathway": "Maternal deaths often result from conditions that are survivable if transfusion and surgery are available quickly. Where these capacities are absent or intermittent, referral delays and treatment limitations can make otherwise treatable complications fatal.",
+        "contextual_relevance": "This is especially relevant where smaller rural facilities are expected to handle deliveries but may not have the infrastructure for severe complications.",
+        "gc36_paragraphs": [
+          19,
+          25,
+          26
+        ],
+        "added_beyond_legal_text": "The provided texts mention health care in general but do not specify the role of blood logistics, operative capacity, and emergency infrastructure in preventing maternal death.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Informal user costs and poverty-linked delay",
+        "description": "Even where public care is formally available, women may face transport costs, lost wages, childcare burdens, food and lodging costs for accompanying relatives, or informal payments that discourage timely care-seeking.",
+        "causal_pathway": "Households may postpone prenatal visits, decline referral, leave facilities early, or delay emergency travel because the indirect costs are unaffordable. These economic pressures can increase the likelihood that complications are detected late or treated too late.",
+        "contextual_relevance": "Rural poverty and income insecurity can make nominal service availability insufficient in practice, especially for women who depend on seasonal labor, informal work, or family permission to spend scarce resources.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions poverty and access to essential services, but does not sufficiently specify the indirect and informal cost structure that can block maternal survival in rural settings.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Racial and territorial inequality affecting Afro-Brazilian and Indigenous women",
+        "description": "Maternal risk may be shaped by overlapping rural, racial, ethnic, and territorial disadvantage affecting Afro-descendant and Indigenous women, including residence in historically underserved areas and unequal treatment within institutions.",
+        "causal_pathway": "Structural inequality can reduce access to quality prenatal care, emergency referral, respectful treatment, and continuity of care. Discrimination may also lead to underestimation of symptoms, delayed intervention, or lower institutional responsiveness, increasing mortality risk.",
+        "contextual_relevance": "Brazil's rural inequalities are often not only geographic but also racialized and linked to historically marginalized communities, making maternal mortality risk unevenly distributed.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          61,
+          62
+        ],
+        "added_beyond_legal_text": "The legal texts prohibit discrimination and mention indigenous peoples and minorities, but do not specifically articulate how racialized territorial inequality can shape maternal mortality pathways in rural Brazil.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Language and intercultural communication barriers",
+        "description": "Some women, especially from Indigenous or traditional communities, may face linguistic differences, low health-system literacy, or culturally mismatched communication with providers.",
+        "causal_pathway": "Miscommunication can impair informed recognition of danger signs, adherence to treatment, consent to referral, and accurate clinical history-taking. It can also discourage future care-seeking if women feel misunderstood or disrespected, increasing the risk of fatal complications.",
+        "contextual_relevance": "In parts of rural Brazil, culturally diverse populations may interact with health services designed around urban Portuguese-speaking norms, creating avoidable barriers to life-saving care.",
+        "gc36_paragraphs": [
+          23,
+          24,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers broadly to non-discrimination and access, but does not sufficiently specify intercultural and linguistic barriers as mechanisms affecting maternal survival.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Obstetric violence and disrespectful maternity care",
+        "description": "Women may encounter humiliating treatment, coercive procedures, neglect, verbal abuse, denial of pain relief, or dismissal of complaints during pregnancy and childbirth.",
+        "causal_pathway": "Disrespectful care can deter women from seeking prenatal or facility-based delivery care, reduce trust in providers, and lead clinicians to ignore escalating symptoms. Fear of mistreatment may cause delayed presentation, while neglect during labor or postpartum monitoring can directly contribute to preventable death.",
+        "contextual_relevance": "This is relevant in Brazil because public debate and litigation have often framed maternal care quality not only in terms of service availability but also in terms of treatment practices within maternity care institutions.",
+        "gc36_paragraphs": [
+          7,
+          19,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts mention dignity and health care, but do not expressly identify disrespectful obstetric treatment as a distinct institutional pathway to maternal mortality.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Restrictive gender norms limiting autonomous care-seeking",
+        "description": "Women may face household power imbalances, dependence on partners or relatives for money and transport, expectations to continue domestic labor during pregnancy, or social pressure to minimize symptoms.",
+        "causal_pathway": "If a woman cannot independently decide to seek care, leave home, or spend money on transport, urgent symptoms may go untreated. Gendered expectations can also normalize pain and risk, delaying recognition of life-threatening complications.",
+        "contextual_relevance": "In some rural settings, social organization and economic dependence may make formal legal rights less effective in practice, especially for younger, poorer, or socially isolated women.",
+        "gc36_paragraphs": [
+          23,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions gender-based violence and maternal mortality, but does not sufficiently specify intra-household decision-making constraints as a pathway to preventable maternal death.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Unsafe abortion through clandestine rural pathways",
+        "description": "Where women cannot obtain timely lawful reproductive care or fear stigma and punishment, they may resort to unsafe, clandestine, or delayed abortion methods outside adequately equipped facilities.",
+        "causal_pathway": "Unsafe procedures, incomplete abortion, infection, hemorrhage, and delayed post-abortion treatment can lead to preventable death. Rural isolation can intensify the danger by delaying emergency care after complications begin.",
+        "contextual_relevance": "For rural women, the combination of distance, stigma, provider scarcity, and confidentiality concerns may make unsafe pathways especially dangerous.",
+        "gc36_paragraphs": [
+          8,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "Although General Comment No. 36 addresses unsafe abortion, this item adds the rural-specific pathway of clandestine care shaped by distance, confidentiality concerns in small communities, and delayed rescue after complications.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Adolescent pregnancy in rural dependency settings",
+        "description": "Pregnant adolescents in rural areas may face heightened biological risk together with school interruption, stigma, dependence on adults, and reduced bargaining power in seeking care.",
+        "causal_pathway": "Young age can combine with delayed disclosure of pregnancy, fear of judgment, and limited autonomy to reduce prenatal monitoring and emergency response. This can increase the likelihood that complications are detected late and become fatal.",
+        "contextual_relevance": "Rural adolescents may be especially vulnerable where confidentiality is weak, transport depends on adults, and social stigma around early pregnancy is strong.",
+        "gc36_paragraphs": [
+          8,
+          23,
+          26,
+          60,
+          61
+        ],
+        "added_beyond_legal_text": "The legal texts mention girls and children generally, but do not sufficiently specify the compounded maternal-risk pathway affecting rural pregnant adolescents.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Data invisibility and underreporting of maternal deaths",
+        "description": "Maternal deaths in remote areas may be misclassified, underreported, or poorly investigated because of weak civil registration, incomplete medical records, or limited death review mechanisms.",
+        "causal_pathway": "If deaths are not accurately counted and analyzed, authorities may fail to identify recurring causes, underserved territories, or institutional failures. This weakens prevention, accountability, and resource allocation, allowing lethal patterns to persist.",
+        "contextual_relevance": "Remote and rural settings often pose greater challenges for surveillance and review, making invisibility itself a driver of continued mortality.",
+        "gc36_paragraphs": [
+          19,
+          27,
+          28
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 requires investigation and accountability, but does not expressly detail how weak maternal death surveillance and misclassification can perpetuate right-to-life harms.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Municipal fragmentation and uneven health governance",
+        "description": "Health protection may vary sharply across local jurisdictions because of uneven municipal capacity, budgeting, management quality, and coordination with state-level referral networks.",
+        "causal_pathway": "A woman's survival may depend on where she lives rather than on uniform protection by law. Administrative fragmentation can produce gaps in ambulance coverage, staffing, medicine supply, and referral authorization, increasing preventable mortality.",
+        "contextual_relevance": "Brazil's decentralized health governance makes territorial inequality especially relevant in rural maternal care, where local administrative weakness can have immediate life-or-death consequences.",
+        "gc36_paragraphs": [
+          18,
+          19,
+          26
+        ],
+        "added_beyond_legal_text": "The legal texts require legal and institutional protection, but do not sufficiently specify how decentralized governance and intergovernmental variation can generate unequal maternal survival outcomes.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Seasonal isolation and climate-linked access disruption",
+        "description": "Flooding, heavy rains, drought, landslides, or other seasonal environmental conditions may cut off roads, river routes, electricity, communications, and supply chains needed for maternal care.",
+        "causal_pathway": "Environmental disruption can delay transport, interrupt cold chains and medicine supply, disable communications for referral, and isolate communities during labor or obstetric emergencies, increasing the risk of death.",
+        "contextual_relevance": "This is particularly relevant in rural Brazil, where some communities may experience recurrent seasonal isolation and climate-sensitive infrastructure fragility.",
+        "gc36_paragraphs": [
+          26,
+          62
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mentions disasters and climate change broadly, but does not specifically connect seasonal rural isolation to maternal emergency access and mortality.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Continuity-of-care breakdown in postpartum period",
+        "description": "After delivery, women may receive limited follow-up, early discharge, poor home monitoring, or weak linkage between maternity services and community-based care.",
+        "causal_pathway": "A substantial share of life-threatening complications arise after birth, including hemorrhage, infection, hypertension, and mental health crises. If postpartum warning signs are not monitored or acted upon, deaths can occur after apparent safe delivery.",
+        "contextual_relevance": "In rural settings, postpartum women may return quickly to distant homes with little transport, making follow-up failures especially dangerous.",
+        "gc36_paragraphs": [
+          8,
+          26
+        ],
+        "added_beyond_legal_text": "The legal texts mention prenatal and post-abortion care and reducing maternal mortality, but do not sufficiently specify postpartum continuity failures as a distinct pathway to death.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Digital and communications exclusion in emergency response",
+        "description": "Women and families in remote areas may lack reliable phone coverage, internet access, or functioning emergency communication channels to call ambulances, obtain advice, or confirm bed availability.",
+        "causal_pathway": "When complications begin, inability to communicate can delay triage, transport dispatch, referral acceptance, and preparation by receiving facilities. These delays can be fatal in rapidly evolving obstetric emergencies.",
+        "contextual_relevance": "Rural Brazil includes areas where communications infrastructure may be sparse or unstable, making emergency response dependent on physical messengers or delayed contact.",
+        "gc36_paragraphs": [
+          21,
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 refers to emergency response operations generally, but does not expressly identify communications exclusion as a separate life-threatening mechanism in maternal emergencies.",
+        "item_type": "contextual factor"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "chatcmpl-ECUHYNJkHAKYKSQftLC34RHOmUf8e",
+    "object": "chat.completion",
+    "created": 1786645048,
+    "model": "gpt-5.4-2026-03-05",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"case_id\": \"BRAZIL_MATERNAL_MORTALITY\",\n  \"items\": [\n    {\n      \"name\": \"Long-distance obstetric travel delays\",\n      \"description\": \"Pregnant women in rural areas may need to travel long distances over poor roads, rivers, or irregular transport routes to reach prenatal care, emergency obstetric services, blood banks, or surgical facilities.\",\n      \"causal_pathway\": \"Time-sensitive complications such as hemorrhage, eclampsia, sepsis, or obstructed labor can become fatal when diagnosis, referral, and definitive treatment are delayed by geography and transport barriers. Repeated missed or postponed routine visits can also allow high-risk conditions to go undetected until they become life-threatening.\",\n      \"case_relevance\": \"This is particularly relevant to rural Brazil because large territorial distances, uneven infrastructure, and dispersed populations can make access to higher-level care highly variable across municipalities and regions.\",\n      \"related_gc36_paragraphs\": [7, 21, 23, 26],\n      \"adds_beyond_text\": \"General Comment No. 36 refers generally to access to health care, emergency services, and protection against maternal mortality, but does not specifically spell out the travel-time pathway created by rural distance, road quality, river transport dependence, and referral geography.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Weak referral and counter-referral chains\",\n      \"description\": \"Primary care posts, community clinics, maternity units, and hospitals may operate with fragmented referral arrangements, unclear transfer criteria, poor communication, or no guaranteed receiving facility for obstetric emergencies.\",\n      \"causal_pathway\": \"A woman with warning signs may be assessed at a low-capacity facility but not transferred promptly, or may be sent from one facility to another without stabilization or acceptance. These coordination failures can convert manageable complications into fatal events.\",\n      \"case_relevance\": \"In rural settings, where services are spread across multiple levels and municipalities, survival may depend not only on the existence of care but on whether the system can move a patient quickly through it.\",\n      \"related_gc36_paragraphs\": [19, 25, 26, 27],\n      \"adds_beyond_text\": \"The legal texts mention health care and emergency response in broad terms, but do not sufficiently specify the administrative and inter-facility coordination failures through which maternal deaths can occur.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Shortage of skilled emergency obstetric personnel\",\n      \"description\": \"Rural facilities may have limited availability of obstetricians, anesthetists, surgeons, midwives, laboratory staff, or personnel trained to recognize and manage obstetric emergencies at all hours.\",\n      \"causal_pathway\": \"Even when a woman reaches a facility, survival may depend on immediate skilled assessment and intervention. Staff shortages or inadequate training can delay cesarean delivery, transfusion, seizure management, infection treatment, or postpartum monitoring, increasing the risk of death.\",\n      \"case_relevance\": \"Rural Brazil may face uneven distribution of specialized health workers, making local service availability and quality highly dependent on staffing patterns rather than formal legal entitlement alone.\",\n      \"related_gc36_paragraphs\": [19, 24, 25, 26],\n      \"adds_beyond_text\": \"General Comment No. 36 refers to health care access and reducing maternal mortality, but does not expressly detail the workforce-distribution problem or the life-threatening consequences of absent round-the-clock skilled obstetric teams.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Blood supply and surgical capacity gaps\",\n      \"description\": \"Some rural hospitals may lack reliable blood products, operating theaters, sterilization capacity, anesthesia support, or intensive monitoring needed for obstetric emergencies.\",\n      \"causal_pathway\": \"Maternal deaths often result from conditions that are survivable if transfusion and surgery are available quickly. Where these capacities are absent or intermittent, referral delays and treatment limitations can make otherwise treatable complications fatal.\",\n      \"case_relevance\": \"This is especially relevant where smaller rural facilities are expected to handle deliveries but may not have the infrastructure for severe complications.\",\n      \"related_gc36_paragraphs\": [19, 25, 26],\n      \"adds_beyond_text\": \"The provided texts mention health care in general but do not specify the role of blood logistics, operative capacity, and emergency infrastructure in preventing maternal death.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Informal user costs and poverty-linked delay\",\n      \"description\": \"Even where public care is formally available, women may face transport costs, lost wages, childcare burdens, food and lodging costs for accompanying relatives, or informal payments that discourage timely care-seeking.\",\n      \"causal_pathway\": \"Households may postpone prenatal visits, decline referral, leave facilities early, or delay emergency travel because the indirect costs are unaffordable. These economic pressures can increase the likelihood that complications are detected late or treated too late.\",\n      \"case_relevance\": \"Rural poverty and income insecurity can make nominal service availability insufficient in practice, especially for women who depend on seasonal labor, informal work, or family permission to spend scarce resources.\",\n      \"related_gc36_paragraphs\": [23, 26, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions poverty and access to essential services, but does not sufficiently specify the indirect and informal cost structure that can block maternal survival in rural settings.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Racial and territorial inequality affecting Afro-Brazilian and Indigenous women\",\n      \"description\": \"Maternal risk may be shaped by overlapping rural, racial, ethnic, and territorial disadvantage affecting Afro-descendant and Indigenous women, including residence in historically underserved areas and unequal treatment within institutions.\",\n      \"causal_pathway\": \"Structural inequality can reduce access to quality prenatal care, emergency referral, respectful treatment, and continuity of care. Discrimination may also lead to underestimation of symptoms, delayed intervention, or lower institutional responsiveness, increasing mortality risk.\",\n      \"case_relevance\": \"Brazil's rural inequalities are often not only geographic but also racialized and linked to historically marginalized communities, making maternal mortality risk unevenly distributed.\",\n      \"related_gc36_paragraphs\": [23, 26, 61, 62],\n      \"adds_beyond_text\": \"The legal texts prohibit discrimination and mention indigenous peoples and minorities, but do not specifically articulate how racialized territorial inequality can shape maternal mortality pathways in rural Brazil.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Language and intercultural communication barriers\",\n      \"description\": \"Some women, especially from Indigenous or traditional communities, may face linguistic differences, low health-system literacy, or culturally mismatched communication with providers.\",\n      \"causal_pathway\": \"Miscommunication can impair informed recognition of danger signs, adherence to treatment, consent to referral, and accurate clinical history-taking. It can also discourage future care-seeking if women feel misunderstood or disrespected, increasing the risk of fatal complications.\",\n      \"case_relevance\": \"In parts of rural Brazil, culturally diverse populations may interact with health services designed around urban Portuguese-speaking norms, creating avoidable barriers to life-saving care.\",\n      \"related_gc36_paragraphs\": [23, 24, 26, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 refers broadly to non-discrimination and access, but does not sufficiently specify intercultural and linguistic barriers as mechanisms affecting maternal survival.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Obstetric violence and disrespectful maternity care\",\n      \"description\": \"Women may encounter humiliating treatment, coercive procedures, neglect, verbal abuse, denial of pain relief, or dismissal of complaints during pregnancy and childbirth.\",\n      \"causal_pathway\": \"Disrespectful care can deter women from seeking prenatal or facility-based delivery care, reduce trust in providers, and lead clinicians to ignore escalating symptoms. Fear of mistreatment may cause delayed presentation, while neglect during labor or postpartum monitoring can directly contribute to preventable death.\",\n      \"case_relevance\": \"This is relevant in Brazil because public debate and litigation have often framed maternal care quality not only in terms of service availability but also in terms of treatment practices within maternity care institutions.\",\n      \"related_gc36_paragraphs\": [7, 19, 26, 61],\n      \"adds_beyond_text\": \"The legal texts mention dignity and health care, but do not expressly identify disrespectful obstetric treatment as a distinct institutional pathway to maternal mortality.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Restrictive gender norms limiting autonomous care-seeking\",\n      \"description\": \"Women may face household power imbalances, dependence on partners or relatives for money and transport, expectations to continue domestic labor during pregnancy, or social pressure to minimize symptoms.\",\n      \"causal_pathway\": \"If a woman cannot independently decide to seek care, leave home, or spend money on transport, urgent symptoms may go untreated. Gendered expectations can also normalize pain and risk, delaying recognition of life-threatening complications.\",\n      \"case_relevance\": \"In some rural settings, social organization and economic dependence may make formal legal rights less effective in practice, especially for younger, poorer, or socially isolated women.\",\n      \"related_gc36_paragraphs\": [23, 26, 61],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions gender-based violence and maternal mortality, but does not sufficiently specify intra-household decision-making constraints as a pathway to preventable maternal death.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Unsafe abortion through clandestine rural pathways\",\n      \"description\": \"Where women cannot obtain timely lawful reproductive care or fear stigma and punishment, they may resort to unsafe, clandestine, or delayed abortion methods outside adequately equipped facilities.\",\n      \"causal_pathway\": \"Unsafe procedures, incomplete abortion, infection, hemorrhage, and delayed post-abortion treatment can lead to preventable death. Rural isolation can intensify the danger by delaying emergency care after complications begin.\",\n      \"case_relevance\": \"For rural women, the combination of distance, stigma, provider scarcity, and confidentiality concerns may make unsafe pathways especially dangerous.\",\n      \"related_gc36_paragraphs\": [8, 26, 61],\n      \"adds_beyond_text\": \"Although General Comment No. 36 addresses unsafe abortion, this item adds the rural-specific pathway of clandestine care shaped by distance, confidentiality concerns in small communities, and delayed rescue after complications.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Adolescent pregnancy in rural dependency settings\",\n      \"description\": \"Pregnant adolescents in rural areas may face heightened biological risk together with school interruption, stigma, dependence on adults, and reduced bargaining power in seeking care.\",\n      \"causal_pathway\": \"Young age can combine with delayed disclosure of pregnancy, fear of judgment, and limited autonomy to reduce prenatal monitoring and emergency response. This can increase the likelihood that complications are detected late and become fatal.\",\n      \"case_relevance\": \"Rural adolescents may be especially vulnerable where confidentiality is weak, transport depends on adults, and social stigma around early pregnancy is strong.\",\n      \"related_gc36_paragraphs\": [8, 23, 26, 60, 61],\n      \"adds_beyond_text\": \"The legal texts mention girls and children generally, but do not sufficiently specify the compounded maternal-risk pathway affecting rural pregnant adolescents.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Data invisibility and underreporting of maternal deaths\",\n      \"description\": \"Maternal deaths in remote areas may be misclassified, underreported, or poorly investigated because of weak civil registration, incomplete medical records, or limited death review mechanisms.\",\n      \"causal_pathway\": \"If deaths are not accurately counted and analyzed, authorities may fail to identify recurring causes, underserved territories, or institutional failures. This weakens prevention, accountability, and resource allocation, allowing lethal patterns to persist.\",\n      \"case_relevance\": \"Remote and rural settings often pose greater challenges for surveillance and review, making invisibility itself a driver of continued mortality.\",\n      \"related_gc36_paragraphs\": [19, 27, 28],\n      \"adds_beyond_text\": \"General Comment No. 36 requires investigation and accountability, but does not expressly detail how weak maternal death surveillance and misclassification can perpetuate right-to-life harms.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Municipal fragmentation and uneven health governance\",\n      \"description\": \"Health protection may vary sharply across local jurisdictions because of uneven municipal capacity, budgeting, management quality, and coordination with state-level referral networks.\",\n      \"causal_pathway\": \"A woman's survival may depend on where she lives rather than on uniform protection by law. Administrative fragmentation can produce gaps in ambulance coverage, staffing, medicine supply, and referral authorization, increasing preventable mortality.\",\n      \"case_relevance\": \"Brazil's decentralized health governance makes territorial inequality especially relevant in rural maternal care, where local administrative weakness can have immediate life-or-death consequences.\",\n      \"related_gc36_paragraphs\": [18, 19, 26],\n      \"adds_beyond_text\": \"The legal texts require legal and institutional protection, but do not sufficiently specify how decentralized governance and intergovernmental variation can generate unequal maternal survival outcomes.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Seasonal isolation and climate-linked access disruption\",\n      \"description\": \"Flooding, heavy rains, drought, landslides, or other seasonal environmental conditions may cut off roads, river routes, electricity, communications, and supply chains needed for maternal care.\",\n      \"causal_pathway\": \"Environmental disruption can delay transport, interrupt cold chains and medicine supply, disable communications for referral, and isolate communities during labor or obstetric emergencies, increasing the risk of death.\",\n      \"case_relevance\": \"This is particularly relevant in rural Brazil, where some communities may experience recurrent seasonal isolation and climate-sensitive infrastructure fragility.\",\n      \"related_gc36_paragraphs\": [26, 62],\n      \"adds_beyond_text\": \"General Comment No. 36 mentions disasters and climate change broadly, but does not specifically connect seasonal rural isolation to maternal emergency access and mortality.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Continuity-of-care breakdown in postpartum period\",\n      \"description\": \"After delivery, women may receive limited follow-up, early discharge, poor home monitoring, or weak linkage between maternity services and community-based care.\",\n      \"causal_pathway\": \"A substantial share of life-threatening complications arise after birth, including hemorrhage, infection, hypertension, and mental health crises. If postpartum warning signs are not monitored or acted upon, deaths can occur after apparent safe delivery.\",\n      \"case_relevance\": \"In rural settings, postpartum women may return quickly to distant homes with little transport, making follow-up failures especially dangerous.\",\n      \"related_gc36_paragraphs\": [8, 26],\n      \"adds_beyond_text\": \"The legal texts mention prenatal and post-abortion care and reducing maternal mortality, but do not sufficiently specify postpartum continuity failures as a distinct pathway to death.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Digital and communications exclusion in emergency response\",\n      \"description\": \"Women and families in remote areas may lack reliable phone coverage, internet access, or functioning emergency communication channels to call ambulances, obtain advice, or confirm bed availability.\",\n      \"causal_pathway\": \"When complications begin, inability to communicate can delay triage, transport dispatch, referral acceptance, and preparation by receiving facilities. These delays can be fatal in rapidly evolving obstetric emergencies.\",\n      \"case_relevance\": \"Rural Brazil includes areas where communications infrastructure may be sparse or unstable, making emergency response dependent on physical messengers or delayed contact.\",\n      \"related_gc36_paragraphs\": [21, 26],\n      \"adds_beyond_text\": \"General Comment No. 36 refers to emergency response operations generally, but does not expressly identify communications exclusion as a separate life-threatening mechanism in maternal emergencies.\",\n      \"type\": \"contextual factor\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": []
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12743,
+      "completion_tokens": 3417,
+      "total_tokens": 16160,
+      "prompt_tokens_details": {
+        "cached_tokens": 12032,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

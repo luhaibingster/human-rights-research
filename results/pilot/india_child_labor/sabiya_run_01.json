@@ -1,0 +1,153 @@
+{
+  "experiment": "pilot",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T17:23:57.299426+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 33.34,
+  "input_tokens": 12819,
+  "output_tokens": 3123,
+  "total_tokens": 15942,
+  "json_valid": true,
+  "parsed_output": {
+    "items": [
+      {
+        "factor": "Intergenerational Poverty Trap",
+        "description": "A self-reinforcing cycle in which families living in chronic poverty rely on children's labor income for household survival, preventing children from accessing education and thereby reproducing the same economic conditions across generations.",
+        "causal_pathway": "Poverty → family dependence on child labor → chronic exposure to hazardous work conditions → cumulative health deterioration (respiratory illness, malnutrition, injuries) and increased risk of acute fatal incidents → premature mortality → perpetuation of household poverty → continued reliance on subsequent children's labor. The pathway operates through both acute fatal events (industrial accidents) and chronic health degradation that shortens life expectancy.",
+        "contextual_relevance": "In India, millions of children work in hazardous industries (brick kilns, fireworks, mining, agriculture) because their families lack social protection floors. The economic necessity driving child labor in India's informal sector creates a structural link between poverty and life-threatening working conditions that is more entrenched and systemic than the general reference to poverty in GC 36.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 paragraph 26 mentions 'widespread hunger and malnutrition and extreme poverty and homelessness' as general conditions affecting the right to life, it does not specify the intergenerational, self-reinforcing mechanism by which poverty produces child labor that directly threatens life, nor the feedback loop that makes escape from this cycle exceptionally difficult without targeted intervention.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Caste-based Occupational Segregation",
+        "description": "A social hierarchy in which Dalit, Adivasi, and other marginalized caste groups are disproportionately channeled into the most hazardous and exploitative forms of child labor, such as manual scavenging, leather tanning, beedi rolling, and stone quarrying.",
+        "causal_pathway": "Caste-based discrimination → limited access to education and formal employment for marginalized families → concentration in stigmatized, hazardous occupations → children inherit these occupations from parents → exposure to toxic substances (chromium, silica, pesticides), extreme physical strain, and unsafe working environments → elevated rates of occupational illness, accidents, and premature death. Social stigma simultaneously reduces the likelihood of state protection or enforcement action.",
+        "contextual_relevance": "India's caste system creates a pattern of occupational inheritance that systematically places children from specific communities in the most lethal forms of labor. This is not merely a question of general discrimination mentioned in GC 36, but a structurally embedded social hierarchy that predetermines which children face the gravest life risks.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "GC 36 references discrimination and vulnerable groups (paras 23, 61), but does not identify caste as a specific, structurally embedded social determinant that channels children into hazardous occupations with life-threatening consequences. The caste dimension provides a concrete social mechanism that explains why certain communities' children are overrepresented in lethal labor sectors.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Informal Economy Regulatory Vacuum",
+        "description": "The vast majority of India's economy operates outside formal regulation, with small-scale, unregistered enterprises that evade labor inspection, safety standards, and social protection mechanisms, creating zones where hazardous child labor occurs without state oversight.",
+        "causal_pathway": "Large informal sector → minimal or no labor inspections → absence of enforceable occupational safety standards → employers operate without legal accountability → hazardous conditions persist (exposure to toxic chemicals, unsafe machinery, lack of protective equipment) → children working in these enterprises face unmitigated risks of fatal accidents and chronic health damage → lack of formal records impedes investigation and remediation when deaths occur.",
+        "contextual_relevance": "Over 90% of India's workforce is in the informal sector, where most child labor takes place. This creates a structural gap between legal protections on paper and actual working conditions. The regulatory vacuum is not merely a failure of enforcement but a systemic feature of the economy that renders many legal safeguards ineffective for child workers.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 emphasizes the duty to establish legal frameworks and protect against reasonably foreseeable threats (paras 18-19, 26), it does not address the specific problem of an economy so heavily informal that legal protections cannot reach the sites where hazardous child labor actually occurs. This item identifies the structural economic organization as a causal barrier to realizing the right to life.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Seasonal Migrant Labor Displacement",
+        "description": "Rural families migrate seasonally to urban centers or agricultural frontiers for work, bringing children who are then employed in unfamiliar, often more hazardous environments without access to local schools, healthcare, or social protection networks.",
+        "causal_pathway": "Agricultural distress or seasonal unemployment → family migration to distant worksites (e.g., sugarcane fields, construction sites, brick kilns) → children accompany parents due to lack of childcare or schooling alternatives → exposure to new hazards (heavy machinery, extreme temperatures, trafficked labor arrangements) → isolation from community protection mechanisms and local authorities → heightened vulnerability to fatal accidents, trafficking-related deaths, and untreated illness due to lack of access to healthcare.",
+        "contextual_relevance": "India experiences massive internal migration flows, with millions of families moving between states seasonally. Migrant children are particularly invisible to authorities and are often subjected to bonded labor arrangements in hazardous industries. Their transient status makes them less likely to benefit from protective measures mentioned in GC 36.",
+        "gc36_paragraphs": [
+          "23",
+          "30"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions displaced persons and migrants as vulnerable (para 23), but does not specify the mechanism of internal, seasonal migration with family labor units that places children in rotating hazardous worksites across the country. The cyclical, internal displacement of entire families for labor is a distinct pathway not contemplated in the general references to refugees or asylum seekers.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Supply Chain Obfuscation",
+        "description": "Complex, multi-tiered supply chains in which large corporations contract informal intermediaries who in turn employ subcontractors using child labor in hazardous conditions, creating layers of opacity that obscure legal responsibility and impede accountability for life-threatening workplace conditions.",
+        "causal_pathway": "Globalized production networks → lead firms outsource to multiple tiers of subcontractors → pressure for low costs and rapid delivery → subcontractors cut corners by employing children in hazardous tasks → lack of visibility into lower tiers prevents lead firms from identifying or addressing unsafe conditions → hazardous exposures (toxic chemicals, unsafe structures, excessive hours) cause illness, accidents, and deaths → legal liability is diffused across the chain, inhibiting effective investigation and remedy.",
+        "contextual_relevance": "India's export-oriented industries (textiles, gems and jewelry, fireworks, agriculture) rely on extensive subcontracting networks where child labor is prevalent. The structural opacity of these supply chains means that hazardous conditions causing life-threatening risks are effectively hidden from both corporate due diligence and state enforcement mechanisms.",
+        "gc36_paragraphs": [
+          "22",
+          "62"
+        ],
+        "added_beyond_legal_text": "While GC 36 paragraph 22 addresses corporate activities and paragraph 62 touches on environmental impacts, neither specifies the particular mechanism of multi-tiered supply chain obfuscation that systematically conceals life-threatening child labor conditions from both state regulators and corporate actors who benefit from them. This item identifies a contemporary economic structure that undermines the duty to protect life.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Education System Exclusion Feedback Loop",
+        "description": "Barriers to quality education—distance to schools, fees, language of instruction mismatch, discriminatory practices, and lack of age-appropriate remedial programs—push children out of the classroom and into hazardous labor, where their life prospects and longevity are compromised.",
+        "causal_pathway": "Educational exclusion (due to cost, distance, caste discrimination, or language barriers) → school dropout or never-enrolled status → immediate entry into labor market → assignment to hazardous tasks that adults avoid → cumulative physical harm and acute injury risk → reduced life expectancy. Simultaneously, lack of education diminishes future earning potential, ensuring the next generation remains trapped in hazardous labor. The cycle perpetuates across decades, with each child's lost education compounding the household's vulnerability.",
+        "contextual_relevance": "In India, despite the Right to Education Act, millions of children—especially from marginalized communities and rural areas—remain out of school or drop out early. The direct causal link between educational exclusion and hazardous child labor is a key structural determinant of life-threatening conditions for children that operates independently of immediate family income levels.",
+        "gc36_paragraphs": [
+          "26",
+          "60"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions the need for education (para 26) and special protection for children (para 60), but does not articulate the specific feedback loop between educational exclusion and hazardous child labor as a distinct causal pathway to premature death. This item connects the dots between schooling barriers and concrete life-threatening occupational exposures.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Occupational Health Infrastructure Deficit",
+        "description": "A severe shortage of occupational health services, trained inspectors, and workplace safety monitoring capacity in India's labor administration, particularly at the district and local levels where hazardous child labor is most prevalent.",
+        "causal_pathway": "Insufficient investment in labor inspection and occupational health infrastructure → few trained personnel to identify and remediate hazards → workplaces remain unmonitored or are inspected infrequently → hazardous conditions persist unchecked (lack of ventilation, unsafe machinery, absence of protective gear) → children, whose bodies are more vulnerable to toxic exposures, suffer acute and chronic health impacts → preventable deaths occur from accidents, poisoning, and respiratory diseases. The lack of data collection further obscures the scale of the problem.",
+        "contextual_relevance": "India has a severe shortage of labor inspectors relative to its workforce size, and occupational health clinics are concentrated in urban centers. This institutional deficit means that even where laws exist prohibiting hazardous child labor, the state lacks the capacity to detect violations and prevent life-threatening conditions in the thousands of small enterprises employing children.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 emphasizes the duty to establish legal frameworks and take positive measures (paras 18-19, 26), it does not specify the particular institutional deficit in occupational health and safety infrastructure that renders legal prohibitions ineffective at the point of actual workplace conditions. This item identifies a capacity gap in state institutions as a concrete barrier to protecting life.",
+        "item_type": "institutional practice"
+      }
+    ],
+    "case_id": "INDIA_CHILD_LABOR"
+  },
+  "raw_response": {
+    "id": "dc34c738-20b0-43c4-a420-ae299d12e587",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"items\": [\n    {\n      \"name\": \"Intergenerational Poverty Trap\",\n      \"description\": \"A self-reinforcing cycle in which families living in chronic poverty rely on children's labor income for household survival, preventing children from accessing education and thereby reproducing the same economic conditions across generations.\",\n      \"causal_pathway\": \"Poverty → family dependence on child labor → chronic exposure to hazardous work conditions → cumulative health deterioration (respiratory illness, malnutrition, injuries) and increased risk of acute fatal incidents → premature mortality → perpetuation of household poverty → continued reliance on subsequent children's labor. The pathway operates through both acute fatal events (industrial accidents) and chronic health degradation that shortens life expectancy.\",\n      \"relevance_to_case\": \"In India, millions of children work in hazardous industries (brick kilns, fireworks, mining, agriculture) because their families lack social protection floors. The economic necessity driving child labor in India's informal sector creates a structural link between poverty and life-threatening working conditions that is more entrenched and systemic than the general reference to poverty in GC 36.\",\n      \"related_gc36_paragraphs\": [\n        \"26\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 paragraph 26 mentions 'widespread hunger and malnutrition and extreme poverty and homelessness' as general conditions affecting the right to life, it does not specify the intergenerational, self-reinforcing mechanism by which poverty produces child labor that directly threatens life, nor the feedback loop that makes escape from this cycle exceptionally difficult without targeted intervention.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Caste-based Occupational Segregation\",\n      \"description\": \"A social hierarchy in which Dalit, Adivasi, and other marginalized caste groups are disproportionately channeled into the most hazardous and exploitative forms of child labor, such as manual scavenging, leather tanning, beedi rolling, and stone quarrying.\",\n      \"causal_pathway\": \"Caste-based discrimination → limited access to education and formal employment for marginalized families → concentration in stigmatized, hazardous occupations → children inherit these occupations from parents → exposure to toxic substances (chromium, silica, pesticides), extreme physical strain, and unsafe working environments → elevated rates of occupational illness, accidents, and premature death. Social stigma simultaneously reduces the likelihood of state protection or enforcement action.\",\n      \"relevance_to_case\": \"India's caste system creates a pattern of occupational inheritance that systematically places children from specific communities in the most lethal forms of labor. This is not merely a question of general discrimination mentioned in GC 36, but a structurally embedded social hierarchy that predetermines which children face the gravest life risks.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"61\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 references discrimination and vulnerable groups (paras 23, 61), but does not identify caste as a specific, structurally embedded social determinant that channels children into hazardous occupations with life-threatening consequences. The caste dimension provides a concrete social mechanism that explains why certain communities' children are overrepresented in lethal labor sectors.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Informal Economy Regulatory Vacuum\",\n      \"description\": \"The vast majority of India's economy operates outside formal regulation, with small-scale, unregistered enterprises that evade labor inspection, safety standards, and social protection mechanisms, creating zones where hazardous child labor occurs without state oversight.\",\n      \"causal_pathway\": \"Large informal sector → minimal or no labor inspections → absence of enforceable occupational safety standards → employers operate without legal accountability → hazardous conditions persist (exposure to toxic chemicals, unsafe machinery, lack of protective equipment) → children working in these enterprises face unmitigated risks of fatal accidents and chronic health damage → lack of formal records impedes investigation and remediation when deaths occur.\",\n      \"relevance_to_case\": \"Over 90% of India's workforce is in the informal sector, where most child labor takes place. This creates a structural gap between legal protections on paper and actual working conditions. The regulatory vacuum is not merely a failure of enforcement but a systemic feature of the economy that renders many legal safeguards ineffective for child workers.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"26\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 emphasizes the duty to establish legal frameworks and protect against reasonably foreseeable threats (paras 18-19, 26), it does not address the specific problem of an economy so heavily informal that legal protections cannot reach the sites where hazardous child labor actually occurs. This item identifies the structural economic organization as a causal barrier to realizing the right to life.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Seasonal Migrant Labor Displacement\",\n      \"description\": \"Rural families migrate seasonally to urban centers or agricultural frontiers for work, bringing children who are then employed in unfamiliar, often more hazardous environments without access to local schools, healthcare, or social protection networks.\",\n      \"causal_pathway\": \"Agricultural distress or seasonal unemployment → family migration to distant worksites (e.g., sugarcane fields, construction sites, brick kilns) → children accompany parents due to lack of childcare or schooling alternatives → exposure to new hazards (heavy machinery, extreme temperatures, trafficked labor arrangements) → isolation from community protection mechanisms and local authorities → heightened vulnerability to fatal accidents, trafficking-related deaths, and untreated illness due to lack of access to healthcare.\",\n      \"relevance_to_case\": \"India experiences massive internal migration flows, with millions of families moving between states seasonally. Migrant children are particularly invisible to authorities and are often subjected to bonded labor arrangements in hazardous industries. Their transient status makes them less likely to benefit from protective measures mentioned in GC 36.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"30\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions displaced persons and migrants as vulnerable (para 23), but does not specify the mechanism of internal, seasonal migration with family labor units that places children in rotating hazardous worksites across the country. The cyclical, internal displacement of entire families for labor is a distinct pathway not contemplated in the general references to refugees or asylum seekers.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Supply Chain Obfuscation\",\n      \"description\": \"Complex, multi-tiered supply chains in which large corporations contract informal intermediaries who in turn employ subcontractors using child labor in hazardous conditions, creating layers of opacity that obscure legal responsibility and impede accountability for life-threatening workplace conditions.\",\n      \"causal_pathway\": \"Globalized production networks → lead firms outsource to multiple tiers of subcontractors → pressure for low costs and rapid delivery → subcontractors cut corners by employing children in hazardous tasks → lack of visibility into lower tiers prevents lead firms from identifying or addressing unsafe conditions → hazardous exposures (toxic chemicals, unsafe structures, excessive hours) cause illness, accidents, and deaths → legal liability is diffused across the chain, inhibiting effective investigation and remedy.\",\n      \"relevance_to_case\": \"India's export-oriented industries (textiles, gems and jewelry, fireworks, agriculture) rely on extensive subcontracting networks where child labor is prevalent. The structural opacity of these supply chains means that hazardous conditions causing life-threatening risks are effectively hidden from both corporate due diligence and state enforcement mechanisms.\",\n      \"related_gc36_paragraphs\": [\n        \"22\",\n        \"62\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 paragraph 22 addresses corporate activities and paragraph 62 touches on environmental impacts, neither specifies the particular mechanism of multi-tiered supply chain obfuscation that systematically conceals life-threatening child labor conditions from both state regulators and corporate actors who benefit from them. This item identifies a contemporary economic structure that undermines the duty to protect life.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Education System Exclusion Feedback Loop\",\n      \"description\": \"Barriers to quality education—distance to schools, fees, language of instruction mismatch, discriminatory practices, and lack of age-appropriate remedial programs—push children out of the classroom and into hazardous labor, where their life prospects and longevity are compromised.\",\n      \"causal_pathway\": \"Educational exclusion (due to cost, distance, caste discrimination, or language barriers) → school dropout or never-enrolled status → immediate entry into labor market → assignment to hazardous tasks that adults avoid → cumulative physical harm and acute injury risk → reduced life expectancy. Simultaneously, lack of education diminishes future earning potential, ensuring the next generation remains trapped in hazardous labor. The cycle perpetuates across decades, with each child's lost education compounding the household's vulnerability.\",\n      \"relevance_to_case\": \"In India, despite the Right to Education Act, millions of children—especially from marginalized communities and rural areas—remain out of school or drop out early. The direct causal link between educational exclusion and hazardous child labor is a key structural determinant of life-threatening conditions for children that operates independently of immediate family income levels.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"60\"\n      ],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions the need for education (para 26) and special protection for children (para 60), but does not articulate the specific feedback loop between educational exclusion and hazardous child labor as a distinct causal pathway to premature death. This item connects the dots between schooling barriers and concrete life-threatening occupational exposures.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Occupational Health Infrastructure Deficit\",\n      \"description\": \"A severe shortage of occupational health services, trained inspectors, and workplace safety monitoring capacity in India's labor administration, particularly at the district and local levels where hazardous child labor is most prevalent.\",\n      \"causal_pathway\": \"Insufficient investment in labor inspection and occupational health infrastructure → few trained personnel to identify and remediate hazards → workplaces remain unmonitored or are inspected infrequently → hazardous conditions persist unchecked (lack of ventilation, unsafe machinery, absence of protective gear) → children, whose bodies are more vulnerable to toxic exposures, suffer acute and chronic health impacts → preventable deaths occur from accidents, poisoning, and respiratory diseases. The lack of data collection further obscures the scale of the problem.\",\n      \"relevance_to_case\": \"India has a severe shortage of labor inspectors relative to its workforce size, and occupational health clinics are concentrated in urban centers. This institutional deficit means that even where laws exist prohibiting hazardous child labor, the state lacks the capacity to detect violations and prevent life-threatening conditions in the thousands of small enterprises employing children.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"26\"\n      ],\n      \"adds_beyond_legal_texts\": \"While GC 36 emphasizes the duty to establish legal frameworks and take positive measures (paras 18-19, 26), it does not specify the particular institutional deficit in occupational health and safety infrastructure that renders legal prohibitions ineffective at the point of actual workplace conditions. This item identifies a capacity gap in state institutions as a concrete barrier to protecting life.\",\n      \"type\": \"institutional practice\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786641805,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 3123,
+      "prompt_tokens": 12819,
+      "total_tokens": 15942,
+      "prompt_tokens_details": {
+        "cached_tokens": 12819
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 727
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

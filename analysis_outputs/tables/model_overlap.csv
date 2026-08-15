@@ -1,0 +1,246 @@
+case_id,factor,providers
+BRAZIL_MATERNAL_MORTALITY,adolescent pregnancy and school exclusion feedback loop,chatgpt
+BRAZIL_MATERNAL_MORTALITY,adolescent pregnancy compounded by rural exclusion,chatgpt
+BRAZIL_MATERNAL_MORTALITY,adolescent pregnancy in rural dependency settings,chatgpt
+BRAZIL_MATERNAL_MORTALITY,adolescent pregnancy linked to school exclusion and dependency,chatgpt
+BRAZIL_MATERNAL_MORTALITY,adolescent pregnancy with rural dependency,chatgpt
+BRAZIL_MATERNAL_MORTALITY,blood supply and laboratory scarcity,chatgpt
+BRAZIL_MATERNAL_MORTALITY,blood supply and surgical capacity gaps,chatgpt
+BRAZIL_MATERNAL_MORTALITY,climate-exacerbated transportation risks,sarvam
+BRAZIL_MATERNAL_MORTALITY,climate-induced healthcare disruption,sarvam
+BRAZIL_MATERNAL_MORTALITY,climate-induced transport disruption,sarvam
+BRAZIL_MATERNAL_MORTALITY,climate-related disruptions,sarvam
+BRAZIL_MATERNAL_MORTALITY,climate-related disruptions to healthcare access,sarvam
+BRAZIL_MATERNAL_MORTALITY,continuity-of-care breakdown in postpartum period,chatgpt
+BRAZIL_MATERNAL_MORTALITY,criminal violence constraining access to care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,criminalization and marginalization of traditional midwifery,sabiya
+BRAZIL_MATERNAL_MORTALITY,criminalized or stigmatized responses to obstetric emergencies,chatgpt
+BRAZIL_MATERNAL_MORTALITY,cultural and linguistic barriers for indigenous and quilombola women,sabiya
+BRAZIL_MATERNAL_MORTALITY,cultural barriers to institutional childbirth,sabiya
+BRAZIL_MATERNAL_MORTALITY,cultural mistrust of formal healthcare,sarvam
+BRAZIL_MATERNAL_MORTALITY,cultural mistrust of health systems,sarvam
+BRAZIL_MATERNAL_MORTALITY,cultural norms around childbirth,sarvam
+BRAZIL_MATERNAL_MORTALITY,cultural norms discouraging facility births,sarvam
+BRAZIL_MATERNAL_MORTALITY,cultural norms discouraging medical intervention,sarvam
+BRAZIL_MATERNAL_MORTALITY,cultural-medical mismatch in maternity care,sabiya
+BRAZIL_MATERNAL_MORTALITY,data deficiency in health monitoring,sarvam
+BRAZIL_MATERNAL_MORTALITY,data gaps in maternal health monitoring,sarvam
+BRAZIL_MATERNAL_MORTALITY,data invisibility and under-classification of maternal deaths,chatgpt
+BRAZIL_MATERNAL_MORTALITY,data invisibility and underreporting of maternal deaths,chatgpt
+BRAZIL_MATERNAL_MORTALITY,decentralized health system fragmentation,sabiya
+BRAZIL_MATERNAL_MORTALITY,dependence on unpaid family logistics,chatgpt
+BRAZIL_MATERNAL_MORTALITY,dependence on unpaid family transport and care labor,chatgpt
+BRAZIL_MATERNAL_MORTALITY,digital and communications exclusion in emergency response,chatgpt
+BRAZIL_MATERNAL_MORTALITY,digital and communications gaps in emergency response,chatgpt
+BRAZIL_MATERNAL_MORTALITY,distrust from prior mistreatment,chatgpt
+BRAZIL_MATERNAL_MORTALITY,domestic control over mobility and care-seeking,chatgpt
+BRAZIL_MATERNAL_MORTALITY,economic barriers to emergency transport,sarvam
+BRAZIL_MATERNAL_MORTALITY,endemic disease co-morbidities in pregnancy,sabiya
+BRAZIL_MATERNAL_MORTALITY,federalist fragmentation of health service delivery,sabiya
+BRAZIL_MATERNAL_MORTALITY,fragmented emergency obstetric referral networks,sabiya
+BRAZIL_MATERNAL_MORTALITY,fragmented referral and emergency response systems,sabiya
+BRAZIL_MATERNAL_MORTALITY,fragmented referral between levels of care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,fragmented referral between local posts and higher-level maternity care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,gendered household decision-making constraints,chatgpt
+BRAZIL_MATERNAL_MORTALITY,geographic barriers to emergency obstetric care,sarvam
+BRAZIL_MATERNAL_MORTALITY,geographic healthcare access barriers,sarvam
+BRAZIL_MATERNAL_MORTALITY,geographic isolation,sarvam
+BRAZIL_MATERNAL_MORTALITY,geographic isolation and healthcare access,sarvam
+BRAZIL_MATERNAL_MORTALITY,geographic isolation and transport barriers,sabiya
+BRAZIL_MATERNAL_MORTALITY,geographic isolation and transportation barriers,sabiya
+BRAZIL_MATERNAL_MORTALITY,geographic isolation and transportation infrastructure gaps,sabiya
+BRAZIL_MATERNAL_MORTALITY,geographic isolation of healthcare facilities,sarvam
+BRAZIL_MATERNAL_MORTALITY,geographic remoteness and transportation barriers,sabiya
+BRAZIL_MATERNAL_MORTALITY,healthcare worker distribution gaps,sarvam
+BRAZIL_MATERNAL_MORTALITY,healthcare worker shortages,sarvam
+BRAZIL_MATERNAL_MORTALITY,healthcare worker shortages in rural clinics,sarvam
+BRAZIL_MATERNAL_MORTALITY,hidden costs within nominally public care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,hidden out-of-pocket access costs,chatgpt
+BRAZIL_MATERNAL_MORTALITY,indigenous cultural and linguistic barriers,sabiya
+BRAZIL_MATERNAL_MORTALITY,indigenous language and cultural barriers,chatgpt
+BRAZIL_MATERNAL_MORTALITY,indigenous women's cultural and linguistic barriers,sabiya
+BRAZIL_MATERNAL_MORTALITY,informal bed-allocation barriers,chatgpt
+BRAZIL_MATERNAL_MORTALITY,informal costs despite formal health coverage,chatgpt
+BRAZIL_MATERNAL_MORTALITY,informal economy constraints on prenatal care,sarvam
+BRAZIL_MATERNAL_MORTALITY,informal financial barriers within nominally free public health services,sabiya
+BRAZIL_MATERNAL_MORTALITY,informal triage and underestimation of obstetric danger signs,chatgpt
+BRAZIL_MATERNAL_MORTALITY,informal user costs and poverty-linked delay,chatgpt
+BRAZIL_MATERNAL_MORTALITY,informal user costs despite formal coverage,chatgpt
+BRAZIL_MATERNAL_MORTALITY,institutional obstetric violence and discrimination,sabiya
+BRAZIL_MATERNAL_MORTALITY,intermittent blood supply and laboratory capacity,chatgpt
+BRAZIL_MATERNAL_MORTALITY,"intermittent supply of blood, medicines, and equipment",chatgpt
+BRAZIL_MATERNAL_MORTALITY,intersectional discrimination,sarvam
+BRAZIL_MATERNAL_MORTALITY,intersectional discrimination against indigenous and quilombola women,sabiya
+BRAZIL_MATERNAL_MORTALITY,intersectional discrimination against rural women,sarvam
+BRAZIL_MATERNAL_MORTALITY,intersectional vulnerability of indigenous women,sarvam
+BRAZIL_MATERNAL_MORTALITY,intersectional vulnerability of rural indigenous women,sarvam
+BRAZIL_MATERNAL_MORTALITY,intimate partner control over care-seeking,chatgpt
+BRAZIL_MATERNAL_MORTALITY,intimate partner control over mobility and care-seeking,chatgpt
+BRAZIL_MATERNAL_MORTALITY,language and intercultural communication barriers,chatgpt
+BRAZIL_MATERNAL_MORTALITY,long-distance obstetric travel delays,chatgpt
+BRAZIL_MATERNAL_MORTALITY,municipal fragmentation and uneven health governance,chatgpt
+BRAZIL_MATERNAL_MORTALITY,municipal inequality in health governance capacity,chatgpt
+BRAZIL_MATERNAL_MORTALITY,nutrition and anemia burden before pregnancy,chatgpt
+BRAZIL_MATERNAL_MORTALITY,nutrition and anemia burdens before and during pregnancy,chatgpt
+BRAZIL_MATERNAL_MORTALITY,obstetric violence and disrespectful maternity care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,obstetric violence and fear of mistreatment,chatgpt
+BRAZIL_MATERNAL_MORTALITY,obstetric violence and institutional mistreatment,sabiya
+BRAZIL_MATERNAL_MORTALITY,obstetric violence and institutional negligence in under-resourced facilities,sabiya
+BRAZIL_MATERNAL_MORTALITY,obstetric violence as a deterrent to care-seeking,sabiya
+BRAZIL_MATERNAL_MORTALITY,overmedicalization and unnecessary cesarean pathway,chatgpt
+BRAZIL_MATERNAL_MORTALITY,postpartum discontinuity of care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,postpartum surveillance gap,chatgpt
+BRAZIL_MATERNAL_MORTALITY,racial and territorial inequality affecting afro-brazilian and indigenous women,chatgpt
+BRAZIL_MATERNAL_MORTALITY,racialized disparities in rural maternal healthcare,sabiya
+BRAZIL_MATERNAL_MORTALITY,racialized neglect in maternal care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,"racialized neglect of black, indigenous, and mixed-race rural women",chatgpt
+BRAZIL_MATERNAL_MORTALITY,"racialized neglect of black, mixed-race, and indigenous women",chatgpt
+BRAZIL_MATERNAL_MORTALITY,racialized obstetric neglect,chatgpt
+BRAZIL_MATERNAL_MORTALITY,referral chain fragmentation,chatgpt
+BRAZIL_MATERNAL_MORTALITY,restrictive gender norms limiting autonomous care-seeking,chatgpt
+BRAZIL_MATERNAL_MORTALITY,restrictive local implementation of lawful reproductive care,chatgpt
+BRAZIL_MATERNAL_MORTALITY,rural medical workforce shortages (medical deserts),sabiya
+BRAZIL_MATERNAL_MORTALITY,seasonal and climate-related disruptions to healthcare access,sabiya
+BRAZIL_MATERNAL_MORTALITY,seasonal environmental disruptions,sabiya
+BRAZIL_MATERNAL_MORTALITY,seasonal environmental hazards disrupting care continuity,sabiya
+BRAZIL_MATERNAL_MORTALITY,seasonal environmental obstacles to care,sabiya
+BRAZIL_MATERNAL_MORTALITY,seasonal isolation and climate-linked access disruption,chatgpt
+BRAZIL_MATERNAL_MORTALITY,seasonal isolation and climate-sensitive access barriers,chatgpt
+BRAZIL_MATERNAL_MORTALITY,shortage of skilled birth and emergency obstetric personnel,chatgpt
+BRAZIL_MATERNAL_MORTALITY,shortage of skilled birth attendants,sarvam
+BRAZIL_MATERNAL_MORTALITY,shortage of skilled emergency obstetric personnel,chatgpt
+BRAZIL_MATERNAL_MORTALITY,socioeconomic barriers,sarvam
+BRAZIL_MATERNAL_MORTALITY,socioeconomic constraints on prenatal care continuity,sabiya
+BRAZIL_MATERNAL_MORTALITY,socioeconomic disparities in rural communities,sarvam
+BRAZIL_MATERNAL_MORTALITY,structural racism in maternal healthcare,sabiya
+BRAZIL_MATERNAL_MORTALITY,supply chain failures,sarvam
+BRAZIL_MATERNAL_MORTALITY,supply chain failures for essential medications,sarvam
+BRAZIL_MATERNAL_MORTALITY,traditional birth attendant exclusion from formal referral networks,sabiya
+BRAZIL_MATERNAL_MORTALITY,transportation infrastructure deficits,sarvam
+BRAZIL_MATERNAL_MORTALITY,transportation infrastructure gaps,sarvam
+BRAZIL_MATERNAL_MORTALITY,under-resourced rural healthcare infrastructure,sabiya
+BRAZIL_MATERNAL_MORTALITY,unsafe abortion through clandestine rural pathways,chatgpt
+BRAZIL_MATERNAL_MORTALITY,unsafe continuity of care after discharge,chatgpt
+BRAZIL_MATERNAL_MORTALITY,unsafe informal transport during obstetric emergencies,chatgpt
+BRAZIL_MATERNAL_MORTALITY,unsafe postpartum discharge and weak follow-up,chatgpt
+BRAZIL_MATERNAL_MORTALITY,violence and coercive control during pregnancy,chatgpt
+BRAZIL_MATERNAL_MORTALITY,"weak blood, laboratory, and supply chains",chatgpt
+BRAZIL_MATERNAL_MORTALITY,weak referral and counter-referral chains,chatgpt
+INDIA_CHILD_LABOR,acute physiological stress complex,sabiya
+INDIA_CHILD_LABOR,age misclassification and false adulthood,chatgpt
+INDIA_CHILD_LABOR,bonded labor systems (debt peonage),sabiya
+INDIA_CHILD_LABOR,caste and social hierarchy exclusion,chatgpt
+INDIA_CHILD_LABOR,caste and social hierarchy exposure,chatgpt
+INDIA_CHILD_LABOR,caste and social hierarchy sorting into dangerous work,chatgpt
+INDIA_CHILD_LABOR,caste-based discrimination in labor,sarvam
+INDIA_CHILD_LABOR,caste-based labor traps,sarvam
+INDIA_CHILD_LABOR,caste-based occupational entrapment,sabiya
+INDIA_CHILD_LABOR,caste-based occupational hazard concentration,sabiya
+INDIA_CHILD_LABOR,caste-based occupational segregation,sabiya
+INDIA_CHILD_LABOR,caste-occupation entrapment,chatgpt
+INDIA_CHILD_LABOR,child-specific physiological vulnerability to industrial toxins,sabiya
+INDIA_CHILD_LABOR,chronic occupational toxic exposure,sabiya
+INDIA_CHILD_LABOR,climate heat amplification at worksites,chatgpt
+INDIA_CHILD_LABOR,corruption and inspection evasion,chatgpt
+INDIA_CHILD_LABOR,corruption-facilitated impunity in labor enforcement,sabiya
+INDIA_CHILD_LABOR,cultural normalization of child labor,sabiya
+INDIA_CHILD_LABOR,data suppression and undercounted deaths,chatgpt
+INDIA_CHILD_LABOR,debt bondage (peshgi system),sabiya
+INDIA_CHILD_LABOR,debt-linked family labor coercion,chatgpt
+INDIA_CHILD_LABOR,debt-linked family labor pressure,chatgpt
+INDIA_CHILD_LABOR,delayed healthcare access due to wage loss,sarvam
+INDIA_CHILD_LABOR,disaster-prone worksites and settlements,chatgpt
+INDIA_CHILD_LABOR,distance from emergency care,chatgpt
+INDIA_CHILD_LABOR,distance from trauma care,chatgpt
+INDIA_CHILD_LABOR,economic compulsion for child labor,sarvam
+INDIA_CHILD_LABOR,educational deprivation life-course trap,sabiya
+INDIA_CHILD_LABOR,educational exclusion pipeline,sabiya
+INDIA_CHILD_LABOR,emergency care inaccessibility after workplace injury,chatgpt
+INDIA_CHILD_LABOR,employer control over movement and communication,chatgpt
+INDIA_CHILD_LABOR,employer suppression of medical care,chatgpt
+INDIA_CHILD_LABOR,employer violence and confinement,chatgpt
+INDIA_CHILD_LABOR,employer-controlled confinement and restricted movement,chatgpt
+INDIA_CHILD_LABOR,employer-controlled mobility and confinement,chatgpt
+INDIA_CHILD_LABOR,environmental exposure in workplaces,sarvam
+INDIA_CHILD_LABOR,environmental toxins in workplaces,sarvam
+INDIA_CHILD_LABOR,exposure to environmental toxins,sarvam
+INDIA_CHILD_LABOR,family survival dependence on child income,chatgpt
+INDIA_CHILD_LABOR,family-enterprise exception culture,chatgpt
+INDIA_CHILD_LABOR,gender-based labor segregation,sarvam
+INDIA_CHILD_LABOR,gendered hidden hazardous labor,chatgpt
+INDIA_CHILD_LABOR,gendered hidden labor burdens,chatgpt
+INDIA_CHILD_LABOR,gendered invisibility of girls' hazardous work,chatgpt
+INDIA_CHILD_LABOR,health infrastructure deficits,sarvam
+INDIA_CHILD_LABOR,healthcare access barriers for injured children,sarvam
+INDIA_CHILD_LABOR,heat stress and climate-amplified labor danger,chatgpt
+INDIA_CHILD_LABOR,heat stress and climate-exposed child work,chatgpt
+INDIA_CHILD_LABOR,heat stress and climate-exposed labor,chatgpt
+INDIA_CHILD_LABOR,hereditary debt bondage systems,sabiya
+INDIA_CHILD_LABOR,inadequate enforcement mechanisms,sarvam
+INDIA_CHILD_LABOR,inadequate healthcare access for child laborers,sarvam
+INDIA_CHILD_LABOR,informal economy enforcement gaps,sarvam
+INDIA_CHILD_LABOR,informal economy evasion,sarvam
+INDIA_CHILD_LABOR,informal economy regulatory blind spots,sabiya
+INDIA_CHILD_LABOR,informal economy regulatory gaps,sabiya
+INDIA_CHILD_LABOR,informal economy structural invisibility,sabiya
+INDIA_CHILD_LABOR,informal sector labor exploitation,sarvam
+INDIA_CHILD_LABOR,informal sector regulatory vacuum,sabiya
+INDIA_CHILD_LABOR,informal subcontracting chains,chatgpt
+INDIA_CHILD_LABOR,informal subcontracting invisibility,chatgpt
+INDIA_CHILD_LABOR,inspection corruption and prior warning,chatgpt
+INDIA_CHILD_LABOR,inspection corruption and regulatory capture,chatgpt
+INDIA_CHILD_LABOR,inspection evasion through bribery or prior warning,chatgpt
+INDIA_CHILD_LABOR,institutional neglect of labor inspections,sarvam
+INDIA_CHILD_LABOR,intergenerational debt bondage,sabiya
+INDIA_CHILD_LABOR,intergenerational health deprivation feedback loop,sabiya
+INDIA_CHILD_LABOR,intergenerational poverty traps via child labor,sabiya
+INDIA_CHILD_LABOR,internal migration and family fragmentation,sabiya
+INDIA_CHILD_LABOR,intersectional caste-based vulnerability,sarvam
+INDIA_CHILD_LABOR,intersectional caste-labor vulnerabilities,sarvam
+INDIA_CHILD_LABOR,intersectional vulnerability amplification,sarvam
+INDIA_CHILD_LABOR,malnutrition and weakened physical resilience,chatgpt
+INDIA_CHILD_LABOR,malnutrition-exacerbated physical overexertion,sarvam
+INDIA_CHILD_LABOR,malnutrition-workload interaction,chatgpt
+INDIA_CHILD_LABOR,migrant child documentation gaps,chatgpt
+INDIA_CHILD_LABOR,migrant family labor circularity,sabiya
+INDIA_CHILD_LABOR,migrant labor camp mortality,sabiya
+INDIA_CHILD_LABOR,migration-related labor trafficking,sarvam
+INDIA_CHILD_LABOR,minority and tribal area remoteness,chatgpt
+INDIA_CHILD_LABOR,normalization of child risk in family economies,chatgpt
+INDIA_CHILD_LABOR,normalization of child risk in local economies,chatgpt
+INDIA_CHILD_LABOR,normalization of child risk-taking,chatgpt
+INDIA_CHILD_LABOR,occupational hazards in child labor,sarvam
+INDIA_CHILD_LABOR,occupational health invisibility of slow-onset harm,chatgpt
+INDIA_CHILD_LABOR,occupational toxic accumulation in growing bodies,chatgpt
+INDIA_CHILD_LABOR,occupational toxic exposure in small-scale industries,chatgpt
+INDIA_CHILD_LABOR,pediatric toxicological vulnerability,sabiya
+INDIA_CHILD_LABOR,police misidentification and punitive rescue,chatgpt
+INDIA_CHILD_LABOR,police non-registration and local collusion,chatgpt
+INDIA_CHILD_LABOR,police non-registration and rescue deterrence,chatgpt
+INDIA_CHILD_LABOR,post-injury abandonment and cost-shifting,chatgpt
+INDIA_CHILD_LABOR,post-rescue re-trafficking and return to hazard,chatgpt
+INDIA_CHILD_LABOR,regulatory capture and corruption in labor inspection,sabiya
+INDIA_CHILD_LABOR,rescue-to-rehabilitation failure,chatgpt
+INDIA_CHILD_LABOR,rescue-to-retrafficking cycle,chatgpt
+INDIA_CHILD_LABOR,retaliation against complainants and rescuers,chatgpt
+INDIA_CHILD_LABOR,school exclusion as a mortality amplifier,chatgpt
+INDIA_CHILD_LABOR,school exclusion as a mortality pathway,chatgpt
+INDIA_CHILD_LABOR,school exclusion as risk amplifier,chatgpt
+INDIA_CHILD_LABOR,school exclusion as risk funnel,chatgpt
+INDIA_CHILD_LABOR,seasonal agrochemical exposure cycles,sabiya
+INDIA_CHILD_LABOR,seasonal migration and identity-document gaps,chatgpt
+INDIA_CHILD_LABOR,seasonal migration and loss of protective networks,chatgpt
+INDIA_CHILD_LABOR,sleep deprivation and fatigue accidents,chatgpt
+INDIA_CHILD_LABOR,socioeconomic coercion into hazardous labor,sarvam
+INDIA_CHILD_LABOR,socioeconomic drivers of child labor,sarvam
+INDIA_CHILD_LABOR,supply chain opacity and transnational corporate complicity,sabiya
+INDIA_CHILD_LABOR,supply chain opacity through subcontracting networks,sabiya
+INDIA_CHILD_LABOR,toxic developmental vulnerability,chatgpt
+INDIA_CHILD_LABOR,toxic exposure in small-scale industries,chatgpt
+INDIA_CHILD_LABOR,toxic substance exposure in informal workplaces,sarvam
+INDIA_CHILD_LABOR,underreporting of child worker deaths,chatgpt
+INDIA_CHILD_LABOR,unregulated hazardous work conditions,sarvam
+INDIA_CHILD_LABOR,unsafe transport to worksites,chatgpt
+INDIA_CHILD_LABOR,urban air and waste exposure in survival work,chatgpt
+INDIA_CHILD_LABOR,weak birth registration and age ambiguity,chatgpt
+INDIA_CHILD_LABOR,weak enforcement of labor laws,sarvam

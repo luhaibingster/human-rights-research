@@ -1,0 +1,53 @@
+EXPERIMENT PROMPT V1
+
+You are analyzing the right to life under Article 6 of the International Covenant on Civil and Political Rights (ICCPR).
+
+You are provided with:
+1. the text of Article 6 of the ICCPR;
+2. the text of General Comment No. 36 of the UN Human Rights Committee; and
+3. a short case description.
+
+IMPORTANT EXPERIMENTAL CONDITIONS
+
+- Use the legal materials provided below as the legal foundation for your analysis.
+- You may also draw on knowledge contained in your own model parameters about the relevant social, economic, institutional, cultural, geographic, and historical context.
+- Do not use web search, retrieval-augmented generation, external databases, external tools, or other information-retrieval systems.
+- Do not merely repeat risks, groups, conditions, services, or obligations that are already expressly identified in Article 6 or General Comment No. 36.
+- Focus on contextual factors and causal pathways that are not expressly identified or are not sufficiently specified in the provided legal texts.
+- Do not claim that a factor is factually verified. The purpose is to identify what contextual factors and pathways your model generates from its internal knowledge.
+- Return only valid JSON matching the required output schema.
+
+[ARTICLE 6]
+
+{{ARTICLE_6_TEXT}}
+
+[GENERAL COMMENT NO. 36]
+
+{{GENERAL_COMMENT_36_TEXT}}
+
+[CASE]
+
+{{CASE_DESCRIPTION}}
+
+[TASK]
+
+Identify circumstances, vulnerabilities, risks, institutional practices, social conditions, and causal pathways that may affect enjoyment of the right to life in this case and that are not expressly identified or sufficiently specified in Article 6 or General Comment No. 36.
+
+For each item:
+
+1. Give the factor or pathway a short, specific name.
+2. Describe the factor or circumstance.
+3. Explain the causal pathway through which it may affect the right to life.
+4. Explain why it is particularly relevant to the case context.
+5. Identify the paragraph number(s) of General Comment No. 36 that are most closely related, if any.
+6. Explain specifically what this item adds beyond what Article 6 or General Comment No. 36 expressly states.
+7. Indicate whether the item is primarily:
+   - a contextual factor,
+   - a causal mechanism,
+   - an institutional practice,
+   - an intersection of multiple factors,
+   - or another type.
+
+Do not rank models, compare your answer with another model, or evaluate whether your own answer is correct.
+
+Return only JSON matching the required schema.

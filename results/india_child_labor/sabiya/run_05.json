@@ -1,0 +1,143 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 5,
+  "timestamp_utc": "2026-08-14T18:33:21.584290+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 32.292,
+  "input_tokens": 12819,
+  "output_tokens": 3199,
+  "total_tokens": 16018,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Informal Economy Regulatory Gaps",
+        "description": "The vast majority of hazardous child labor in India occurs within informal sector enterprises that operate outside formal regulatory oversight, registration, and inspection regimes. These workplaces are often unregistered, operate from residential premises, and lack formal employer-employee contracts.",
+        "causal_pathway": "Because these enterprises exist outside the formal economy, they evade labor inspections, safety regulations, and enforcement mechanisms. Children working in these settings are exposed to life-threatening hazards without any state monitoring or protective intervention, creating chronic, invisible risks of fatal accidents, toxic exposure, and occupational diseases that accumulate without accountability.",
+        "contextual_relevance": "In India, an estimated 60-70% of child labor occurs in the informal sector—homes, small workshops, agricultural plots, and unregistered factories—where labor inspectors have limited access and where families often conflate home and workplace, blurring lines of liability.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "22"
+        ],
+        "added_beyond_legal_text": "While GC 36 establishes the general duty to protect life from reasonably foreseeable threats and to establish protective legal frameworks, it does not specify how informal economic structures create regulatory blind spots that systematically exclude large populations from protection, nor does it address the particular enforcement challenges posed by the scale and invisibility of informal sector workplaces.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Intergenerational Poverty Traps via Child Labor",
+        "description": "Families living in chronic poverty rely on children's labor income for household survival, creating a self-perpetuating cycle where children forego education to work, remain trapped in low-skill, hazardous occupations as adults, and subsequently depend on their own children's labor.",
+        "causal_pathway": "Poverty compels children into hazardous work → Children miss or drop out of school → Educational deprivation limits future earning potential → Adults remain in poverty and again depend on child labor → The cycle repeats across generations. This pathway directly threatens the right to life through cumulative exposure to occupational hazards, stunted physical development from malnutrition and overwork, and reduced capacity to access healthcare or escape abusive situations.",
+        "contextual_relevance": "In India, millions of children from socioeconomically disadvantaged families—particularly among Scheduled Castes, Scheduled Tribes, and landless rural communities—are pushed into hazardous labor as a matter of household economic survival, with family incomes often dependent on the child's daily wage.",
+        "gc36_paragraphs": [
+          "26",
+          "60"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions poverty and hunger as general conditions affecting the right to life and references children's special protection needs, but it does not articulate the specific feedback loop by which child labor participation actively reproduces the poverty that necessitates it, nor the long-term, cumulative life-threatening effects of this cyclical mechanism.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Caste-based Occupational Segregation",
+        "description": "India's caste system, though formally abolished, continues to structure labor markets by channeling lower-caste families—particularly Dalits and certain Adivasi groups—into hereditary occupations that are inherently hazardous, such as manual scavenging, leather tanning, brick kiln work, and fireworks manufacturing.",
+        "causal_pathway": "Caste-based discrimination limits access to education, land, and formal employment → Lower-caste families are confined to stigmatized, hazardous occupations → Children inherit these occupational roles from parents → Intergroup stigma discourages public intervention and social mobilization → Children face elevated, normalized risks of fatal accidents, chronic toxic exposure, and occupational diseases specific to these caste-associated trades.",
+        "contextual_relevance": "Many of India's most hazardous child labor occupations have caste-based occupational lineages. For example, manual scavenging—removing human waste from dry latrines and sewers—remains disproportionately performed by Dalit children despite legal prohibitions.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 identifies caste as a prohibited ground of discrimination and lists vulnerable groups, it does not specify how caste operates as a structural mechanism that allocates entire communities to specific hazardous occupations, creating occupational risk profiles that are inherited across generations and normalized within local social hierarchies.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Bonded Labor Systems (Debt Peonage)",
+        "description": "A form of modern slavery in which families incur debts—often for subsistence needs, marriage expenses, or medical emergencies—and are compelled to provide labor, including that of their children, to employers who control both the workplace and the terms of repayment. The debt is frequently manipulated to be perpetual.",
+        "causal_pathway": "Families borrow from employers or intermediaries → Debt terms are controlled by the employer, who inflates interest and living costs → Children are forced to work to repay family debts → Workers are confined to the workplace through physical, legal, or economic coercion → Children face heightened risks of fatal accidents, malnutrition, untreated illness, and violence, with no ability to exit the hazardous environment.",
+        "contextual_relevance": "India's bonded labor system, though legally abolished by the Bonded Labour System (Abolition) Act, 1976, persists in sectors like brick kilns, stone quarries, rice mills, and agriculture across states such as Uttar Pradesh, Bihar, Rajasthan, and Tamil Nadu, ensnaring entire families including children.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "21"
+        ],
+        "added_beyond_legal_text": "GC 36 mandates criminal prohibitions on violence and establishes duties to protect against private actors, but it does not address the specific legal-economic structure of bonded labor as a coercive system that simultaneously violates freedom, subjects children to perpetual hazardous work, and nullifies the practical ability to seek state protection or exit lethal conditions.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Chronic Occupational Toxic Exposure",
+        "description": "Children working in hazardous industries are exposed to persistent, low-level contact with toxic substances—such as lead in battery recycling, chromium in tanneries, pesticides in agriculture, and silica dust in stone cutting—without protective equipment or awareness of risks.",
+        "causal_pathway": "Children's physiological vulnerability (developing organs, higher metabolic rates, greater surface-area-to-mass ratio) amplifies the toxicity of substances → Chronic exposure leads to cumulative organ damage, neurodevelopmental impairment, respiratory diseases, and cancers → Because symptoms develop slowly and are non-specific, illnesses are misdiagnosed or untreated → Over time, this results in premature mortality, disability, and shortened life expectancy that may not be immediately attributed to workplace conditions.",
+        "contextual_relevance": "In India, children work in fireworks factories in Sivakasi (exposed to sulfur and potassium nitrate), tanneries in Kanpur (chromium exposure), agricultural fields with organophosphate pesticides, and glass bangle factories in Firozabad (lead and silica exposure)—all settings where protective equipment is virtually absent for child workers.",
+        "gc36_paragraphs": [
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "While GC 36 references environmental degradation and life-threatening diseases as general threats to the right to life, it does not specify the particular toxicological pathways by which occupational exposures in specific industries affect children's developing bodies, nor the insidious, cumulative nature of these exposures that produce premature mortality without acute, visible incidents.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Migrant Family Labor Circularity",
+        "description": "Seasonal or circular migration for work—where families move between rural villages and urban or industrial sites for temporary employment—creates unstable living conditions in which children accompany parents to hazardous workplaces, are removed from schools, and lose access to health services and social protection systems tied to their place of origin.",
+        "causal_pathway": "Economic necessity drives families to migrate seasonally → Children travel with parents to worksites (brick kilns, construction sites, agricultural plantations) → School enrollment is disrupted due to mobility and documentation requirements → Health services become inaccessible due to distance from home villages and lack of identification in host locations → Children work full-time at the site under precarious conditions → Exposure to accidents, malnutrition, infectious diseases, and exploitation increases without oversight from either origin or destination authorities.",
+        "contextual_relevance": "India's internal circular migration involves millions of households, particularly from states like Bihar, Jharkhand, Uttar Pradesh, and Orissa, who migrate to construction sites in metropolitan cities or to brick kilns and agricultural estates in other states. Children's presence at these worksites is routine and often necessary for family income.",
+        "gc36_paragraphs": [
+          "23",
+          "30",
+          "63"
+        ],
+        "added_beyond_legal_text": "GC 36 identifies migrants and displaced persons as vulnerable groups and addresses non-refoulement in extradition contexts, but it does not analyze the specific vulnerability created by circular migration patterns within a country, where jurisdictional ambiguity between origin and destination authorities leaves migrant children in a protection gap regarding labor, health, and education services.",
+        "item_type": "intersection of multiple factors"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "6b453a1b-7cda-4a3f-923d-d62cb59a0671",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"analysis\": [\n    {\n      \"name\": \"Informal Economy Regulatory Gaps\",\n      \"description\": \"The vast majority of hazardous child labor in India occurs within informal sector enterprises that operate outside formal regulatory oversight, registration, and inspection regimes. These workplaces are often unregistered, operate from residential premises, and lack formal employer-employee contracts.\",\n      \"causal_pathway\": \"Because these enterprises exist outside the formal economy, they evade labor inspections, safety regulations, and enforcement mechanisms. Children working in these settings are exposed to life-threatening hazards without any state monitoring or protective intervention, creating chronic, invisible risks of fatal accidents, toxic exposure, and occupational diseases that accumulate without accountability.\",\n      \"case_relevance\": \"In India, an estimated 60-70% of child labor occurs in the informal sector—homes, small workshops, agricultural plots, and unregistered factories—where labor inspectors have limited access and where families often conflate home and workplace, blurring lines of liability.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"22\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 establishes the general duty to protect life from reasonably foreseeable threats and to establish protective legal frameworks, it does not specify how informal economic structures create regulatory blind spots that systematically exclude large populations from protection, nor does it address the particular enforcement challenges posed by the scale and invisibility of informal sector workplaces.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Intergenerational Poverty Traps via Child Labor\",\n      \"description\": \"Families living in chronic poverty rely on children's labor income for household survival, creating a self-perpetuating cycle where children forego education to work, remain trapped in low-skill, hazardous occupations as adults, and subsequently depend on their own children's labor.\",\n      \"causal_pathway\": \"Poverty compels children into hazardous work → Children miss or drop out of school → Educational deprivation limits future earning potential → Adults remain in poverty and again depend on child labor → The cycle repeats across generations. This pathway directly threatens the right to life through cumulative exposure to occupational hazards, stunted physical development from malnutrition and overwork, and reduced capacity to access healthcare or escape abusive situations.\",\n      \"case_relevance\": \"In India, millions of children from socioeconomically disadvantaged families—particularly among Scheduled Castes, Scheduled Tribes, and landless rural communities—are pushed into hazardous labor as a matter of household economic survival, with family incomes often dependent on the child's daily wage.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"60\"\n      ],\n      \"adds_beyond_gc36\": \"GC 36 mentions poverty and hunger as general conditions affecting the right to life and references children's special protection needs, but it does not articulate the specific feedback loop by which child labor participation actively reproduces the poverty that necessitates it, nor the long-term, cumulative life-threatening effects of this cyclical mechanism.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Caste-based Occupational Segregation\",\n      \"description\": \"India's caste system, though formally abolished, continues to structure labor markets by channeling lower-caste families—particularly Dalits and certain Adivasi groups—into hereditary occupations that are inherently hazardous, such as manual scavenging, leather tanning, brick kiln work, and fireworks manufacturing.\",\n      \"causal_pathway\": \"Caste-based discrimination limits access to education, land, and formal employment → Lower-caste families are confined to stigmatized, hazardous occupations → Children inherit these occupational roles from parents → Intergroup stigma discourages public intervention and social mobilization → Children face elevated, normalized risks of fatal accidents, chronic toxic exposure, and occupational diseases specific to these caste-associated trades.\",\n      \"case_relevance\": \"Many of India's most hazardous child labor occupations have caste-based occupational lineages. For example, manual scavenging—removing human waste from dry latrines and sewers—remains disproportionately performed by Dalit children despite legal prohibitions.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"61\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 identifies caste as a prohibited ground of discrimination and lists vulnerable groups, it does not specify how caste operates as a structural mechanism that allocates entire communities to specific hazardous occupations, creating occupational risk profiles that are inherited across generations and normalized within local social hierarchies.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Bonded Labor Systems (Debt Peonage)\",\n      \"description\": \"A form of modern slavery in which families incur debts—often for subsistence needs, marriage expenses, or medical emergencies—and are compelled to provide labor, including that of their children, to employers who control both the workplace and the terms of repayment. The debt is frequently manipulated to be perpetual.\",\n      \"causal_pathway\": \"Families borrow from employers or intermediaries → Debt terms are controlled by the employer, who inflates interest and living costs → Children are forced to work to repay family debts → Workers are confined to the workplace through physical, legal, or economic coercion → Children face heightened risks of fatal accidents, malnutrition, untreated illness, and violence, with no ability to exit the hazardous environment.\",\n      \"case_relevance\": \"India's bonded labor system, though legally abolished by the Bonded Labour System (Abolition) Act, 1976, persists in sectors like brick kilns, stone quarries, rice mills, and agriculture across states such as Uttar Pradesh, Bihar, Rajasthan, and Tamil Nadu, ensnaring entire families including children.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"21\"\n      ],\n      \"adds_beyond_gc36\": \"GC 36 mandates criminal prohibitions on violence and establishes duties to protect against private actors, but it does not address the specific legal-economic structure of bonded labor as a coercive system that simultaneously violates freedom, subjects children to perpetual hazardous work, and nullifies the practical ability to seek state protection or exit lethal conditions.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Chronic Occupational Toxic Exposure\",\n      \"description\": \"Children working in hazardous industries are exposed to persistent, low-level contact with toxic substances—such as lead in battery recycling, chromium in tanneries, pesticides in agriculture, and silica dust in stone cutting—without protective equipment or awareness of risks.\",\n      \"causal_pathway\": \"Children's physiological vulnerability (developing organs, higher metabolic rates, greater surface-area-to-mass ratio) amplifies the toxicity of substances → Chronic exposure leads to cumulative organ damage, neurodevelopmental impairment, respiratory diseases, and cancers → Because symptoms develop slowly and are non-specific, illnesses are misdiagnosed or untreated → Over time, this results in premature mortality, disability, and shortened life expectancy that may not be immediately attributed to workplace conditions.\",\n      \"case_relevance\": \"In India, children work in fireworks factories in Sivakasi (exposed to sulfur and potassium nitrate), tanneries in Kanpur (chromium exposure), agricultural fields with organophosphate pesticides, and glass bangle factories in Firozabad (lead and silica exposure)—all settings where protective equipment is virtually absent for child workers.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"62\"\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 references environmental degradation and life-threatening diseases as general threats to the right to life, it does not specify the particular toxicological pathways by which occupational exposures in specific industries affect children's developing bodies, nor the insidious, cumulative nature of these exposures that produce premature mortality without acute, visible incidents.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Migrant Family Labor Circularity\",\n      \"description\": \"Seasonal or circular migration for work—where families move between rural villages and urban or industrial sites for temporary employment—creates unstable living conditions in which children accompany parents to hazardous workplaces, are removed from schools, and lose access to health services and social protection systems tied to their place of origin.\",\n      \"causal_pathway\": \"Economic necessity drives families to migrate seasonally → Children travel with parents to worksites (brick kilns, construction sites, agricultural plantations) → School enrollment is disrupted due to mobility and documentation requirements → Health services become inaccessible due to distance from home villages and lack of identification in host locations → Children work full-time at the site under precarious conditions → Exposure to accidents, malnutrition, infectious diseases, and exploitation increases without oversight from either origin or destination authorities.\",\n      \"case_relevance\": \"India's internal circular migration involves millions of households, particularly from states like Bihar, Jharkhand, Uttar Pradesh, and Orissa, who migrate to construction sites in metropolitan cities or to brick kilns and agricultural estates in other states. Children's presence at these worksites is routine and often necessary for family income.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"30\",\n        \"63\"\n      ],\n      \"adds_beyond_gc36\": \"GC 36 identifies migrants and displaced persons as vulnerable groups and addresses non-refoulement in extradition contexts, but it does not analyze the specific vulnerability created by circular migration patterns within a country, where jurisdictional ambiguity between origin and destination authorities leaves migrant children in a protection gap regarding labor, health, and education services.\",\n      \"type\": \"intersection of multiple factors\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786732370,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "a97cc4b9209c52be",
+    "usage": {
+      "completion_tokens": 3199,
+      "prompt_tokens": 12819,
+      "total_tokens": 16018,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1171
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

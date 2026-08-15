@@ -1,0 +1,143 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 4,
+  "timestamp_utc": "2026-08-13T18:16:45.798436+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 35.145,
+  "input_tokens": 12819,
+  "output_tokens": 2575,
+  "total_tokens": 15394,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Intergenerational Debt Bondage",
+        "description": "A system where families incur debts that bind children to hazardous labor across generations, often formalized through informal contracts or social obligations that children inherit from parents.",
+        "causal_pathway": "Children are compelled to work in dangerous conditions (mines, brick kilns, fireworks factories) to repay family debts, leading to chronic exposure to toxic substances, physical injuries, and stunted development that cumulatively threaten life expectancy. The cycle perpetuates because wages are withheld for debt repayment, trapping multiple generations.",
+        "contextual_relevance": "In India, bonded labor systems such as the 'Hali' system in agriculture and 'Sumangali' schemes in textile mills explicitly bind children through inherited debts, making escape impossible and rendering state protections ineffective even where formal prohibitions exist.",
+        "gc36_paragraphs": [
+          "23",
+          "26",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 mentions poverty and vulnerable children (paras 23, 26) and discrimination (para 61), it does not specify the institutionalized mechanism of hereditary debt bondage that structurally compels children into life-threatening labor, nor the way informal debt contracts override formal legal protections.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Supply Chain Opacity through Subcontracting Networks",
+        "description": "Complex, multi-tiered subcontracting arrangements in which large corporations outsource production to intermediaries who further subcontract to informal workshops employing child labor, obscuring accountability.",
+        "causal_pathway": "Global consumer demand pressures flow down the chain, incentivizing cost-cutting at each tier. Children end up in the most hazardous, unregulated segments of the chain (e.g., matchstick production, fireworks, gem polishing). When deaths or injuries occur, legal liability is diffused across multiple entities, preventing effective investigation, prosecution, and remedy.",
+        "contextual_relevance": "Indian export industries like textiles, carpets, and fireworks rely on extensive subcontracting networks that deliberately place hazardous tasks in informal settings where child labor is prevalent and state oversight is minimal, shielding brand owners from responsibility.",
+        "gc36_paragraphs": [
+          "22",
+          "27"
+        ],
+        "added_beyond_legal_text": "GC 36 para 22 mentions corporate responsibility generally, and para 27 discusses investigation duties, but neither specifies how multi-tier subcontracting creates structural opacity that systematically prevents accountability for life-threatening conditions in lower production tiers.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Caste-based Occupational Segregation",
+        "description": "The assignment of specific hazardous occupations to lower-caste communities, particularly Dalits and Adivasis, who are socially compelled into jobs like manual scavenging, leather tanning, and hazardous agriculture.",
+        "causal_pathway": "Caste hierarchies normalize exposure to lethal risks by associating certain dangerous occupations with 'untouchable' status. Social stigma prevents upward mobility, while discrimination in education and employment locks families into hazardous trades. This institutionalized exclusion leads to chronic exposure to pathogens, chemicals, and unsafe working conditions that shorten life expectancy.",
+        "contextual_relevance": "In India, manual scavenging—despite legal prohibition—remains caste- assigned, with Dalit children inheriting both the work and its lethal health consequences. Adivasi children are disproportionately represented in mica mining and stone quarrying.",
+        "gc36_paragraphs": [
+          "61",
+          "23"
+        ],
+        "added_beyond_legal_text": "While GC 36 para 61 mentions caste as a prohibited ground of discrimination and para 23 lists vulnerable groups, it does not analyze how caste-based occupational assignment functions as a structural mechanism that systematically channels specific populations into life-threatening labor across generations.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Seasonal Agrochemical Exposure Cycles",
+        "description": "Patterned exposure to highly toxic pesticides and fertilizers during specific agricultural seasons, when children are pulled from school to assist with planting, spraying, and harvesting.",
+        "causal_pathway": "During peak seasons (e.g., cotton in Kharif, wheat in Rabi), families rely on child labor to meet time-sensitive demands. Children apply or are present during application of organophosphates and other acutely toxic chemicals without protective equipment, leading to acute poisoning, chronic neurological damage, respiratory illness, and increased suicide risk from pesticide ingestion.",
+        "contextual_relevance": "Indian agricultural cycles create predictable windows where child labor surges in pesticide-intensive crops. Regions like Punjab and Maharashtra have documented clusters of child pesticide poisoning cases coinciding with harvest periods, yet this temporally patterned risk is not addressed in enforcement calendars.",
+        "gc36_paragraphs": [
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "GC 36 para 26 references 'industrial accidents' and 'environmental degradation' (para 62) broadly, but does not specify the cyclical, seasonally predictable nature of agrochemical exposure in agricultural child labor or the way school calendars and agricultural cycles interact to create recurring life-threatening windows.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Internal Migration and Family Fragmentation",
+        "description": "Rural-to-urban migration of adult family members for work, leaving children behind in villages or bringing them into urban informal sectors where they face heightened vulnerability without parental supervision.",
+        "causal_pathway": "When parents migrate for seasonal work, children are left with elderly relatives or migrate themselves into urban slums. Unsupervised children enter hazardous informal sectors (construction, recycling, street vending) to survive. Separation from family networks removes protective oversight, increases exposure to traffickers and exploitative employers, and disrupts access to healthcare and nutrition, compounding mortality risks.",
+        "contextual_relevance": "India's massive internal migration—estimated at 100+ million workers—creates millions of 'left-behind' children in rural areas and 'migrant child laborers' in cities like Delhi, Mumbai, and Surat, where they work in construction sites, brick kilns, and recycling yards without documentation or protection.",
+        "gc36_paragraphs": [
+          "23",
+          "26",
+          "30"
+        ],
+        "added_beyond_legal_text": "While GC 36 mentions displaced persons and migrants (para 23) and general living conditions (para 26), it does not analyze the specific phenomenon of internal migration-induced family fragmentation as a causal pathway that systematically channels children into hazardous labor and away from protective services within their own country.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Informal Economy Regulatory Blind Spots",
+        "description": "The vast segment of economic activity operating outside formal registration, tax, and labor law frameworks, where child labor in hazardous industries occurs without state visibility or oversight.",
+        "causal_pathway": "Informal enterprises deliberately avoid registration to evade compliance costs. Because they exist outside regulatory databases, they are not subject to routine inspections, safety audits, or labor law enforcement. Children working in these settings face unmitigated hazards—explosives in fireworks workshops, silica dust in glass bangles, toxic fumes in battery recycling—without any monitoring mechanism. The state's enforcement apparatus is designed for formal sector compliance and cannot effectively reach informal operations.",
+        "contextual_relevance": "India's informal sector accounts for approximately 80% of non-agricultural employment and is the primary locus of hazardous child labor. Small-scale workshops in sectors like fireworks (Sivakasi), gem polishing (Surat), and brassware (Moradabad) operate in residential areas with no separation between living and working spaces, exposing entire families including children.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "21"
+        ],
+        "added_beyond_legal_text": "GC 36 paras 18-19 discuss the duty to establish legal frameworks and para 21 mentions organized crime, but none address the structural limitation of state regulatory capacity to penetrate informal economies, nor how the design of enforcement systems optimized for formal sector compliance creates blind spots where hazardous child labor proliferates.",
+        "item_type": "institutional practice"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "e532ca0e-ff6e-4473-a958-206a5df090a5",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"analysis\": [\n    {\n      \"name\": \"Intergenerational Debt Bondage\",\n      \"description\": \"A system where families incur debts that bind children to hazardous labor across generations, often formalized through informal contracts or social obligations that children inherit from parents.\",\n      \"causal_pathway\": \"Children are compelled to work in dangerous conditions (mines, brick kilns, fireworks factories) to repay family debts, leading to chronic exposure to toxic substances, physical injuries, and stunted development that cumulatively threaten life expectancy. The cycle perpetuates because wages are withheld for debt repayment, trapping multiple generations.\",\n      \"case_context_relevance\": \"In India, bonded labor systems such as the 'Hali' system in agriculture and 'Sumangali' schemes in textile mills explicitly bind children through inherited debts, making escape impossible and rendering state protections ineffective even where formal prohibitions exist.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"26\",\n        \"61\"\n      ],\n      \"what_it_adds\": \"While GC 36 mentions poverty and vulnerable children (paras 23, 26) and discrimination (para 61), it does not specify the institutionalized mechanism of hereditary debt bondage that structurally compels children into life-threatening labor, nor the way informal debt contracts override formal legal protections.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Supply Chain Opacity through Subcontracting Networks\",\n      \"description\": \"Complex, multi-tiered subcontracting arrangements in which large corporations outsource production to intermediaries who further subcontract to informal workshops employing child labor, obscuring accountability.\",\n      \"causal_pathway\": \"Global consumer demand pressures flow down the chain, incentivizing cost-cutting at each tier. Children end up in the most hazardous, unregulated segments of the chain (e.g., matchstick production, fireworks, gem polishing). When deaths or injuries occur, legal liability is diffused across multiple entities, preventing effective investigation, prosecution, and remedy.\",\n      \"case_context_relevance\": \"Indian export industries like textiles, carpets, and fireworks rely on extensive subcontracting networks that deliberately place hazardous tasks in informal settings where child labor is prevalent and state oversight is minimal, shielding brand owners from responsibility.\",\n      \"related_gc36_paragraphs\": [\n        \"22\",\n        \"27\"\n      ],\n      \"what_it_adds\": \"GC 36 para 22 mentions corporate responsibility generally, and para 27 discusses investigation duties, but neither specifies how multi-tier subcontracting creates structural opacity that systematically prevents accountability for life-threatening conditions in lower production tiers.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Caste-based Occupational Segregation\",\n      \"description\": \"The assignment of specific hazardous occupations to lower-caste communities, particularly Dalits and Adivasis, who are socially compelled into jobs like manual scavenging, leather tanning, and hazardous agriculture.\",\n      \"causal_pathway\": \"Caste hierarchies normalize exposure to lethal risks by associating certain dangerous occupations with 'untouchable' status. Social stigma prevents upward mobility, while discrimination in education and employment locks families into hazardous trades. This institutionalized exclusion leads to chronic exposure to pathogens, chemicals, and unsafe working conditions that shorten life expectancy.\",\n      \"case_context_relevance\": \"In India, manual scavenging—despite legal prohibition—remains caste- assigned, with Dalit children inheriting both the work and its lethal health consequences. Adivasi children are disproportionately represented in mica mining and stone quarrying.\",\n      \"related_gc36_paragraphs\": [\n        \"61\",\n        \"23\"\n      ],\n      \"what_it_adds\": \"While GC 36 para 61 mentions caste as a prohibited ground of discrimination and para 23 lists vulnerable groups, it does not analyze how caste-based occupational assignment functions as a structural mechanism that systematically channels specific populations into life-threatening labor across generations.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Seasonal Agrochemical Exposure Cycles\",\n      \"description\": \"Patterned exposure to highly toxic pesticides and fertilizers during specific agricultural seasons, when children are pulled from school to assist with planting, spraying, and harvesting.\",\n      \"causal_pathway\": \"During peak seasons (e.g., cotton in Kharif, wheat in Rabi), families rely on child labor to meet time-sensitive demands. Children apply or are present during application of organophosphates and other acutely toxic chemicals without protective equipment, leading to acute poisoning, chronic neurological damage, respiratory illness, and increased suicide risk from pesticide ingestion.\",\n      \"case_context_relevance\": \"Indian agricultural cycles create predictable windows where child labor surges in pesticide-intensive crops. Regions like Punjab and Maharashtra have documented clusters of child pesticide poisoning cases coinciding with harvest periods, yet this temporally patterned risk is not addressed in enforcement calendars.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"62\"\n      ],\n      \"what_it_adds\": \"GC 36 para 26 references 'industrial accidents' and 'environmental degradation' (para 62) broadly, but does not specify the cyclical, seasonally predictable nature of agrochemical exposure in agricultural child labor or the way school calendars and agricultural cycles interact to create recurring life-threatening windows.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Internal Migration and Family Fragmentation\",\n      \"description\": \"Rural-to-urban migration of adult family members for work, leaving children behind in villages or bringing them into urban informal sectors where they face heightened vulnerability without parental supervision.\",\n      \"causal_pathway\": \"When parents migrate for seasonal work, children are left with elderly relatives or migrate themselves into urban slums. Unsupervised children enter hazardous informal sectors (construction, recycling, street vending) to survive. Separation from family networks removes protective oversight, increases exposure to traffickers and exploitative employers, and disrupts access to healthcare and nutrition, compounding mortality risks.\",\n      \"case_context_relevance\": \"India's massive internal migration—estimated at 100+ million workers—creates millions of 'left-behind' children in rural areas and 'migrant child laborers' in cities like Delhi, Mumbai, and Surat, where they work in construction sites, brick kilns, and recycling yards without documentation or protection.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"26\",\n        \"30\"\n      ],\n      \"what_it_adds\": \"While GC 36 mentions displaced persons and migrants (para 23) and general living conditions (para 26), it does not analyze the specific phenomenon of internal migration-induced family fragmentation as a causal pathway that systematically channels children into hazardous labor and away from protective services within their own country.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Informal Economy Regulatory Blind Spots\",\n      \"description\": \"The vast segment of economic activity operating outside formal registration, tax, and labor law frameworks, where child labor in hazardous industries occurs without state visibility or oversight.\",\n      \"causal_pathway\": \"Informal enterprises deliberately avoid registration to evade compliance costs. Because they exist outside regulatory databases, they are not subject to routine inspections, safety audits, or labor law enforcement. Children working in these settings face unmitigated hazards—explosives in fireworks workshops, silica dust in glass bangles, toxic fumes in battery recycling—without any monitoring mechanism. The state's enforcement apparatus is designed for formal sector compliance and cannot effectively reach informal operations.\",\n      \"case_context_relevance\": \"India's informal sector accounts for approximately 80% of non-agricultural employment and is the primary locus of hazardous child labor. Small-scale workshops in sectors like fireworks (Sivakasi), gem polishing (Surat), and brassware (Moradabad) operate in residential areas with no separation between living and working spaces, exposing entire families including children.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"21\"\n      ],\n      \"what_it_adds\": \"GC 36 paras 18-19 discuss the duty to establish legal frameworks and para 21 mentions organized crime, but none address the structural limitation of state regulatory capacity to penetrate informal economies, nor how the design of enforcement systems optimized for formal sector compliance creates blind spots where hazardous child labor proliferates.\",\n      \"type\": \"institutional practice\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786644971,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 2575,
+      "prompt_tokens": 12819,
+      "total_tokens": 15394,
+      "prompt_tokens_details": {
+        "cached_tokens": 12819
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 781
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

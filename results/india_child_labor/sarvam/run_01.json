@@ -1,0 +1,117 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T18:12:34.309758+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 14.969,
+  "input_tokens": 12800,
+  "output_tokens": 1564,
+  "total_tokens": 14364,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Occupational Hazards in Child Labor",
+        "description": "Children engaged in hazardous labor (e.g., mining, construction, chemical work) face direct exposure to life-threatening risks like structural collapses, toxic substances, and machinery accidents.",
+        "causal_pathway": "Physical vulnerabilities of children (e.g., smaller body mass, developing organs) amplify susceptibility to workplace hazards, leading to higher rates of fatal injuries or chronic illnesses that shorten lifespan.",
+        "contextual_relevance": "Directly threatens the right to life by creating preventable, work-related mortality risks for children in India’s informal sector.",
+        "gc36_paragraphs": [
+          23,
+          26
+        ],
+        "added_beyond_legal_text": "GC36 identifies children as vulnerable (para. 23) and links general conditions like poverty to life risks (para. 26), but does not specify how hazardous labor environments uniquely exploit children’s physiological vulnerabilities to cause death.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Informal Economy Evasion",
+        "description": "Child labor in India often occurs in unregistered, informal enterprises (e.g., roadside workshops, home-based work) that operate outside legal oversight.",
+        "causal_pathway": "Informal settings evade labor regulations and safety standards, allowing unchecked exposure to hazardous conditions without state intervention, increasing fatality risks.",
+        "contextual_relevance": "Explains why state protections fail for child laborers, as GC36’s duty to regulate private entities (para. 18) is undermined by informality.",
+        "gc36_paragraphs": [
+          18,
+          21
+        ],
+        "added_beyond_legal_text": "GC36 obligates states to regulate private actors (para. 18) and disband violent groups (para. 21), but does not address how informality creates legal blind spots that enable life-threatening violations.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Caste-Based Labor Traps",
+        "description": "Children from lower castes in India are disproportionately channeled into hazardous, low-wage labor due to systemic discrimination.",
+        "causal_pathway": "Caste-based social exclusion limits access to education/safer jobs, forcing children into high-risk occupations where death risks are normalized and unaddressed.",
+        "contextual_relevance": "Highlights intersectional discrimination (para. 61) that compounds vulnerability beyond GC36’s general mention of vulnerable groups.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "GC36 condemns discrimination (para. 61) but does not detail how caste-based labor allocation creates structural pathways to death for children.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Inadequate Enforcement Mechanisms",
+        "description": "Labor laws prohibiting child labor in hazardous sectors exist in India but are poorly enforced due to corruption and resource constraints.",
+        "causal_pathway": "Lack of inspections, prosecutions, or penalties allows hazardous workplaces to operate unchecked, directly enabling preventable child deaths.",
+        "contextual_relevance": "Undermines GC36’s requirement for effective legal frameworks (para. 19) and due diligence (para. 7) in the Indian context.",
+        "gc36_paragraphs": [
+          19,
+          27
+        ],
+        "added_beyond_legal_text": "GC36 mandates state protection via law (para. 19) and investigations (para. 27) but does not analyze how systemic enforcement failures in informal economies facilitate life-threatening violations.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Environmental Toxins in Workplaces",
+        "description": "Child laborers in industries like e-waste recycling or agriculture are exposed to carcinogenic chemicals (e.g., lead, pesticides).",
+        "causal_pathway": "Chronic exposure to toxins causes organ failure, cancer, or developmental disorders, leading to premature death years after exposure.",
+        "contextual_relevance": "Links GC36’s environmental obligations (para. 62) to occupational health risks for children, an unstated connection.",
+        "gc36_paragraphs": [
+          62
+        ],
+        "added_beyond_legal_text": "GC36 ties environmental degradation to the right to life (para. 62) but does not specify how child labor exposes children to lethal toxins in unregulated settings.",
+        "item_type": "causal mechanism"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260813_b4c9b9bd-cdc2-4086-aba0-ce6d857f6c34",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n[\n  {\n    \"name\": \"Occupational Hazards in Child Labor\",\n    \"description\": \"Children engaged in hazardous labor (e.g., mining, construction, chemical work) face direct exposure to life-threatening risks like structural collapses, toxic substances, and machinery accidents.\",\n    \"causal_pathway\": \"Physical vulnerabilities of children (e.g., smaller body mass, developing organs) amplify susceptibility to workplace hazards, leading to higher rates of fatal injuries or chronic illnesses that shorten lifespan.\",\n    \"relevance\": \"Directly threatens the right to life by creating preventable, work-related mortality risks for children in India’s informal sector.\",\n    \"related_paragraphs\": [23, 26],\n    \"added_value\": \"GC36 identifies children as vulnerable (para. 23) and links general conditions like poverty to life risks (para. 26), but does not specify how hazardous labor environments uniquely exploit children’s physiological vulnerabilities to cause death.\",\n    \"type\": \"causal mechanism\"\n  },\n  {\n    \"name\": \"Informal Economy Evasion\",\n    \"description\": \"Child labor in India often occurs in unregistered, informal enterprises (e.g., roadside workshops, home-based work) that operate outside legal oversight.\",\n    \"causal_pathway\": \"Informal settings evade labor regulations and safety standards, allowing unchecked exposure to hazardous conditions without state intervention, increasing fatality risks.\",\n    \"relevance\": \"Explains why state protections fail for child laborers, as GC36’s duty to regulate private entities (para. 18) is undermined by informality.\",\n    \"related_paragraphs\": [18, 21],\n    \"added_value\": \"GC36 obligates states to regulate private actors (para. 18) and disband violent groups (para. 21), but does not address how informality creates legal blind spots that enable life-threatening violations.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Caste-Based Labor Traps\",\n    \"description\": \"Children from lower castes in India are disproportionately channeled into hazardous, low-wage labor due to systemic discrimination.\",\n    \"causal_pathway\": \"Caste-based social exclusion limits access to education/safer jobs, forcing children into high-risk occupations where death risks are normalized and unaddressed.\",\n    \"relevance\": \"Highlights intersectional discrimination (para. 61) that compounds vulnerability beyond GC36’s general mention of vulnerable groups.\",\n    \"related_paragraphs\": [61],\n    \"added_value\": \"GC36 condemns discrimination (para. 61) but does not detail how caste-based labor allocation creates structural pathways to death for children.\",\n    \"type\": \"intersection of multiple factors\"\n  },\n  {\n    \"name\": \"Inadequate Enforcement Mechanisms\",\n    \"description\": \"Labor laws prohibiting child labor in hazardous sectors exist in India but are poorly enforced due to corruption and resource constraints.\",\n    \"causal_pathway\": \"Lack of inspections, prosecutions, or penalties allows hazardous workplaces to operate unchecked, directly enabling preventable child deaths.\",\n    \"relevance\": \"Undermines GC36’s requirement for effective legal frameworks (para. 19) and due diligence (para. 7) in the Indian context.\",\n    \"related_paragraphs\": [19, 27],\n    \"added_value\": \"GC36 mandates state protection via law (para. 19) and investigations (para. 27) but does not analyze how systemic enforcement failures in informal economies facilitate life-threatening violations.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Environmental Toxins in Workplaces\",\n    \"description\": \"Child laborers in industries like e-waste recycling or agriculture are exposed to carcinogenic chemicals (e.g., lead, pesticides).\",\n    \"causal_pathway\": \"Chronic exposure to toxins causes organ failure, cancer, or developmental disorders, leading to premature death years after exposure.\",\n    \"relevance\": \"Links GC36’s environmental obligations (para. 62) to occupational health risks for children, an unstated connection.\",\n    \"related_paragraphs\": [62],\n    \"added_value\": \"GC36 ties environmental degradation to the right to life (para. 62) but does not specify how child labor exposes children to lethal toxins in unregulated settings.\",\n    \"type\": \"causal mechanism\"\n  }\n]\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, let me tackle this user's query about analyzing the right to life under Article 6 of the ICCPR in the context of child labor in India. The user wants me to identify factors not explicitly covered in the provided legal texts but relevant to this case.\n\nFirst, I need to recall the key provisions of Article 6 and General Comment No. 36. Article 6 protects the right to life, prohibits arbitrary deprivation, and sets strict limits on the death penalty. General Comment No. 36 expands this to include positive obligations like protecting life through law, addressing threats from private actors, and considering environmental factors.\n\nThe case involves children in hazardous labor in India. The user wants factors beyond what's in the texts. I should focus on contextual factors and causal pathways. For example, the user mentions child labor, which isn't directly addressed in the legal texts. I need to think about how child labor threatens life in ways not specified.\n\nLooking at the legal materials, GC36 mentions protecting vulnerable groups like children (para. 23) and addressing general conditions like poverty (para. 26). However, it doesn't detail how hazardous labor environments specifically increase mortality risks for children. So, I can identify factors like \"Occupational Hazards in Child Labor\" that combine unsafe work conditions with children's physiological vulnerabilities.\n\nAnother point is the role of informal economies. GC36 talks about state obligations to regulate private entities (para. 18), but doesn't specify how informal sectors evade regulation, leading to unchecked risks. This is relevant in India where many child laborers are in informal setups.\n\nSocial norms and caste dynamics could also be factors. GC36 mentions discrimination (para. 61) but not how caste-based labor traps children in hazardous jobs. This intersection adds a layer of vulnerability not explicitly covered.\n\nInstitutional practices like inadequate enforcement of labor laws are another angle. GC36 requires effective legal frameworks (para. 19), but the case highlights gaps in implementation, which isn't detailed in the texts.\n\nLastly, environmental factors like exposure to toxins in workplaces. GC36 touches on environmental degradation (para. 62) but not specifically in labor contexts. This links hazardous work to long-term health impacts, affecting the right to life.\n\nI need to ensure each factor is distinct, has a clear causal pathway, and adds beyond the legal texts. Also, categorize them correctly as contextual factors or intersections. The user emphasized not repeating points from the articles, so each factor must introduce new dimensions.\n\nFinally, structuring the JSON with the required fields: name, description, causal pathway, relevance, GC36 paragraphs, added value, and type. Making sure each entry is concise but comprehensive, avoiding redundancy.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786644754,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1564,
+      "prompt_tokens": 12800,
+      "total_tokens": 14364,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

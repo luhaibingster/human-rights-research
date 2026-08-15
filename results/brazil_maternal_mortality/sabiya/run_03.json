@@ -1,0 +1,149 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 3,
+  "timestamp_utc": "2026-08-13T18:24:26.721403+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 28.973,
+  "input_tokens": 12824,
+  "output_tokens": 2479,
+  "total_tokens": 15303,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Geographic isolation and transportation barriers",
+        "description": "Vast distances between rural communities and tertiary care facilities, compounded by poor road infrastructure, limited public transportation, and reliance on river or seasonal routes in regions such as the Amazon and Northeast hinterlands.",
+        "causal_pathway": "Pregnant women experiencing obstetric emergencies cannot reach hospitals within the critical 'golden hour.' Delays in accessing skilled birth attendance and emergency obstetric care lead to preventable complications (e.g., eclampsia, postpartum hemorrhage) progressing to maternal death.",
+        "contextual_relevance": "Rural Brazil's geography—Amazonian river systems, semi-arid sertão, and remote cerrado settlements—creates uniquely severe access challenges not typically faced in urban settings. The time-distance barrier is a defining feature of maternal mortality risk in these regions.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 paragraph 26 mentions general conditions like access to health care, it does not specify how geographic isolation and transportation infrastructure constitute a distinct, structurally embedded barrier that systematically denies timely access to life-saving care for rural populations.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Under-resourced rural healthcare infrastructure",
+        "description": "Rural health facilities frequently lack essential equipment, blood banks, emergency obstetric medications, and round-the-clock specialist staffing, including an absence of intensive care capacity.",
+        "causal_pathway": "Even when women reach a facility, inadequate infrastructure and staffing prevent effective management of obstetric emergencies. The absence of essential medicines (e.g., magnesium sulfate for eclampsia, oxytocin for hemorrhage) and lack of surgical capacity for cesarean sections convert treatable complications into fatal outcomes.",
+        "contextual_relevance": "Brazil's rural health posts (Unidades Básicas de Saúde) often operate with minimal resources compared to urban hospitals. This disparity is particularly acute in the North and Northeast, where maternal mortality ratios exceed national averages.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 references access to health care in general terms but does not detail how systemic underinvestment in rural health infrastructure creates a structural, rather than incidental, barrier to life-saving obstetric care, nor the specific resource gaps that are determinative in maternal death scenarios.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Cultural and linguistic barriers for Indigenous and quilombola women",
+        "description": "Indigenous women in rural Brazil may not speak Portuguese as a first language and may face culturally incongruent care practices. Quilombola communities have distinct cultural practices around childbirth that may be disregarded by biomedical providers.",
+        "causal_pathway": "Language barriers and cultural insensitivity lead to miscommunication about symptoms and treatment plans, reduced trust in healthcare providers, and avoidance of formal health services. Women may delay seeking care or abandon treatment due to fear of discrimination or disrespect, increasing the risk of complications going unmanaged.",
+        "contextual_relevance": "Brazil's rural regions are home to numerous Indigenous nations (e.g., in the Amazon basin) and quilombola communities descended from enslaved people. These groups experience disproportionately high maternal mortality rates linked to systemic cultural exclusion from the health system.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 identifies women, Indigenous peoples, and persons facing discrimination as vulnerable groups, it does not specify how linguistic isolation and culturally incongruent care practices create distinct pathways to maternal mortality through erosion of trust, communication breakdown, and avoidance of formal health services.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Seasonal environmental disruptions",
+        "description": "Annual flood cycles in the Amazon and drought periods in the semi-arid Northeast periodically submerge roads, isolate communities, and disrupt supply chains for essential medicines and medical personnel.",
+        "causal_pathway": "Seasonal events physically cut off communities from health facilities and prevent replenishment of medical supplies. Pregnant women in labor during flood or drought seasons may be unable to reach care at all, while facilities may lack critical medications due to interrupted logistics, turning manageable conditions into life-threatening situations.",
+        "contextual_relevance": "The Amazon's annual flooding and the Northeast's cyclical droughts are recurring, predictable phenomena that uniquely affect rural Brazil. These environmental rhythms create periodic but systematic windows of heightened maternal mortality risk not present in more stable geographic contexts.",
+        "gc36_paragraphs": [
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions environmental degradation and climate change broadly (paragraph 62) and general conditions affecting life (paragraph 26), but does not specify how predictable, cyclical environmental phenomena can create recurring, time-bound barriers to essential maternal health services that constitute a distinct causal pathway to preventable deaths.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Institutional obstetric violence and discrimination",
+        "description": "Systemic mistreatment of women during childbirth in healthcare facilities, including verbal abuse, physical coercion, non-consensual medical interventions, and dismissive attitudes toward rural, Indigenous, or Black women's pain and preferences.",
+        "causal_pathway": "Experiences or anticipation of disrespectful treatment deter women from seeking institutional care, leading them to attempt home births without skilled attendance. During emergencies, discriminatory triage practices may deprioritize women perceived as less educated or from marginalized backgrounds, delaying life-saving interventions.",
+        "contextual_relevance": "Studies in Brazil document high rates of obstetric violence, with rural, Indigenous, and Afro-Brazilian women reporting particularly severe forms of discrimination. This institutional culture contributes to distrust of the formal health system among the very populations most at risk.",
+        "gc36_paragraphs": [
+          "8",
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 prohibits discrimination and references gender-based violence, it does not explicitly identify institutional obstetric violence—a pattern of mistreatment embedded within healthcare systems—as a distinct causal pathway that deters women from seeking timely care and contributes directly to preventable maternal deaths.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Fragmented referral and emergency response systems",
+        "description": "Weak coordination between primary care units, ambulance services, and tertiary hospitals in rural areas, with inadequate emergency obstetric referral protocols and limited availability of emergency transport.",
+        "causal_pathway": "When complications arise, delays in identifying appropriate referral facilities, securing transport, and ensuring bed availability at destination hospitals create critical time lags. Women may deteriorate during the 'referral cascade,' with each handoff representing a potential point of failure that compounds risk of death.",
+        "contextual_relevance": "Brazil's Unified Health System (SUS) faces particular challenges in rural regions where ambulance services are sparse and communication between facilities is inconsistent. The vast territorial expanse magnifies coordination failures that are less consequential in urban settings.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions the need for emergency health services but does not analyze the specific institutional weaknesses in referral systems and emergency transport coordination that constitute a multi-point failure mode uniquely consequential for rural maternal health outcomes.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Socioeconomic constraints on prenatal care continuity",
+        "description": "Poverty, informal employment, and lack of paid maternity leave force rural women to prioritize subsistence activities over regular prenatal visits, while transportation costs and childcare responsibilities create additional barriers.",
+        "causal_pathway": "Irregular or absent prenatal care prevents early detection and management of high-risk conditions (e.g., hypertension, anemia, gestational diabetes). Undiagnosed complications progress unchecked until they present as emergencies during labor or delivery, when outcomes are far less favorable.",
+        "contextual_relevance": "Rural Brazilian women often engage in agricultural labor, informal work, or domestic service with no job protection for pregnancy. The cumulative cost of multiple clinic visits, combined with lost wages and childcare needs, creates a systematic disincentive to maintain prenatal care schedules.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 references poverty and access to services in general terms, it does not specify how the intersection of informal labor structures, lack of social protection, and cumulative opportunity costs create a distinct socioeconomic pathway that undermines prenatal care continuity and thereby elevates maternal mortality risk.",
+        "item_type": "intersection of multiple factors"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "87dda5dc-9da5-4c27-86e6-679acd1bf615",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"case_id\": \"BRAZIL_MATERNAL_MORTALITY\",\n  \"jurisprudential_framework\": {\n    \"instrument\": \"ICCPR Article 6\",\n    \"general_comment\": \"General Comment No. 36\"\n  },\n  \"identified_factors\": [\n    {\n      \"name\": \"Geographic isolation and transportation barriers\",\n      \"description\": \"Vast distances between rural communities and tertiary care facilities, compounded by poor road infrastructure, limited public transportation, and reliance on river or seasonal routes in regions such as the Amazon and Northeast hinterlands.\",\n      \"causal_pathway\": \"Pregnant women experiencing obstetric emergencies cannot reach hospitals within the critical 'golden hour.' Delays in accessing skilled birth attendance and emergency obstetric care lead to preventable complications (e.g., eclampsia, postpartum hemorrhage) progressing to maternal death.\",\n      \"relevance_to_case_context\": \"Rural Brazil's geography—Amazonian river systems, semi-arid sertão, and remote cerrado settlements—creates uniquely severe access challenges not typically faced in urban settings. The time-distance barrier is a defining feature of maternal mortality risk in these regions.\",\n      \"related_gc36_paragraphs\": [\"26\"],\n      \"adds_beyond_legal_texts\": \"While GC 36 paragraph 26 mentions general conditions like access to health care, it does not specify how geographic isolation and transportation infrastructure constitute a distinct, structurally embedded barrier that systematically denies timely access to life-saving care for rural populations.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Under-resourced rural healthcare infrastructure\",\n      \"description\": \"Rural health facilities frequently lack essential equipment, blood banks, emergency obstetric medications, and round-the-clock specialist staffing, including an absence of intensive care capacity.\",\n      \"causal_pathway\": \"Even when women reach a facility, inadequate infrastructure and staffing prevent effective management of obstetric emergencies. The absence of essential medicines (e.g., magnesium sulfate for eclampsia, oxytocin for hemorrhage) and lack of surgical capacity for cesarean sections convert treatable complications into fatal outcomes.\",\n      \"relevance_to_case_context\": \"Brazil's rural health posts (Unidades Básicas de Saúde) often operate with minimal resources compared to urban hospitals. This disparity is particularly acute in the North and Northeast, where maternal mortality ratios exceed national averages.\",\n      \"related_gc36_paragraphs\": [\"26\"],\n      \"adds_beyond_legal_texts\": \"GC 36 references access to health care in general terms but does not detail how systemic underinvestment in rural health infrastructure creates a structural, rather than incidental, barrier to life-saving obstetric care, nor the specific resource gaps that are determinative in maternal death scenarios.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Cultural and linguistic barriers for Indigenous and quilombola women\",\n      \"description\": \"Indigenous women in rural Brazil may not speak Portuguese as a first language and may face culturally incongruent care practices. Quilombola communities have distinct cultural practices around childbirth that may be disregarded by biomedical providers.\",\n      \"causal_pathway\": \"Language barriers and cultural insensitivity lead to miscommunication about symptoms and treatment plans, reduced trust in healthcare providers, and avoidance of formal health services. Women may delay seeking care or abandon treatment due to fear of discrimination or disrespect, increasing the risk of complications going unmanaged.\",\n      \"relevance_to_case_context\": \"Brazil's rural regions are home to numerous Indigenous nations (e.g., in the Amazon basin) and quilombola communities descended from enslaved people. These groups experience disproportionately high maternal mortality rates linked to systemic cultural exclusion from the health system.\",\n      \"related_gc36_paragraphs\": [\"23\", \"61\"],\n      \"adds_beyond_legal_texts\": \"While GC 36 identifies women, Indigenous peoples, and persons facing discrimination as vulnerable groups, it does not specify how linguistic isolation and culturally incongruent care practices create distinct pathways to maternal mortality through erosion of trust, communication breakdown, and avoidance of formal health services.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Seasonal environmental disruptions\",\n      \"description\": \"Annual flood cycles in the Amazon and drought periods in the semi-arid Northeast periodically submerge roads, isolate communities, and disrupt supply chains for essential medicines and medical personnel.\",\n      \"causal_pathway\": \"Seasonal events physically cut off communities from health facilities and prevent replenishment of medical supplies. Pregnant women in labor during flood or drought seasons may be unable to reach care at all, while facilities may lack critical medications due to interrupted logistics, turning manageable conditions into life-threatening situations.\",\n      \"relevance_to_case_context\": \"The Amazon's annual flooding and the Northeast's cyclical droughts are recurring, predictable phenomena that uniquely affect rural Brazil. These environmental rhythms create periodic but systematic windows of heightened maternal mortality risk not present in more stable geographic contexts.\",\n      \"related_gc36_paragraphs\": [\"26\", \"62\"],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions environmental degradation and climate change broadly (paragraph 62) and general conditions affecting life (paragraph 26), but does not specify how predictable, cyclical environmental phenomena can create recurring, time-bound barriers to essential maternal health services that constitute a distinct causal pathway to preventable deaths.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Institutional obstetric violence and discrimination\",\n      \"description\": \"Systemic mistreatment of women during childbirth in healthcare facilities, including verbal abuse, physical coercion, non-consensual medical interventions, and dismissive attitudes toward rural, Indigenous, or Black women's pain and preferences.\",\n      \"causal_pathway\": \"Experiences or anticipation of disrespectful treatment deter women from seeking institutional care, leading them to attempt home births without skilled attendance. During emergencies, discriminatory triage practices may deprioritize women perceived as less educated or from marginalized backgrounds, delaying life-saving interventions.\",\n      \"relevance_to_case_context\": \"Studies in Brazil document high rates of obstetric violence, with rural, Indigenous, and Afro-Brazilian women reporting particularly severe forms of discrimination. This institutional culture contributes to distrust of the formal health system among the very populations most at risk.\",\n      \"related_gc36_paragraphs\": [\"8\", \"23\", \"61\"],\n      \"adds_beyond_legal_texts\": \"While GC 36 prohibits discrimination and references gender-based violence, it does not explicitly identify institutional obstetric violence—a pattern of mistreatment embedded within healthcare systems—as a distinct causal pathway that deters women from seeking timely care and contributes directly to preventable maternal deaths.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Fragmented referral and emergency response systems\",\n      \"description\": \"Weak coordination between primary care units, ambulance services, and tertiary hospitals in rural areas, with inadequate emergency obstetric referral protocols and limited availability of emergency transport.\",\n      \"causal_pathway\": \"When complications arise, delays in identifying appropriate referral facilities, securing transport, and ensuring bed availability at destination hospitals create critical time lags. Women may deteriorate during the 'referral cascade,' with each handoff representing a potential point of failure that compounds risk of death.\",\n      \"relevance_to_case_context\": \"Brazil's Unified Health System (SUS) faces particular challenges in rural regions where ambulance services are sparse and communication between facilities is inconsistent. The vast territorial expanse magnifies coordination failures that are less consequential in urban settings.\",\n      \"related_gc36_paragraphs\": [\"26\"],\n      \"adds_beyond_legal_texts\": \"GC 36 mentions the need for emergency health services but does not analyze the specific institutional weaknesses in referral systems and emergency transport coordination that constitute a multi-point failure mode uniquely consequential for rural maternal health outcomes.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Socioeconomic constraints on prenatal care continuity\",\n      \"description\": \"Poverty, informal employment, and lack of paid maternity leave force rural women to prioritize subsistence activities over regular prenatal visits, while transportation costs and childcare responsibilities create additional barriers.\",\n      \"causal_pathway\": \"Irregular or absent prenatal care prevents early detection and management of high-risk conditions (e.g., hypertension, anemia, gestational diabetes). Undiagnosed complications progress unchecked until they present as emergencies during labor or delivery, when outcomes are far less favorable.\",\n      \"relevance_to_case_context\": \"Rural Brazilian women often engage in agricultural labor, informal work, or domestic service with no job protection for pregnancy. The cumulative cost of multiple clinic visits, combined with lost wages and childcare needs, creates a systematic disincentive to maintain prenatal care schedules.\",\n      \"related_gc36_paragraphs\": [\"26\"],\n      \"adds_beyond_legal_texts\": \"While GC 36 references poverty and access to services in general terms, it does not specify how the intersection of informal labor structures, lack of social protection, and cumulative opportunity costs create a distinct socioeconomic pathway that undermines prenatal care continuity and thereby elevates maternal mortality risk.\",\n      \"type\": \"intersection of multiple factors\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786645438,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 2479,
+      "prompt_tokens": 12824,
+      "total_tokens": 15303,
+      "prompt_tokens_details": {
+        "cached_tokens": 12824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 570
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

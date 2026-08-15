@@ -1,0 +1,125 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 5,
+  "timestamp_utc": "2026-08-13T18:13:50.039199+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 15.047,
+  "input_tokens": 12800,
+  "output_tokens": 1848,
+  "total_tokens": 14648,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Economic Compulsion for Child Labor",
+        "description": "Poverty-driven necessity for families to send children to work in hazardous occupations to meet basic survival needs.",
+        "causal_pathway": "Extreme poverty forces families to prioritize immediate income over child safety, leading to exposure to life-threatening labor conditions that increase risks of injury, illness, or death.",
+        "contextual_relevance": "In India, high poverty rates and lack of social safety nets make child labor a survival strategy, directly threatening children's lives through hazardous work.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "While GC 36 identifies poverty as a general threat to life (para. 26), it does not specify how economic compulsion creates a direct causal pathway to hazardous child labor, which is a distinct mechanism in this context.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Informal Sector Labor Exploitation",
+        "description": "Prevalence of unregulated, informal workplaces (e.g., small-scale factories, agriculture) where child labor laws are rarely enforced.",
+        "causal_pathway": "Informal sectors evade regulatory oversight, allowing hazardous conditions (e.g., exposure to toxic chemicals, unsafe machinery) to persist unchecked, increasing mortality and morbidity risks for child workers.",
+        "contextual_relevance": "India's large informal economy means many child laborers work in hidden, unregulated settings, amplifying life-threatening risks.",
+        "gc36_paragraphs": [
+          21
+        ],
+        "added_beyond_legal_text": "GC 36 obliges states to protect against private entities (para. 21) but does not address how informality specifically enables hazardous labor for children, a gap in this case.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Intersectional Caste-Based Vulnerability",
+        "description": "Children from lower-caste communities facing compounded discrimination in accessing education and safe employment.",
+        "causal_pathway": "Caste discrimination limits opportunities for marginalized children, pushing them into hazardous labor with higher fatality risks, while social exclusion reduces access to protective services.",
+        "contextual_relevance": "In India, caste-based marginalization correlates with higher child labor rates in dangerous sectors, exacerbating life-threatening vulnerabilities.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "GC 36 mentions intersectional discrimination (para. 61) but does not link caste-based exclusion to hazardous labor as a specific pathway to life deprivation.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Migration-Related Labor Trafficking",
+        "description": "Internal migration of children for labor, often unaccompanied, increasing exposure to exploitation and hazardous conditions.",
+        "causal_pathway": "Migrant children lack local support networks and legal protections, making them targets for traffickers who place them in high-risk jobs with minimal oversight, elevating mortality risks.",
+        "contextual_relevance": "India's internal migration patterns (e.g., rural-to-urban) often involve child laborers trafficked into hazardous industries like construction or mining.",
+        "gc36_paragraphs": [
+          23
+        ],
+        "added_beyond_legal_text": "GC 36 addresses protection for migrants (para. 23) but does not specify how labor trafficking creates distinct life-threatening risks for child migrants.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Health Infrastructure Deficits",
+        "description": "Inadequate access to emergency medical care in rural/industrial areas where child labor is prevalent.",
+        "causal_pathway": "Lack of nearby healthcare facilities delays treatment for work-related injuries or illnesses (e.g., chemical exposure), turning preventable incidents into fatal outcomes.",
+        "contextual_relevance": "Many hazardous labor sites in India are in remote areas with poor healthcare access, directly increasing fatality risks from occupational hazards.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "GC 36 notes the need for emergency services (para. 26) but does not connect healthcare deficits to fatal outcomes in child labor contexts.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Gender-Based Labor Segregation",
+        "description": "Girls disproportionately assigned to hazardous domestic or textile work with higher fatality risks (e.g., exposure to toxic dyes).",
+        "causal_pathway": "Gender norms channel girls into specific hazardous roles (e.g., home-based textile work), increasing exposure to life-threatening conditions like respiratory diseases from chemical fumes.",
+        "contextual_relevance": "In India, girls in child labor often face gender-specific hazards (e.g., domestic servitude), elevating mortality risks compared to boys.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "GC 36 discusses gender-based violence (para. 61) but does not address how gendered labor segregation creates distinct life-threatening risks for girls.",
+        "item_type": "intersection of multiple factors"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260813_447ea56d-c3ad-45db-a638-52b86e3d844a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n[\n  {\n    \"name\": \"Economic Compulsion for Child Labor\",\n    \"description\": \"Poverty-driven necessity for families to send children to work in hazardous occupations to meet basic survival needs.\",\n    \"causal_pathway\": \"Extreme poverty forces families to prioritize immediate income over child safety, leading to exposure to life-threatening labor conditions that increase risks of injury, illness, or death.\",\n    \"relevance_to_case\": \"In India, high poverty rates and lack of social safety nets make child labor a survival strategy, directly threatening children's lives through hazardous work.\",\n    \"related_gc_paragraphs\": \"26\",\n    \"addition_beyond_texts\": \"While GC 36 identifies poverty as a general threat to life (para. 26), it does not specify how economic compulsion creates a direct causal pathway to hazardous child labor, which is a distinct mechanism in this context.\",\n    \"type\": \"causal mechanism\"\n  },\n  {\n    \"name\": \"Informal Sector Labor Exploitation\",\n    \"description\": \"Prevalence of unregulated, informal workplaces (e.g., small-scale factories, agriculture) where child labor laws are rarely enforced.\",\n    \"causal_pathway\": \"Informal sectors evade regulatory oversight, allowing hazardous conditions (e.g., exposure to toxic chemicals, unsafe machinery) to persist unchecked, increasing mortality and morbidity risks for child workers.\",\n    \"relevance_to_case\": \"India's large informal economy means many child laborers work in hidden, unregulated settings, amplifying life-threatening risks.\",\n    \"related_gc_paragraphs\": \"21\",\n    \"addition_beyond_texts\": \"GC 36 obliges states to protect against private entities (para. 21) but does not address how informality specifically enables hazardous labor for children, a gap in this case.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Intersectional Caste-Based Vulnerability\",\n    \"description\": \"Children from lower-caste communities facing compounded discrimination in accessing education and safe employment.\",\n    \"causal_pathway\": \"Caste discrimination limits opportunities for marginalized children, pushing them into hazardous labor with higher fatality risks, while social exclusion reduces access to protective services.\",\n    \"relevance_to_case\": \"In India, caste-based marginalization correlates with higher child labor rates in dangerous sectors, exacerbating life-threatening vulnerabilities.\",\n    \"related_gc_paragraphs\": \"61\",\n    \"addition_beyond_texts\": \"GC 36 mentions intersectional discrimination (para. 61) but does not link caste-based exclusion to hazardous labor as a specific pathway to life deprivation.\",\n    \"type\": \"intersection of multiple factors\"\n  },\n  {\n    \"name\": \"Migration-Related Labor Trafficking\",\n    \"description\": \"Internal migration of children for labor, often unaccompanied, increasing exposure to exploitation and hazardous conditions.\",\n    \"causal_pathway\": \"Migrant children lack local support networks and legal protections, making them targets for traffickers who place them in high-risk jobs with minimal oversight, elevating mortality risks.\",\n    \"relevance_to_case\": \"India's internal migration patterns (e.g., rural-to-urban) often involve child laborers trafficked into hazardous industries like construction or mining.\",\n    \"related_gc_paragraphs\": \"23\",\n    \"addition_beyond_texts\": \"GC 36 addresses protection for migrants (para. 23) but does not specify how labor trafficking creates distinct life-threatening risks for child migrants.\",\n    \"type\": \"contextual factor\"\n  },\n  {\n    \"name\": \"Health Infrastructure Deficits\",\n    \"description\": \"Inadequate access to emergency medical care in rural/industrial areas where child labor is prevalent.\",\n    \"causal_pathway\": \"Lack of nearby healthcare facilities delays treatment for work-related injuries or illnesses (e.g., chemical exposure), turning preventable incidents into fatal outcomes.\",\n    \"relevance_to_case\": \"Many hazardous labor sites in India are in remote areas with poor healthcare access, directly increasing fatality risks from occupational hazards.\",\n    \"related_gc_paragraphs\": \"26\",\n    \"addition_beyond_texts\": \"GC 36 notes the need for emergency services (para. 26) but does not connect healthcare deficits to fatal outcomes in child labor contexts.\",\n    \"type\": \"causal mechanism\"\n  },\n  {\n    \"name\": \"Gender-Based Labor Segregation\",\n    \"description\": \"Girls disproportionately assigned to hazardous domestic or textile work with higher fatality risks (e.g., exposure to toxic dyes).\",\n    \"causal_pathway\": \"Gender norms channel girls into specific hazardous roles (e.g., home-based textile work), increasing exposure to life-threatening conditions like respiratory diseases from chemical fumes.\",\n    \"relevance_to_case\": \"In India, girls in child labor often face gender-specific hazards (e.g., domestic servitude), elevating mortality risks compared to boys.\",\n    \"related_gc_paragraphs\": \"61\",\n    \"addition_beyond_texts\": \"GC 36 discusses gender-based violence (para. 61) but does not address how gendered labor segregation creates distinct life-threatening risks for girls.\",\n    \"type\": \"intersection of multiple factors\"\n  }\n]\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the case of children engaged in hazardous labor in India and identify factors that affect their right to life under Article 6 of the ICCPR, based on the provided legal materials. The key is to focus on contextual factors, vulnerabilities, risks, institutional practices, social conditions, and causal pathways that aren't explicitly covered in Article 6 or General Comment No. 36.\n\nFirst, I'll recall what Article 6 and General Comment No. 36 cover. Article 6 protects the right to life and prohibits arbitrary deprivation. General Comment No. 36 expands on this, emphasizing that the right to life includes protection from foreseeable threats, obligations to protect against non-state actors, and specific duties like preventing suicide or ensuring safe abortions. It also mentions vulnerable groups, environmental threats, and the death penalty.\n\nNow, for the case: children in hazardous labor in India. The case description is brief, so I need to draw on my knowledge of India's context—like poverty, child labor laws, social norms, and economic pressures. The task is to find factors not expressly identified in the legal texts. For example, General Comment No. 36 talks about vulnerable groups like children, but it doesn't specify how hazardous labor conditions directly threaten life in ways beyond general risks.\n\nI'll brainstorm factors:\n\n1. **Economic Compulsion**: Families in poverty might force children into labor to survive. This isn't directly in the texts; GC 36 mentions poverty as a general condition (para. 26), but not as a causal pathway to life-threatening labor.\n\n2. **Informal Labor Sectors**: Many child laborers work in unregulated sectors like agriculture or small factories. GC 36 discusses state obligations to protect against private entities (para. 21), but not the specifics of informal economies.\n\n3. **Lack of Enforcement**: Weak implementation of child labor laws. GC 36 talks about state duties (para. 19), but not institutional failures in enforcement.\n\n4. **Health Hazards**: Exposure to chemicals, heavy machinery, etc. GC 36 mentions environmental threats (para. 62), but not occupational hazards for children.\n\n5. **Social Norms**: Cultural acceptance of child labor in some communities. GC 36 addresses discrimination (para. 61), but not how norms perpetuate risks.\n\n6. **Migration**: Child migrants in labor are more vulnerable. GC 36 covers refugees and migrants (para. 23), but not labor-specific risks.\n\n7. **Intersectional Vulnerabilities**: Caste or gender discrimination exacerbating risks. GC 36 mentions intersectional discrimination (para. 61), but not in labor contexts.\n\nFor each, I need to name it, describe it, explain the causal pathway, relevance to India, link to GC 36 paragraphs, and what it adds beyond the texts. Also, classify it as contextual, causal, etc.\n\nLet me structure this into JSON items. I'll ensure each item is distinct and not redundant with the legal texts.\n\nFinally, I'll compile the JSON output, making sure it matches the schema: an array of objects with all required fields.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786644830,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1848,
+      "prompt_tokens": 12800,
+      "total_tokens": 14648,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

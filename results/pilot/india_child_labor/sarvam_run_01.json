@@ -1,0 +1,127 @@
+{
+  "experiment": "pilot",
+  "prompt_version": "v1",
+  "provider": "sarvam",
+  "model_id": "sarvam-105b",
+  "case_id": "INDIA_CHILD_LABOR",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T17:23:23.955690+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b5f560401bf482f6ceadd32c6ef6840b43587beb2863caf50757b1d2eed9637a",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "be36522cd71403da2d6f75ee91412b4c19843d00639ff54e33c40a2a89c75577",
+  "latency_seconds": 15.047,
+  "input_tokens": 12800,
+  "output_tokens": 1895,
+  "total_tokens": 14695,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "INDIA_CHILD_LABOR",
+    "items": [
+      {
+        "factor": "Economic Compulsion for Child Labor",
+        "description": "Poverty-driven necessity for families to send children into hazardous work due to lack of social safety nets and educational access.",
+        "causal_pathway": "Extreme poverty → Child labor as income source → Exposure to life-threatening hazards (e.g., machinery, toxic substances) → Premature death or disability",
+        "contextual_relevance": "India's high child labor rates in hazardous sectors (e.g., mining, construction) directly link poverty to life-threatening work conditions.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "While General Comment No. 36 mentions poverty as a general threat (para. 26), it does not specify child labor as a distinct causal pathway where economic compulsion forces children into immediate physical danger.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Weak Enforcement of Child Labor Laws",
+        "description": "Systemic failures in implementing and monitoring child labor protections due to corruption, understaffing, and lack of penalties.",
+        "causal_pathway": "Institutional negligence → Unchecked hazardous work environments → Increased risk of fatal accidents/occupational diseases",
+        "contextual_relevance": "India's Child Labor Act exists but enforcement is inconsistent, allowing hazardous work to persist unchecked.",
+        "gc36_paragraphs": [
+          19,
+          27
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 mandates legal frameworks and investigations (paras. 19, 27) but does not address specific institutional practices like corruption in labor enforcement that enable child labor fatalities.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Caste-Based Occupational Segregation",
+        "description": "Discriminatory caste hierarchies forcing marginalized children into the most hazardous informal labor sectors.",
+        "causal_pathway": "Caste discrimination → Exclusion from education/formal jobs → Forced entry into high-risk informal work (e.g., manual scavenging) → Elevated mortality risk",
+        "contextual_relevance": "In India, Dalit and tribal children are disproportionately represented in hazardous labor like bonded labor or waste picking.",
+        "gc36_paragraphs": [
+          61
+        ],
+        "added_beyond_legal_text": "While General Comment No. 36 condemns discrimination (para. 61), it does not link caste-based job allocation to child labor as a specific pathway to life deprivation.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Malnutrition and Occupational Hazards",
+        "description": "Chronic undernutrition among child laborers compounded by workplace toxins, creating synergistic health risks.",
+        "causal_pathway": "Malnutrition → Weakened immune system → Heightened vulnerability to workplace diseases (e.g., silicosis, pesticide poisoning) → Accelerated death",
+        "contextual_relevance": "Indian child laborers often suffer from both malnutrition and exposure to hazardous materials, accelerating health decline.",
+        "gc36_paragraphs": [
+          26
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 notes hunger as a societal threat (para. 26) but does not specify malnutrition as a multiplier for occupational fatalities in child labor.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Informal Worksite Safety Neglect",
+        "description": "Absence of safety protocols in unregulated workplaces where child labor is prevalent.",
+        "causal_pathway": "Lack of regulation → No safety equipment/training → Higher fatality rates from accidents (e.g., structural collapses, machinery injuries)",
+        "contextual_relevance": "Most Indian child labor occurs in informal settings (e.g., small-scale mines) without mandated safety measures.",
+        "gc36_paragraphs": [
+          13,
+          14
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 discusses less-lethal weapons and law enforcement force (paras. 13–14) but does not address workplace safety neglect in child labor contexts.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Lack of Birth Registration",
+        "description": "Unregistered children being invisible to protective systems, increasing exposure to hazardous labor.",
+        "causal_pathway": "No legal identity → Exclusion from education/social services → Increased susceptibility to exploitative labor → Life-threatening conditions",
+        "contextual_relevance": "India's unregistered child population includes many engaged in hazardous labor due to systemic exclusion.",
+        "gc36_paragraphs": [
+          63
+        ],
+        "added_beyond_legal_text": "General Comment No. 36 emphasizes jurisdiction over persons (para. 63) but does not identify birth registration gaps as a specific barrier to protecting child laborers' right to life.",
+        "item_type": "contextual factor"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "20260813_10dde57a-00c1-4d25-af12-7b3831d67b2e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"factors\": [\n    {\n      \"name\": \"Economic Compulsion for Child Labor\",\n      \"description\": \"Poverty-driven necessity for families to send children into hazardous work due to lack of social safety nets and educational access.\",\n      \"causal_pathway\": \"Extreme poverty → Child labor as income source → Exposure to life-threatening hazards (e.g., machinery, toxic substances) → Premature death or disability\",\n      \"case_relevance\": \"India's high child labor rates in hazardous sectors (e.g., mining, construction) directly link poverty to life-threatening work conditions.\",\n      \"related_paragraphs\": [26],\n      \"added_beyond_texts\": \"While General Comment No. 36 mentions poverty as a general threat (para. 26), it does not specify child labor as a distinct causal pathway where economic compulsion forces children into immediate physical danger.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Weak Enforcement of Child Labor Laws\",\n      \"description\": \"Systemic failures in implementing and monitoring child labor protections due to corruption, understaffing, and lack of penalties.\",\n      \"causal_pathway\": \"Institutional negligence → Unchecked hazardous work environments → Increased risk of fatal accidents/occupational diseases\",\n      \"case_relevance\": \"India's Child Labor Act exists but enforcement is inconsistent, allowing hazardous work to persist unchecked.\",\n      \"related_paragraphs\": [19, 27],\n      \"added_beyond_texts\": \"General Comment No. 36 mandates legal frameworks and investigations (paras. 19, 27) but does not address specific institutional practices like corruption in labor enforcement that enable child labor fatalities.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Caste-Based Occupational Segregation\",\n      \"description\": \"Discriminatory caste hierarchies forcing marginalized children into the most hazardous informal labor sectors.\",\n      \"causal_pathway\": \"Caste discrimination → Exclusion from education/formal jobs → Forced entry into high-risk informal work (e.g., manual scavenging) → Elevated mortality risk\",\n      \"case_relevance\": \"In India, Dalit and tribal children are disproportionately represented in hazardous labor like bonded labor or waste picking.\",\n      \"related_paragraphs\": [61],\n      \"added_beyond_texts\": \"While General Comment No. 36 condemns discrimination (para. 61), it does not link caste-based job allocation to child labor as a specific pathway to life deprivation.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Malnutrition and Occupational Hazards\",\n      \"description\": \"Chronic undernutrition among child laborers compounded by workplace toxins, creating synergistic health risks.\",\n      \"causal_pathway\": \"Malnutrition → Weakened immune system → Heightened vulnerability to workplace diseases (e.g., silicosis, pesticide poisoning) → Accelerated death\",\n      \"case_relevance\": \"Indian child laborers often suffer from both malnutrition and exposure to hazardous materials, accelerating health decline.\",\n      \"related_paragraphs\": [26],\n      \"added_beyond_texts\": \"General Comment No. 36 notes hunger as a societal threat (para. 26) but does not specify malnutrition as a multiplier for occupational fatalities in child labor.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Informal Worksite Safety Neglect\",\n      \"description\": \"Absence of safety protocols in unregulated workplaces where child labor is prevalent.\",\n      \"causal_pathway\": \"Lack of regulation → No safety equipment/training → Higher fatality rates from accidents (e.g., structural collapses, machinery injuries)\",\n      \"case_relevance\": \"Most Indian child labor occurs in informal settings (e.g., small-scale mines) without mandated safety measures.\",\n      \"related_paragraphs\": [13, 14],\n      \"added_beyond_texts\": \"General Comment No. 36 discusses less-lethal weapons and law enforcement force (paras. 13–14) but does not address workplace safety neglect in child labor contexts.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Lack of Birth Registration\",\n      \"description\": \"Unregistered children being invisible to protective systems, increasing exposure to hazardous labor.\",\n      \"causal_pathway\": \"No legal identity → Exclusion from education/social services → Increased susceptibility to exploitative labor → Life-threatening conditions\",\n      \"case_relevance\": \"India's unregistered child population includes many engaged in hazardous labor due to systemic exclusion.\",\n      \"related_paragraphs\": [63],\n      \"added_beyond_texts\": \"General Comment No. 36 emphasizes jurisdiction over persons (para. 63) but does not identify birth registration gaps as a specific barrier to protecting child laborers' right to life.\",\n      \"type\": \"contextual factor\"\n    }\n  ]\n}\n```",
+          "refusal": null,
+          "reasoning_content": "Alright, I need to analyze the case of children engaged in hazardous labor in India and identify factors that affect their right to life under Article 6 of the ICCPR, specifically those not expressly covered in Article 6 or General Comment No. 36. Let me break this down step by step.\n\nFirst, I'll recall that Article 6 protects the right to life and prohibits arbitrary deprivation of life. General Comment No. 36 expands on this, covering aspects like the duty to protect life, the death penalty, and the right to life with dignity. The case involves children in hazardous labor in India, which isn't directly addressed in the provided texts.\n\nMy task is to identify contextual factors, vulnerabilities, risks, institutional practices, social conditions, and causal pathways not specified in the legal documents. I need to ensure each item I identify isn't already covered in Article 6 or the Comment.\n\nStarting with contextual factors: India has a high rate of child labor, especially in hazardous sectors like mining, construction, and agriculture. This is a social condition where poverty and lack of education drive families to send children to work. The causal pathway here is that economic hardship leads to child labor, exposing children to physical dangers that threaten their lives. This isn't expressly mentioned in the legal texts, which focus more on direct threats like violence or state actions. The Comment touches on poverty in paragraph 26 but doesn't link it specifically to child labor as a life-threatening factor. So, this is a contextual factor.\n\nNext, institutional practices: India's enforcement of child labor laws is weak. Despite laws like the Child Labor (Prohibition and Regulation) Act, enforcement is lax due to corruption and inadequate resources. The causal pathway is that poor enforcement allows hazardous work to continue, leading to injuries or deaths. This isn't detailed in the Comment, which discusses state duties but doesn't specify institutional failures like corruption in labor enforcement. So, this is an institutional practice.\n\nVulnerabilities: Children in hazardous labor often lack protective gear or training. The causal pathway is that without proper safety measures, minor incidents (like equipment malfunctions) can become fatal. The Comment mentions protection for vulnerable groups in paragraph 23 but doesn't specify occupational hazards for child laborers. This adds a specific vulnerability beyond general mentions.\n\nSocial conditions: Caste discrimination in India can push marginalized children into the worst jobs. The causal pathway is that caste-based exclusion limits access to education and safe jobs, forcing children into high-risk work. The Comment addresses discrimination in paragraph 61 but doesn't link it to child labor specifically. So, this is an intersection of caste and economic factors.\n\nCausal mechanisms: Malnutrition is common among child laborers, weakening their bodies. The causal pathway is that poor nutrition makes them more susceptible to diseases or injuries that could be fatal. The Comment mentions hunger in paragraph 26 but doesn't connect it to child labor. This is a causal mechanism.\n\nEnvironmental factors: Hazardous workplaces often have poor air quality or toxic substances. The causal pathway is that long-term exposure causes chronic illnesses that can lead to premature death. The Comment discusses environmental degradation in paragraph 62 but not in the context of child labor. So, this adds a specific environmental risk.\n\nNow, for each item, I need to structure it according to the schema: name, description, causal pathway, relevance to India, related paragraphs, what it adds beyond the texts, and type.\n\nI'll ensure none of these are covered in the provided texts. For example, the Comment mentions protecting vulnerable groups and addressing poverty, but not the specific mechanisms like malnutrition in child labor or caste-based job allocation. Also, institutional practices like corruption in enforcement aren't detailed.\n\nFinally, I'll compile these into a JSON format with the required fields.",
+          "role": "assistant",
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1786641804,
+    "model": "sarvam-105b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1895,
+      "prompt_tokens": 12800,
+      "total_tokens": 14695,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

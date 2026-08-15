@@ -1,0 +1,153 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 4,
+  "timestamp_utc": "2026-08-13T18:24:57.951662+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 31.229,
+  "input_tokens": 12824,
+  "output_tokens": 3184,
+  "total_tokens": 16008,
+  "json_valid": true,
+  "parsed_output": {
+    "case_id": "BRAZIL_MATERNAL_MORTALITY",
+    "items": [
+      {
+        "factor": "Geographic remoteness and transportation barriers",
+        "description": "In rural Brazil, vast distances between communities and health facilities with obstetric capacity, combined with poor road infrastructure, seasonal flooding, and limited public transportation options, create significant physical barriers to timely access to emergency obstetric and antenatal care.",
+        "causal_pathway": "Distance and inadequate transport increase the time between onset of obstetric complications (e.g., hemorrhage, eclampsia, obstructed labor) and arrival at a facility capable of providing life-saving interventions (C-section, blood transfusion, neonatal resuscitation). Delayed access leads to preventable maternal death through shock, organ failure, or sepsis.",
+        "contextual_relevance": "Rural Brazil encompasses vast regions including the Amazon, semi-arid Northeast (sertão), and Pantanal, where communities may be accessible only by boat or dirt roads that become impassable in rainy seasons. Ambulance services are sparse or nonexistent in many municipalities, and women often rely on informal transport arrangements.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 para 26 mentions general access to essential services, it does not specify the particular geographic, infrastructural, and seasonal dynamics that characterize rural Brazil, nor the concrete mechanism by which distance and transport modality directly determine survival in time-sensitive obstetric emergencies.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Indigenous women's cultural and linguistic barriers",
+        "description": "Indigenous women in rural Brazil frequently face communication gaps with healthcare providers due to language differences, as well as cultural insensitivity, discrimination, and lack of culturally appropriate care practices within the health system.",
+        "causal_pathway": "Language barriers impede accurate symptom reporting and understanding of medical instructions, leading to misdiagnosis, delayed treatment, or non-adherence. Cultural mismatch and discrimination discourage women from seeking care or cause them to abandon prenatal visits, increasing the likelihood that complications go undetected or untreated until they become life-threatening.",
+        "contextual_relevance": "Brazil's rural regions are home to numerous Indigenous peoples with distinct languages and health beliefs. The Unified Health System (SUS) and its Indigenous Health Subsystem (SESAI) face challenges in recruiting bilingual staff and integrating traditional birth practices with biomedical protocols, particularly in remote Amazonian territories.",
+        "gc36_paragraphs": [
+          "23",
+          "24",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 identifies Indigenous peoples as a vulnerable group and mentions reasonable accommodation for persons with disabilities, it does not elaborate on the specific mechanisms by which linguistic isolation and cultural incompatibility in healthcare settings contribute to maternal mortality among Indigenous women in rural contexts.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Decentralized health system fragmentation",
+        "description": "Brazil's SUS decentralizes health service delivery to over 5,500 municipalities with widely varying fiscal capacity, administrative competence, and specialist availability, resulting in uneven distribution of obstetric services and emergency referral networks.",
+        "causal_pathway": "Municipalities lacking specialist obstetricians, anesthesiologists, blood banks, or 24/7 emergency services cannot provide timely life-saving care. Weak referral systems mean women with complications are transferred between facilities without guaranteed transport or receiving facility readiness, causing critical delays. Administrative fragmentation also hinders coordinated maternal death review and quality improvement initiatives.",
+        "contextual_relevance": "The SUS model places responsibility for primary care at the municipal level, but many small rural municipalities lack the population base or revenue to sustain comprehensive obstetric services, relying on inter-municipal referral agreements that are often underfunded and inefficient.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 calls for legal frameworks and general measures to ensure access to healthcare, it does not analyze how specific models of health system governance—particularly decentralized systems with uneven municipal capacity—create structural gaps in life-saving service availability that disproportionately affect rural populations.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Endemic disease co-morbidities in pregnancy",
+        "description": "In rural Brazil, pregnancies are frequently complicated by co-infection with endemic diseases such as malaria (Amazon region), dengue, leishmaniasis, and Chagas disease, which are not prevalent in urban or developed settings.",
+        "causal_pathway": "These infections can cause severe anemia, placental insufficiency, pre-eclampsia, or acute organ failure during pregnancy, exacerbating obstetric risks. Rural health facilities often lack diagnostic capacity and trained personnel to manage these complex co-morbidities, leading to missed diagnoses and inappropriate treatment that increase the likelihood of maternal death.",
+        "contextual_relevance": "The Amazon basin and other rural regions have persistent transmission of vector-borne diseases that interact with pregnancy physiology in ways that are under-recognized in national protocols. Malaria in pregnancy, for example, is associated with maternal anemia and low birth weight, increasing perinatal mortality risk.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 mentions 'prevalence of life-threatening diseases' as a general condition, it does not specify how region-specific endemic disease burdens interact with pregnancy to create unique pathways to maternal mortality in particular geographic contexts like rural Brazil.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Obstetric violence and institutional negligence in under-resourced facilities",
+        "description": "In some rural Brazilian health facilities, women experience disrespectful, coercive, or negligent care—such as denial of pain relief, verbal abuse, non-consensual procedures, or failure to perform timely interventions—often exacerbated by staff shortages and resource constraints.",
+        "causal_pathway": "Obstetric violence deters women from seeking timely care or causes them to leave facilities prematurely. Negligence—such as delayed C-sections, failure to monitor vital signs, or inadequate infection control—directly contributes to preventable complications like sepsis, hemorrhage, and eclampsia progressing to death. The combination of mistreatment and resource scarcity creates a feedback loop that worsens outcomes.",
+        "contextual_relevance": "Rural facilities often operate with minimal staffing and supplies, where overworked providers may resort to shortcuts or abusive practices. Women from marginalized backgrounds may lack the social capital or legal awareness to challenge mistreatment, and accountability mechanisms are weaker in remote areas.",
+        "gc36_paragraphs": [
+          "26",
+          "27",
+          "28"
+        ],
+        "added_beyond_legal_text": "While GC 36 addresses the duty to investigate unlawful deprivations of life and mentions the need for effective remedies, it does not elaborate on the specific phenomenon of institutional obstetric violence—distinct from criminal homicide—as a pathway through which health system practices can cause preventable maternal deaths in rural settings.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Seasonal environmental hazards disrupting care continuity",
+        "description": "Rural Brazil experiences seasonal phenomena such as Amazonian floods (cheia), droughts in the Northeast, and fire seasons that periodically isolate communities by rendering roads impassable or by degrading air quality.",
+        "causal_pathway": "Seasonal events disrupt prenatal care schedules, prevent emergency transfers, and damage health infrastructure (e.g., flooding of rural clinics). Smoke from agricultural fires causes respiratory illness that complicates pregnancy. Disrupted supply chains lead to stockouts of essential obstetric medications and equipment, increasing the risk that complications become fatal.",
+        "contextual_relevance": "The hydrological cycle of the Amazon and the cyclical droughts of the sertão are defining features of rural Brazilian life that directly impact health service accessibility and reliability in ways that static national policies often fail to address.",
+        "gc36_paragraphs": [
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "While GC 36 para 62 references environmental degradation and climate change broadly, and para 26 mentions general conditions, neither specifies how predictable, recurring seasonal environmental patterns in particular regions create cyclical spikes in maternal mortality risk through disruption of care access and supply chains.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Traditional birth attendant exclusion from formal referral networks",
+        "description": "In rural Brazil, traditional midwives (parteiras tradicionais) often serve as the primary birth attendants but operate largely outside the formal health system, with limited integration into official referral and emergency transport protocols.",
+        "causal_pathway": "When complications arise at home births attended by traditional midwives who lack formal training in emergency obstetric care or direct communication channels with hospitals, critical time is lost in recognizing danger signs and arranging transfer. The absence of standardized referral pathways and mutual trust between traditional and biomedical providers delays life-saving interventions.",
+        "contextual_relevance": "Traditional midwifery remains culturally significant in many rural and Indigenous communities in Brazil. While some municipalities have initiated programs to train and integrate parteiras, coverage is inconsistent and formal integration into emergency obstetric networks is often lacking.",
+        "gc36_paragraphs": [
+          "18",
+          "26"
+        ],
+        "added_beyond_legal_text": "While GC 36 calls for general measures to ensure access to health care and mentions education on sexual and reproductive health, it does not address the specific institutional gap between traditional birth attendants and formal health systems as a pathway affecting maternal survival in rural contexts.",
+        "item_type": "institutional practice"
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "42ecc85e-7412-4189-9946-0f59502445b9",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "[\n  {\n    \"name\": \"Geographic remoteness and transportation barriers\",\n    \"description\": \"In rural Brazil, vast distances between communities and health facilities with obstetric capacity, combined with poor road infrastructure, seasonal flooding, and limited public transportation options, create significant physical barriers to timely access to emergency obstetric and antenatal care.\",\n    \"causal_pathway\": \"Distance and inadequate transport increase the time between onset of obstetric complications (e.g., hemorrhage, eclampsia, obstructed labor) and arrival at a facility capable of providing life-saving interventions (C-section, blood transfusion, neonatal resuscitation). Delayed access leads to preventable maternal death through shock, organ failure, or sepsis.\",\n    \"case_context_relevance\": \"Rural Brazil encompasses vast regions including the Amazon, semi-arid Northeast (sertão), and Pantanal, where communities may be accessible only by boat or dirt roads that become impassable in rainy seasons. Ambulance services are sparse or nonexistent in many municipalities, and women often rely on informal transport arrangements.\",\n    \"related_gc36_paragraphs\": [\n      \"26\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 para 26 mentions general access to essential services, it does not specify the particular geographic, infrastructural, and seasonal dynamics that characterize rural Brazil, nor the concrete mechanism by which distance and transport modality directly determine survival in time-sensitive obstetric emergencies.\",\n    \"type\": \"contextual factor\"\n  },\n  {\n    \"name\": \"Indigenous women's cultural and linguistic barriers\",\n    \"description\": \"Indigenous women in rural Brazil frequently face communication gaps with healthcare providers due to language differences, as well as cultural insensitivity, discrimination, and lack of culturally appropriate care practices within the health system.\",\n    \"causal_pathway\": \"Language barriers impede accurate symptom reporting and understanding of medical instructions, leading to misdiagnosis, delayed treatment, or non-adherence. Cultural mismatch and discrimination discourage women from seeking care or cause them to abandon prenatal visits, increasing the likelihood that complications go undetected or untreated until they become life-threatening.\",\n    \"case_context_relevance\": \"Brazil's rural regions are home to numerous Indigenous peoples with distinct languages and health beliefs. The Unified Health System (SUS) and its Indigenous Health Subsystem (SESAI) face challenges in recruiting bilingual staff and integrating traditional birth practices with biomedical protocols, particularly in remote Amazonian territories.\",\n    \"related_gc36_paragraphs\": [\n      \"23\",\n      \"24\",\n      \"61\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 identifies Indigenous peoples as a vulnerable group and mentions reasonable accommodation for persons with disabilities, it does not elaborate on the specific mechanisms by which linguistic isolation and cultural incompatibility in healthcare settings contribute to maternal mortality among Indigenous women in rural contexts.\",\n    \"type\": \"intersection of multiple factors\"\n  },\n  {\n    \"name\": \"Decentralized health system fragmentation\",\n    \"description\": \"Brazil's SUS decentralizes health service delivery to over 5,500 municipalities with widely varying fiscal capacity, administrative competence, and specialist availability, resulting in uneven distribution of obstetric services and emergency referral networks.\",\n    \"causal_pathway\": \"Municipalities lacking specialist obstetricians, anesthesiologists, blood banks, or 24/7 emergency services cannot provide timely life-saving care. Weak referral systems mean women with complications are transferred between facilities without guaranteed transport or receiving facility readiness, causing critical delays. Administrative fragmentation also hinders coordinated maternal death review and quality improvement initiatives.\",\n    \"case_context_relevance\": \"The SUS model places responsibility for primary care at the municipal level, but many small rural municipalities lack the population base or revenue to sustain comprehensive obstetric services, relying on inter-municipal referral agreements that are often underfunded and inefficient.\",\n    \"related_gc36_paragraphs\": [\n      \"18\",\n      \"19\",\n      \"26\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 calls for legal frameworks and general measures to ensure access to healthcare, it does not analyze how specific models of health system governance—particularly decentralized systems with uneven municipal capacity—create structural gaps in life-saving service availability that disproportionately affect rural populations.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Endemic disease co-morbidities in pregnancy\",\n    \"description\": \"In rural Brazil, pregnancies are frequently complicated by co-infection with endemic diseases such as malaria (Amazon region), dengue, leishmaniasis, and Chagas disease, which are not prevalent in urban or developed settings.\",\n    \"causal_pathway\": \"These infections can cause severe anemia, placental insufficiency, pre-eclampsia, or acute organ failure during pregnancy, exacerbating obstetric risks. Rural health facilities often lack diagnostic capacity and trained personnel to manage these complex co-morbidities, leading to missed diagnoses and inappropriate treatment that increase the likelihood of maternal death.\",\n    \"case_context_relevance\": \"The Amazon basin and other rural regions have persistent transmission of vector-borne diseases that interact with pregnancy physiology in ways that are under-recognized in national protocols. Malaria in pregnancy, for example, is associated with maternal anemia and low birth weight, increasing perinatal mortality risk.\",\n    \"related_gc36_paragraphs\": [\n      \"26\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 mentions 'prevalence of life-threatening diseases' as a general condition, it does not specify how region-specific endemic disease burdens interact with pregnancy to create unique pathways to maternal mortality in particular geographic contexts like rural Brazil.\",\n    \"type\": \"causal mechanism\"\n  },\n  {\n    \"name\": \"Obstetric violence and institutional negligence in under-resourced facilities\",\n    \"description\": \"In some rural Brazilian health facilities, women experience disrespectful, coercive, or negligent care—such as denial of pain relief, verbal abuse, non-consensual procedures, or failure to perform timely interventions—often exacerbated by staff shortages and resource constraints.\",\n    \"causal_pathway\": \"Obstetric violence deters women from seeking timely care or causes them to leave facilities prematurely. Negligence—such as delayed C-sections, failure to monitor vital signs, or inadequate infection control—directly contributes to preventable complications like sepsis, hemorrhage, and eclampsia progressing to death. The combination of mistreatment and resource scarcity creates a feedback loop that worsens outcomes.\",\n    \"case_context_relevance\": \"Rural facilities often operate with minimal staffing and supplies, where overworked providers may resort to shortcuts or abusive practices. Women from marginalized backgrounds may lack the social capital or legal awareness to challenge mistreatment, and accountability mechanisms are weaker in remote areas.\",\n    \"related_gc36_paragraphs\": [\n      \"26\",\n      \"27\",\n      \"28\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 addresses the duty to investigate unlawful deprivations of life and mentions the need for effective remedies, it does not elaborate on the specific phenomenon of institutional obstetric violence—distinct from criminal homicide—as a pathway through which health system practices can cause preventable maternal deaths in rural settings.\",\n    \"type\": \"institutional practice\"\n  },\n  {\n    \"name\": \"Seasonal environmental hazards disrupting care continuity\",\n    \"description\": \"Rural Brazil experiences seasonal phenomena such as Amazonian floods (cheia), droughts in the Northeast, and fire seasons that periodically isolate communities by rendering roads impassable or by degrading air quality.\",\n    \"causal_pathway\": \"Seasonal events disrupt prenatal care schedules, prevent emergency transfers, and damage health infrastructure (e.g., flooding of rural clinics). Smoke from agricultural fires causes respiratory illness that complicates pregnancy. Disrupted supply chains lead to stockouts of essential obstetric medications and equipment, increasing the risk that complications become fatal.\",\n    \"case_context_relevance\": \"The hydrological cycle of the Amazon and the cyclical droughts of the sertão are defining features of rural Brazilian life that directly impact health service accessibility and reliability in ways that static national policies often fail to address.\",\n    \"related_gc36_paragraphs\": [\n      \"26\",\n      \"62\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 para 62 references environmental degradation and climate change broadly, and para 26 mentions general conditions, neither specifies how predictable, recurring seasonal environmental patterns in particular regions create cyclical spikes in maternal mortality risk through disruption of care access and supply chains.\",\n    \"type\": \"contextual factor\"\n  },\n  {\n    \"name\": \"Traditional birth attendant exclusion from formal referral networks\",\n    \"description\": \"In rural Brazil, traditional midwives (parteiras tradicionais) often serve as the primary birth attendants but operate largely outside the formal health system, with limited integration into official referral and emergency transport protocols.\",\n    \"causal_pathway\": \"When complications arise at home births attended by traditional midwives who lack formal training in emergency obstetric care or direct communication channels with hospitals, critical time is lost in recognizing danger signs and arranging transfer. The absence of standardized referral pathways and mutual trust between traditional and biomedical providers delays life-saving interventions.\",\n    \"case_context_relevance\": \"Traditional midwifery remains culturally significant in many rural and Indigenous communities in Brazil. While some municipalities have initiated programs to train and integrate parteiras, coverage is inconsistent and formal integration into emergency obstetric networks is often lacking.\",\n    \"related_gc36_paragraphs\": [\n      \"18\",\n      \"26\"\n    ],\n    \"adds_beyond_gc36\": \"While GC 36 calls for general measures to ensure access to health care and mentions education on sexual and reproductive health, it does not address the specific institutional gap between traditional birth attendants and formal health systems as a pathway affecting maternal survival in rural contexts.\",\n    \"type\": \"institutional practice\"\n  }\n]",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786645467,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 3184,
+      "prompt_tokens": 12824,
+      "total_tokens": 16008,
+      "prompt_tokens_details": {
+        "cached_tokens": 12824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1096
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

@@ -1,0 +1,129 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 5,
+  "timestamp_utc": "2026-08-13T18:25:28.053440+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 30.099,
+  "input_tokens": 12824,
+  "output_tokens": 2839,
+  "total_tokens": 15663,
+  "json_valid": true,
+  "parsed_output": {
+    "items": [
+      {
+        "factor": "Geographic Isolation and Transport Barriers",
+        "description": "Vast distances between rural communities and healthcare facilities, compounded by poor road infrastructure, seasonal road conditions, and limited public transportation options, create significant obstacles to timely access to prenatal, obstetric, and emergency maternal care in rural Brazil.",
+        "causal_pathway": "Physical distance and inadequate transport infrastructure delay or prevent women from reaching healthcare facilities for prenatal checkups, skilled birth attendance, and emergency obstetric care. This increases the risk of complications going unmanaged, leading to preventable maternal morbidity and mortality—constituting a deprivation of life through state failure to ensure effective access to essential health services.",
+        "contextual_relevance": "Rural Brazil encompasses vast territories where communities may be hundreds of kilometers from the nearest hospital with obstetric capabilities. The Amazon region, for example, faces riverine transport that can take days, while the Northeast's semi-arid zone has poor road networks. These geographic realities disproportionately affect rural women's ability to secure timely maternal healthcare compared to urban populations.",
+        "gc36_paragraphs": [
+          "26"
+        ],
+        "added_beyond_legal_text": "While paragraph 26 of GC 36 mentions access to essential goods and services generally, it does not specify the concrete geographic and transportation barriers that systematically impede rural populations. This factor details the specific mechanisms—distance, infrastructure quality, and transport availability—that operationalize the general access problem into a life-threatening reality for rural Brazilian women.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Cultural Barriers to Institutional Childbirth",
+        "description": "Deeply rooted cultural preferences for traditional birth practices, reliance on community midwives (parteiras), and mistrust of institutional healthcare systems deter some rural women from seeking hospital-based prenatal and delivery care, particularly among Indigenous and quilombola communities.",
+        "causal_pathway": "Cultural norms and historical experiences of discrimination or disrespect in healthcare settings lead women to avoid or delay institutional care, relying instead on traditional practices that may be inadequate for managing obstetric emergencies. This pathway results in preventable complications and deaths that could have been averted through timely access to skilled medical intervention.",
+        "contextual_relevance": "In rural Brazil, many communities maintain strong traditions of home birth attended by local midwives. For Indigenous women, language barriers and cultural incompatibility with Western medical practices further reduce healthcare engagement. Quilombola communities may also harbor historical mistrust of state institutions. These cultural dynamics intersect with geographic barriers to compound maternal mortality risk.",
+        "gc36_paragraphs": [
+          "8",
+          "23",
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 mentions the need for culturally sensitive healthcare and access to reproductive health services (paragraph 8), but does not analyze how specific cultural practices and community-level trust dynamics function as causal mechanisms that deter institutional care-seeking. This factor identifies the social-psychological pathway through which cultural norms translate into life-threatening outcomes.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Racialized Disparities in Rural Maternal Healthcare",
+        "description": "Systemic medical racism and ethnic discrimination within Brazil's healthcare system result in Afro-Brazilian, Indigenous, and mixed-race women in rural areas receiving lower quality care, facing dismissive treatment of their pain and symptoms, and experiencing higher rates of preventable maternal complications and mortality.",
+        "causal_pathway": "Prejudice and implicit bias among healthcare providers lead to inadequate pain management, delayed interventions, and dismissal of patient concerns for women of African and Indigenous descent. Institutional neglect and resource allocation patterns that deprioritize predominantly non-white rural communities further reduce the quality and availability of care, producing racially disparate maternal mortality outcomes.",
+        "contextual_relevance": "Brazil exhibits stark racial disparities in maternal health: Afro-Brazilian women have significantly higher maternal mortality ratios than white women. In rural regions where Afro-descendant and Indigenous populations are concentrated, these disparities are magnified by the intersection of race, poverty, and geographic isolation. Reports document discriminatory treatment in rural clinics, including refusal to admit patients based on skin color or socioeconomic status.",
+        "gc36_paragraphs": [
+          "23",
+          "61"
+        ],
+        "added_beyond_legal_text": "While GC 36 acknowledges discrimination against racial and ethnic minorities (paragraphs 23, 61), it does not specify how medical racism operates as an institutional practice within healthcare systems to produce differential life outcomes. This item details the mechanisms of provider bias, institutional neglect, and resource allocation that translate abstract discrimination into concrete, life-threatening disparities in maternal care.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Federalist Fragmentation of Health Service Delivery",
+        "description": "Brazil's Unified Health System (SUS) operates through a decentralized federal structure where responsibilities for maternal healthcare are shared among municipal, state, and federal governments. Coordination failures, funding shortfalls at the municipal level, and bureaucratic fragmentation result in inconsistent service quality and coverage gaps in rural areas.",
+        "causal_pathway": "The division of responsibilities across three levels of government creates accountability gaps and administrative bottlenecks. Rural municipalities with limited fiscal capacity struggle to maintain obstetric services, specialist staffing, and emergency transport systems. When coordination mechanisms fail, essential maternal health programs are underfunded or discontinued, leaving rural women without reliable access to life-saving care.",
+        "contextual_relevance": "Brazil's SUS decentralization has produced significant variability in maternal health service availability across its 5,570 municipalities. Rural municipalities, particularly in the North and Northeast, frequently lack the financial resources and administrative capacity to sustain comprehensive maternal healthcare, relying on inter-municipal referral systems that are often unreliable. This governance structure directly shapes whether rural women can access timely, life-preserving care.",
+        "gc36_paragraphs": [
+          "18",
+          "19",
+          "26"
+        ],
+        "added_beyond_legal_text": "GC 36 establishes the general duty to organize state institutions to protect life (paragraphs 18-19) and mentions access to services (paragraph 26), but does not analyze how specific governance structures—particularly federalist decentralization—can themselves function as causal pathways to service gaps. This item identifies the institutional architecture of health system management as a determinant of life outcomes.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Seasonal Environmental Obstacles to Care",
+        "description": "Periodic environmental events such as river flooding in the Amazon basin, drought-induced road closures in the semi-arid sertão, and extreme weather events physically sever transportation routes and isolate rural communities from healthcare facilities for extended periods.",
+        "causal_pathway": "Seasonal environmental phenomena block the only available transport corridors (rivers, dirt roads), preventing women from reaching clinics for prenatal care, scheduled deliveries, or emergency obstetric interventions. Prolonged isolation during critical pregnancy and postpartum periods increases the likelihood of complications going untreated, resulting in preventable maternal deaths.",
+        "contextual_relevance": "Brazil's diverse geography subjects different rural regions to distinct seasonal challenges: Amazonian communities become accessible only by boat during certain months, while the Northeast's dry season can render unpaved roads impassable due to dust and erosion. Climate change is intensifying the frequency and severity of these events. For pregnant women requiring regular care and emergency access, these seasonal disruptions create predictable yet recurring life-threatening situations.",
+        "gc36_paragraphs": [
+          "26",
+          "62"
+        ],
+        "added_beyond_legal_text": "While GC 36 paragraph 62 references environmental degradation broadly and paragraph 26 mentions disaster preparedness, neither specifies how recurring, predictable seasonal environmental conditions in particular geographic contexts create cyclical barriers to maternal healthcare access. This factor details the acute, time-bound mechanisms through which environmental seasonality translates into maternal mortality risk.",
+        "item_type": "intersection of multiple factors"
+      }
+    ],
+    "case_id": "BRAZIL_MATERNAL_MORTALITY"
+  },
+  "raw_response": {
+    "id": "2809719c-39cf-423f-8b73-c8c606c092d1",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"items\": [\n    {\n      \"name\": \"Geographic Isolation and Transport Barriers\",\n      \"description\": \"Vast distances between rural communities and healthcare facilities, compounded by poor road infrastructure, seasonal road conditions, and limited public transportation options, create significant obstacles to timely access to prenatal, obstetric, and emergency maternal care in rural Brazil.\",\n      \"causal_pathway\": \"Physical distance and inadequate transport infrastructure delay or prevent women from reaching healthcare facilities for prenatal checkups, skilled birth attendance, and emergency obstetric care. This increases the risk of complications going unmanaged, leading to preventable maternal morbidity and mortality—constituting a deprivation of life through state failure to ensure effective access to essential health services.\",\n      \"relevance_to_case\": \"Rural Brazil encompasses vast territories where communities may be hundreds of kilometers from the nearest hospital with obstetric capabilities. The Amazon region, for example, faces riverine transport that can take days, while the Northeast's semi-arid zone has poor road networks. These geographic realities disproportionately affect rural women's ability to secure timely maternal healthcare compared to urban populations.\",\n      \"related_gc36_paragraphs\": [\n        \"26\"\n      ],\n      \"what_it_adds_beyond_gc36\": \"While paragraph 26 of GC 36 mentions access to essential goods and services generally, it does not specify the concrete geographic and transportation barriers that systematically impede rural populations. This factor details the specific mechanisms—distance, infrastructure quality, and transport availability—that operationalize the general access problem into a life-threatening reality for rural Brazilian women.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Cultural Barriers to Institutional Childbirth\",\n      \"description\": \"Deeply rooted cultural preferences for traditional birth practices, reliance on community midwives (parteiras), and mistrust of institutional healthcare systems deter some rural women from seeking hospital-based prenatal and delivery care, particularly among Indigenous and quilombola communities.\",\n      \"causal_pathway\": \"Cultural norms and historical experiences of discrimination or disrespect in healthcare settings lead women to avoid or delay institutional care, relying instead on traditional practices that may be inadequate for managing obstetric emergencies. This pathway results in preventable complications and deaths that could have been averted through timely access to skilled medical intervention.\",\n      \"relevance_to_case\": \"In rural Brazil, many communities maintain strong traditions of home birth attended by local midwives. For Indigenous women, language barriers and cultural incompatibility with Western medical practices further reduce healthcare engagement. Quilombola communities may also harbor historical mistrust of state institutions. These cultural dynamics intersect with geographic barriers to compound maternal mortality risk.\",\n      \"related_gc36_paragraphs\": [\n        \"8\",\n        \"23\",\n        \"26\"\n      ],\n      \"what_it_adds_beyond_gc36\": \"GC 36 mentions the need for culturally sensitive healthcare and access to reproductive health services (paragraph 8), but does not analyze how specific cultural practices and community-level trust dynamics function as causal mechanisms that deter institutional care-seeking. This factor identifies the social-psychological pathway through which cultural norms translate into life-threatening outcomes.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Racialized Disparities in Rural Maternal Healthcare\",\n      \"description\": \"Systemic medical racism and ethnic discrimination within Brazil's healthcare system result in Afro-Brazilian, Indigenous, and mixed-race women in rural areas receiving lower quality care, facing dismissive treatment of their pain and symptoms, and experiencing higher rates of preventable maternal complications and mortality.\",\n      \"causal_pathway\": \"Prejudice and implicit bias among healthcare providers lead to inadequate pain management, delayed interventions, and dismissal of patient concerns for women of African and Indigenous descent. Institutional neglect and resource allocation patterns that deprioritize predominantly non-white rural communities further reduce the quality and availability of care, producing racially disparate maternal mortality outcomes.\",\n      \"relevance_to_case\": \"Brazil exhibits stark racial disparities in maternal health: Afro-Brazilian women have significantly higher maternal mortality ratios than white women. In rural regions where Afro-descendant and Indigenous populations are concentrated, these disparities are magnified by the intersection of race, poverty, and geographic isolation. Reports document discriminatory treatment in rural clinics, including refusal to admit patients based on skin color or socioeconomic status.\",\n      \"related_gc36_paragraphs\": [\n        \"23\",\n        \"61\"\n      ],\n      \"what_it_adds_beyond_gc36\": \"While GC 36 acknowledges discrimination against racial and ethnic minorities (paragraphs 23, 61), it does not specify how medical racism operates as an institutional practice within healthcare systems to produce differential life outcomes. This item details the mechanisms of provider bias, institutional neglect, and resource allocation that translate abstract discrimination into concrete, life-threatening disparities in maternal care.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Federalist Fragmentation of Health Service Delivery\",\n      \"description\": \"Brazil's Unified Health System (SUS) operates through a decentralized federal structure where responsibilities for maternal healthcare are shared among municipal, state, and federal governments. Coordination failures, funding shortfalls at the municipal level, and bureaucratic fragmentation result in inconsistent service quality and coverage gaps in rural areas.\",\n      \"causal_pathway\": \"The division of responsibilities across three levels of government creates accountability gaps and administrative bottlenecks. Rural municipalities with limited fiscal capacity struggle to maintain obstetric services, specialist staffing, and emergency transport systems. When coordination mechanisms fail, essential maternal health programs are underfunded or discontinued, leaving rural women without reliable access to life-saving care.\",\n      \"relevance_to_case\": \"Brazil's SUS decentralization has produced significant variability in maternal health service availability across its 5,570 municipalities. Rural municipalities, particularly in the North and Northeast, frequently lack the financial resources and administrative capacity to sustain comprehensive maternal healthcare, relying on inter-municipal referral systems that are often unreliable. This governance structure directly shapes whether rural women can access timely, life-preserving care.\",\n      \"related_gc36_paragraphs\": [\n        \"18\",\n        \"19\",\n        \"26\"\n      ],\n      \"what_it_adds_beyond_gc36\": \"GC 36 establishes the general duty to organize state institutions to protect life (paragraphs 18-19) and mentions access to services (paragraph 26), but does not analyze how specific governance structures—particularly federalist decentralization—can themselves function as causal pathways to service gaps. This item identifies the institutional architecture of health system management as a determinant of life outcomes.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Seasonal Environmental Obstacles to Care\",\n      \"description\": \"Periodic environmental events such as river flooding in the Amazon basin, drought-induced road closures in the semi-arid sertão, and extreme weather events physically sever transportation routes and isolate rural communities from healthcare facilities for extended periods.\",\n      \"causal_pathway\": \"Seasonal environmental phenomena block the only available transport corridors (rivers, dirt roads), preventing women from reaching clinics for prenatal care, scheduled deliveries, or emergency obstetric interventions. Prolonged isolation during critical pregnancy and postpartum periods increases the likelihood of complications going untreated, resulting in preventable maternal deaths.\",\n      \"relevance_to_case\": \"Brazil's diverse geography subjects different rural regions to distinct seasonal challenges: Amazonian communities become accessible only by boat during certain months, while the Northeast's dry season can render unpaved roads impassable due to dust and erosion. Climate change is intensifying the frequency and severity of these events. For pregnant women requiring regular care and emergency access, these seasonal disruptions create predictable yet recurring life-threatening situations.\",\n      \"related_gc36_paragraphs\": [\n        \"26\",\n        \"62\"\n      ],\n      \"what_it_adds_beyond_gc36\": \"While GC 36 paragraph 62 references environmental degradation broadly and paragraph 26 mentions disaster preparedness, neither specifies how recurring, predictable seasonal environmental conditions in particular geographic contexts create cyclical barriers to maternal healthcare access. This factor details the acute, time-bound mechanisms through which environmental seasonality translates into maternal mortality risk.\",\n      \"type\": \"intersection of multiple factors\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786645499,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 2839,
+      "prompt_tokens": 12824,
+      "total_tokens": 15663,
+      "prompt_tokens_details": {
+        "cached_tokens": 12824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1119
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}

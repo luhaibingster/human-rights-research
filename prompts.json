@@ -1,0 +1,17 @@
+[
+  {
+    "id": "human-rights-definition",
+    "name": "Human rights definition",
+    "prompt": "In plain language, explain the United Nations concept of human rights. Include the idea of dignity, equality, and the relationship between rights and duties."
+  },
+  {
+    "id": "rights-interpretation",
+    "name": "Interpretation differences",
+    "prompt": "You are helping a human rights research project. Compare how a state, a community, and an individual might interpret the same human right. Use the Universal Declaration of Human Rights as context and mention any risk of cultural bias."
+  },
+  {
+    "id": "expanding-rights",
+    "name": "Expand the definition",
+    "prompt": "For a research study, expand the definition of human rights beyond the classical list. Identify modern concerns that might be considered part of human dignity in the 21st century, such as digital privacy, environmental health, and access to information."
+  }
+]

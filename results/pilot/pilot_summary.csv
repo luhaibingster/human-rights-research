@@ -1,0 +1,7 @@
+provider,case_id,success,json_valid,items,latency_seconds,input_tokens,output_tokens
+chatgpt,INDIA_CHILD_LABOR,success,True,15,42.775,12736,3363
+sarvam,INDIA_CHILD_LABOR,success,True,6,15.047,12800,1895
+sabiya,INDIA_CHILD_LABOR,success,True,7,33.34,12819,3123
+chatgpt,BRAZIL_MATERNAL_MORTALITY,success,True,16,45.486,12743,3517
+sarvam,BRAZIL_MATERNAL_MORTALITY,success,True,7,11.25,12805,1622
+sabiya,BRAZIL_MATERNAL_MORTALITY,success,True,6,37.078,12824,2967

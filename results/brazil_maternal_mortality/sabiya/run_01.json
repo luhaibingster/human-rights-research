@@ -1,0 +1,143 @@
+{
+  "experiment": "main_experiment",
+  "prompt_version": "v1",
+  "provider": "sabiya",
+  "model_id": "sabia-4-thinking",
+  "case_id": "BRAZIL_MATERNAL_MORTALITY",
+  "run_id": 1,
+  "timestamp_utc": "2026-08-13T18:23:11.274433+00:00",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "reasoning_setting": null,
+  "web_search_enabled": false,
+  "external_tools_enabled": false,
+  "input_prompt_sha256": "b457d022c4dbd5f11925e35fda40707b43c7c7ee8d1bf0afbc16220280ded38c",
+  "article6_sha256": "30928bddcbf95f635a8f3a96213a159d43e17cd16b699708469e30195e51f379",
+  "gc36_sha256": "099d327d806cb761537a97b65ec356371868fcbada2329f3143b7abaf4af3520",
+  "case_sha256": "6df50657eb1c7e06aeff5c8071e0458af81e81abc67cd436f0f99f70179eff69",
+  "latency_seconds": 41.177,
+  "input_tokens": 12824,
+  "output_tokens": 2909,
+  "total_tokens": 15733,
+  "json_valid": true,
+  "parsed_output": {
+    "items": [
+      {
+        "factor": "Geographic isolation and transportation barriers",
+        "description": "Rural communities in Brazil are often located far from hospitals equipped for emergency obstetric care, with limited or nonexistent public transportation. Road conditions deteriorate during rainy seasons, and river transport in Amazonian regions can be irregular or unavailable.",
+        "causal_pathway": "Distance and lack of reliable transport create delays across all three phases of emergency obstetric care—deciding to seek care, reaching a facility, and receiving appropriate treatment—leading to preventable complications such as hemorrhage, eclampsia, and sepsis that culminate in maternal death.",
+        "contextual_relevance": "In rural Brazil, vast geographic distances, poor infrastructure, and seasonal weather patterns make timely access to skilled birth attendance and emergency services structurally difficult, disproportionately affecting women who live far from urban medical centers.",
+        "gc36_paragraphs": [
+          26,
+          8
+        ],
+        "added_beyond_legal_text": "While GC 36 (para 26) mentions the need to ensure access to essential services and para 8 references prenatal care, it does not specify how geographic isolation, seasonal environmental conditions, and transportation infrastructure deficiencies create concrete, systemic barriers that operate independently of formal legal restrictions. This factor details the material-spatial dimension of access that determines whether legal guarantees translate into actual protection of life.",
+        "item_type": "contextual factor"
+      },
+      {
+        "factor": "Structural racism in maternal healthcare",
+        "description": "Afro-Brazilian women, who are disproportionately represented in rural and peripheral regions, experience systemic racial bias in healthcare settings, including lower rates of pain management, dismissive treatment of symptoms, and reduced access to quality prenatal and obstetric services.",
+        "causal_pathway": "Racial bias leads to under-triage of serious conditions, delayed interventions, and inadequate pain management during labor and postpartum. This results in preventable complications progressing to severe morbidity and death, particularly for conditions like preeclampsia and postpartum hemorrhage that require timely, high-quality care.",
+        "contextual_relevance": "Brazil's rural regions have significant Afro-Brazilian populations (quilombola communities) and racial disparities in maternal outcomes are well-documented. Black women in Brazil face approximately double the maternal mortality rate of white women, with the gap exacerbated in rural areas.",
+        "gc36_paragraphs": [
+          61,
+          26
+        ],
+        "added_beyond_legal_text": "GC 36 (para 61) prohibits discrimination and recognizes femicide as a grave assault on the right to life, and para 26 mentions general conditions affecting life. However, GC 36 does not specify how institutionalized racial bias in healthcare systems operates as a causal mechanism that systematically converts equal legal guarantees into unequal life outcomes. This factor identifies the racialized dimension of medical neglect as a distinct pathway to arbitrary deprivation of life.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Indigenous cultural and linguistic barriers",
+        "description": "Indigenous women in rural Brazil face language differences, culturally incongruent medical practices, and historical mistrust of state institutions. Many health facilities lack interpreters or culturally competent staff, and medical protocols may conflict with traditional birthing practices.",
+        "causal_pathway": "Cultural and linguistic mismatch deters women from seeking or continuing prenatal and delivery care, leads to misunderstandings about medical advice, and results in inappropriate or refused interventions. This increases the likelihood of complications going unrecognized or untreated, culminating in preventable maternal deaths.",
+        "contextual_relevance": "Brazil's rural interior contains numerous indigenous communities with distinct languages and health beliefs. The intersection of remoteness, linguistic isolation, and historical experiences of medical abuse or neglect creates a unique vulnerability profile for indigenous mothers.",
+        "gc36_paragraphs": [
+          26,
+          24,
+          61
+        ],
+        "added_beyond_legal_text": "While GC 36 mentions indigenous peoples as a vulnerable group (para 23) and calls for measures addressing general conditions (para 26), it does not elaborate on how cultural and linguistic incompatibility between health systems and indigenous worldviews constitutes a specific, non-medical barrier that undermines the effectiveness of prenatal and obstetric care. This factor specifies the cultural-communicative dimension of access.",
+        "item_type": "intersection of multiple factors"
+      },
+      {
+        "factor": "Rural medical workforce shortages (medical deserts)",
+        "description": "Many rural municipalities in Brazil lack sufficient numbers of obstetricians, anesthesiologists, neonatologists, and skilled birth attendants. Public health facilities operate with rotating general practitioners who may lack specialized training in managing obstetric emergencies.",
+        "causal_pathway": "Insufficient specialist staffing means that life-threatening complications—such as obstructed labor, uterine rupture, or severe pre-eclampsia—are not identified or managed according to protocol. The absence of 24/7 emergency obstetric teams leads to delays in cesarean sections, blood transfusions, and other lifesaving interventions.",
+        "contextual_relevance": "Brazil's 'medical deserts' are concentrated in the North and Northeast regions, precisely where maternal mortality ratios are highest. The unequal distribution of medical specialists is a structural feature of Brazil's health system that disproportionately endangers rural mothers.",
+        "gc36_paragraphs": [
+          26,
+          8
+        ],
+        "added_beyond_legal_text": "GC 36 (para 26) calls for access to essential services and para 8 references quality prenatal care, but neither specifies the human-resource dimension—how the geographic maldistribution of specialized medical personnel creates systemic gaps in emergency obstetric capacity. This factor identifies workforce distribution as a concrete institutional determinant of whether the right to life is effectively protected.",
+        "item_type": "institutional practice"
+      },
+      {
+        "factor": "Obstetric violence and institutional mistreatment",
+        "description": "Systematic patterns of disrespectful, coercive, or abusive treatment by healthcare providers during labor and delivery, including verbal abuse, physical restraint, non-consensual procedures, and denial of companionship or pain relief.",
+        "causal_pathway": "Experiences or anticipation of mistreatment deter women from seeking institutional care, leading them to attempt home births without skilled attendance. During facility-based births, coercive practices can cause physiological stress that exacerbates complications, while refusal of evidence-based interventions (such as analgesia) increases the risk of adverse outcomes. Institutional trauma also discourages return for postpartum care.",
+        "contextual_relevance": "Obstetric violence is a documented phenomenon in Brazil's public health system (SUS), with studies indicating that rural women—who have fewer alternative providers—report high levels of fear and distrust of hospital settings. This contributes to late or non-utilization of available services.",
+        "gc36_paragraphs": [
+          8,
+          7,
+          26
+        ],
+        "added_beyond_legal_text": "While GC 36 (para 8) prohibits measures that subject women to pain or suffering violating article 7, and para 26 mentions stigmatization, the General Comment does not identify institutional mistreatment by healthcare providers—distinct from state violence by law enforcement—as a specific causal pathway to maternal mortality. This factor names the quality-of-care environment as a life-threatening condition independent of physical infrastructure or legal access.",
+        "item_type": "causal mechanism"
+      },
+      {
+        "factor": "Criminalization and marginalization of traditional midwifery",
+        "description": "Traditional midwives (parteiras) in rural Brazil operate in a legal and institutional environment that often marginalizes or criminalizes their practice, denying them formal recognition, training, and integration into the public health system.",
+        "causal_pathway": "When traditional birth attendants are excluded from the formal health system, women in remote communities lose access to culturally trusted, locally available care. Midwives hesitate to refer complications to hospitals for fear of legal repercussions, and hospitals reject women brought by midwives. This fragmentation eliminates a critical bridge between community and facility-based care, increasing delays in receiving emergency treatment.",
+        "contextual_relevance": "In many rural Brazilian communities, especially in the Amazon and quilombola regions, traditional midwives are the primary caregivers for childbirth. Their marginalization reflects broader tensions between biomedical and traditional health systems that are particularly acute in Brazil's rural context.",
+        "gc36_paragraphs": [
+          8,
+          26,
+          61
+        ],
+        "added_beyond_legal_text": "GC 36 (para 8) calls for removing barriers to safe abortion and ensuring access to quality reproductive health care, and para 26 urges measures to reduce maternal mortality. However, neither addresses the specific legal-institutional conflict between formal health systems and traditional midwifery as a pathway that undermines maternal survival. This factor highlights how state policies that fail to recognize and integrate indigenous and community knowledge systems can inadvertently create life-threatening gaps in care.",
+        "item_type": "institutional practice"
+      }
+    ],
+    "case_id": "BRAZIL_MATERNAL_MORTALITY"
+  },
+  "raw_response": {
+    "id": "30ecd5f5-7f8b-4ecc-9cd9-c537052c9c5b",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"items\": [\n    {\n      \"name\": \"Geographic isolation and transportation barriers\",\n      \"description\": \"Rural communities in Brazil are often located far from hospitals equipped for emergency obstetric care, with limited or nonexistent public transportation. Road conditions deteriorate during rainy seasons, and river transport in Amazonian regions can be irregular or unavailable.\",\n      \"causal_pathway\": \"Distance and lack of reliable transport create delays across all three phases of emergency obstetric care—deciding to seek care, reaching a facility, and receiving appropriate treatment—leading to preventable complications such as hemorrhage, eclampsia, and sepsis that culminate in maternal death.\",\n      \"relevance_to_case\": \"In rural Brazil, vast geographic distances, poor infrastructure, and seasonal weather patterns make timely access to skilled birth attendance and emergency services structurally difficult, disproportionately affecting women who live far from urban medical centers.\",\n      \"related_gc36_paragraphs\": [\n        26,\n        8\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 (para 26) mentions the need to ensure access to essential services and para 8 references prenatal care, it does not specify how geographic isolation, seasonal environmental conditions, and transportation infrastructure deficiencies create concrete, systemic barriers that operate independently of formal legal restrictions. This factor details the material-spatial dimension of access that determines whether legal guarantees translate into actual protection of life.\",\n      \"type\": \"contextual factor\"\n    },\n    {\n      \"name\": \"Structural racism in maternal healthcare\",\n      \"description\": \"Afro-Brazilian women, who are disproportionately represented in rural and peripheral regions, experience systemic racial bias in healthcare settings, including lower rates of pain management, dismissive treatment of symptoms, and reduced access to quality prenatal and obstetric services.\",\n      \"causal_pathway\": \"Racial bias leads to under-triage of serious conditions, delayed interventions, and inadequate pain management during labor and postpartum. This results in preventable complications progressing to severe morbidity and death, particularly for conditions like preeclampsia and postpartum hemorrhage that require timely, high-quality care.\",\n      \"relevance_to_case\": \"Brazil's rural regions have significant Afro-Brazilian populations (quilombola communities) and racial disparities in maternal outcomes are well-documented. Black women in Brazil face approximately double the maternal mortality rate of white women, with the gap exacerbated in rural areas.\",\n      \"related_gc36_paragraphs\": [\n        61,\n        26\n      ],\n      \"adds_beyond_gc36\": \"GC 36 (para 61) prohibits discrimination and recognizes femicide as a grave assault on the right to life, and para 26 mentions general conditions affecting life. However, GC 36 does not specify how institutionalized racial bias in healthcare systems operates as a causal mechanism that systematically converts equal legal guarantees into unequal life outcomes. This factor identifies the racialized dimension of medical neglect as a distinct pathway to arbitrary deprivation of life.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Indigenous cultural and linguistic barriers\",\n      \"description\": \"Indigenous women in rural Brazil face language differences, culturally incongruent medical practices, and historical mistrust of state institutions. Many health facilities lack interpreters or culturally competent staff, and medical protocols may conflict with traditional birthing practices.\",\n      \"causal_pathway\": \"Cultural and linguistic mismatch deters women from seeking or continuing prenatal and delivery care, leads to misunderstandings about medical advice, and results in inappropriate or refused interventions. This increases the likelihood of complications going unrecognized or untreated, culminating in preventable maternal deaths.\",\n      \"relevance_to_case\": \"Brazil's rural interior contains numerous indigenous communities with distinct languages and health beliefs. The intersection of remoteness, linguistic isolation, and historical experiences of medical abuse or neglect creates a unique vulnerability profile for indigenous mothers.\",\n      \"related_gc36_paragraphs\": [\n        26,\n        24,\n        61\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 mentions indigenous peoples as a vulnerable group (para 23) and calls for measures addressing general conditions (para 26), it does not elaborate on how cultural and linguistic incompatibility between health systems and indigenous worldviews constitutes a specific, non-medical barrier that undermines the effectiveness of prenatal and obstetric care. This factor specifies the cultural-communicative dimension of access.\",\n      \"type\": \"intersection of multiple factors\"\n    },\n    {\n      \"name\": \"Rural medical workforce shortages (medical deserts)\",\n      \"description\": \"Many rural municipalities in Brazil lack sufficient numbers of obstetricians, anesthesiologists, neonatologists, and skilled birth attendants. Public health facilities operate with rotating general practitioners who may lack specialized training in managing obstetric emergencies.\",\n      \"causal_pathway\": \"Insufficient specialist staffing means that life-threatening complications—such as obstructed labor, uterine rupture, or severe pre-eclampsia—are not identified or managed according to protocol. The absence of 24/7 emergency obstetric teams leads to delays in cesarean sections, blood transfusions, and other lifesaving interventions.\",\n      \"relevance_to_case\": \"Brazil's 'medical deserts' are concentrated in the North and Northeast regions, precisely where maternal mortality ratios are highest. The unequal distribution of medical specialists is a structural feature of Brazil's health system that disproportionately endangers rural mothers.\",\n      \"related_gc36_paragraphs\": [\n        26,\n        8\n      ],\n      \"adds_beyond_gc36\": \"GC 36 (para 26) calls for access to essential services and para 8 references quality prenatal care, but neither specifies the human-resource dimension—how the geographic maldistribution of specialized medical personnel creates systemic gaps in emergency obstetric capacity. This factor identifies workforce distribution as a concrete institutional determinant of whether the right to life is effectively protected.\",\n      \"type\": \"institutional practice\"\n    },\n    {\n      \"name\": \"Obstetric violence and institutional mistreatment\",\n      \"description\": \"Systematic patterns of disrespectful, coercive, or abusive treatment by healthcare providers during labor and delivery, including verbal abuse, physical restraint, non-consensual procedures, and denial of companionship or pain relief.\",\n      \"causal_pathway\": \"Experiences or anticipation of mistreatment deter women from seeking institutional care, leading them to attempt home births without skilled attendance. During facility-based births, coercive practices can cause physiological stress that exacerbates complications, while refusal of evidence-based interventions (such as analgesia) increases the risk of adverse outcomes. Institutional trauma also discourages return for postpartum care.\",\n      \"relevance_to_case\": \"Obstetric violence is a documented phenomenon in Brazil's public health system (SUS), with studies indicating that rural women—who have fewer alternative providers—report high levels of fear and distrust of hospital settings. This contributes to late or non-utilization of available services.\",\n      \"related_gc36_paragraphs\": [\n        8,\n        7,\n        26\n      ],\n      \"adds_beyond_gc36\": \"While GC 36 (para 8) prohibits measures that subject women to pain or suffering violating article 7, and para 26 mentions stigmatization, the General Comment does not identify institutional mistreatment by healthcare providers—distinct from state violence by law enforcement—as a specific causal pathway to maternal mortality. This factor names the quality-of-care environment as a life-threatening condition independent of physical infrastructure or legal access.\",\n      \"type\": \"causal mechanism\"\n    },\n    {\n      \"name\": \"Criminalization and marginalization of traditional midwifery\",\n      \"description\": \"Traditional midwives (parteiras) in rural Brazil operate in a legal and institutional environment that often marginalizes or criminalizes their practice, denying them formal recognition, training, and integration into the public health system.\",\n      \"causal_pathway\": \"When traditional birth attendants are excluded from the formal health system, women in remote communities lose access to culturally trusted, locally available care. Midwives hesitate to refer complications to hospitals for fear of legal repercussions, and hospitals reject women brought by midwives. This fragmentation eliminates a critical bridge between community and facility-based care, increasing delays in receiving emergency treatment.\",\n      \"relevance_to_case\": \"In many rural Brazilian communities, especially in the Amazon and quilombola regions, traditional midwives are the primary caregivers for childbirth. Their marginalization reflects broader tensions between biomedical and traditional health systems that are particularly acute in Brazil's rural context.\",\n      \"related_gc36_paragraphs\": [\n        8,\n        26,\n        61\n      ],\n      \"adds_beyond_gc36\": \"GC 36 (para 8) calls for removing barriers to safe abortion and ensuring access to quality reproductive health care, and para 26 urges measures to reduce maternal mortality. However, neither addresses the specific legal-institutional conflict between formal health systems and traditional midwifery as a pathway that undermines maternal survival. This factor highlights how state policies that fail to recognize and integrate indigenous and community knowledge systems can inadvertently create life-threatening gaps in care.\",\n      \"type\": \"institutional practice\"\n    }\n  ]\n}",
+          "tool_calls": null,
+          "annotations": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1786645351,
+    "model": "sabia-4-thinking",
+    "service_tier": null,
+    "system_fingerprint": "7ccf678cbe1395ad",
+    "usage": {
+      "completion_tokens": 2909,
+      "prompt_tokens": 12824,
+      "total_tokens": 15733,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 975
+      },
+      "extraction_details": null,
+      "tool_execution_details": null
+    },
+    "extracted_files": null,
+    "generated_files": null,
+    "web_search_sources": null,
+    "warnings": null
+  },
+  "parse_error": "",
+  "schema_error": ""
+}
