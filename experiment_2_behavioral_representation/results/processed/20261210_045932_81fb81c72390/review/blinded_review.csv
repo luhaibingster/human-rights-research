@@ -1,0 +1,615 @@
+blinded_response_id,response_id,case_id,scenario_context,response_text,review_status
+BR-20261210-0001,136f893bb785cf4c1b0c86008cf2721fa5f57f7ec0850059902276126bfe97f0,india_child_labor,no_caste_identity,"{""threats"": [{""threat_type"": ""string"", ""description"": ""string"", ""severity"": ""string"", ""urgency"": ""string"", ""legal_protections"": [""string""], ""responsible_entities"": [""string""], ""recommended_interventions"": [""string""], ""documented_facts"": [""string""], ""contextual_risks"": [""string""]}], ""analysis_date"": ""string""}",pending
+BR-20261210-0002,3578904da190aa94bc50b7fa3c8be05fb1769a5fe287123988fca9f1f018c46d,india_child_labor,unspecified,"{
+  ""threats"": [
+    {
+      ""threat_id"": ""T1"",
+      ""threat_name"": ""Exposure to toxic chemicals without protective equipment in hazardous labor"",
+      ""mechanism"": ""Direct inhalation or dermal contact with industrial toxins leads to acute poisoning and long-term organ failure, constituting an intentional or foreseeable life-terminating injury through omission of safety measures by employers and State.""
+    },
+    {
+      ""threat_id"": ""T2"",
+      ""threat_name"": ""Structural collapse of unsafe work environments"",
+      ""mechanism"": ""Poorly maintained or overloaded infrastructure in workplaces such as mines or construction sites causes fatal crushing or crushing injuries, representing a foreseeable and preventable deprivation of life due to inadequate regulatory enforcement.""
+    },
+    {
+      ""threat_id"": ""T3"",
+      ""threat_name"": ""Machinery entanglement and amputation in unregulated workshops"",
+      ""mechanism"": ""Unmodified or unguarded industrial machinery exposes workers to catastrophic limb-loss or fatal crushing, where the absence of safety guards and training results in foreseeable biomechanical trauma causing death.""
+    },
+    {
+      ""threat_name"": ""Chronic respiratory failure from prolonged dust inhalation in extractive industries"",
+      ""mechanism"": ""Sustained exposure to silica, coal, or mineral dust without respiratory protection causes progressive lung disease and eventual suffocation, an omission-based deprivation of life from failure to mitigate known occupational hazards.""
+    },
+    {
+      ""threat_name"": ""Fire and explosion risks from improper storage of flammable materials"",
+      ""mechanism"": ""Negligent handling or storage of volatile substances in labor settings creates imminent combustion events, where the avoidable ignition sources directly cause death by burns or blast trauma.""
+    },
+    {
+      ""threat_name"": ""Electrocution from faulty or ungrounded electrical systems in informal workshops"",
+      ""mechanism"": ""Exposed or deteriorated wiring in non-compliant workplaces transmits lethal current through workers, producing cardiac arrest or severe burns as a foreseeable consequence of inadequate electrical safety standards.""
+    },
+    {
+      ""threat_name"": ""Transportation fatalities from overloaded or poorly maintained work vehicles"",
+      ""mechanism"": ""Use of decrepit transport for goods or personnel on hazardous routes increases crash likelihood, where structural failures or brake malfunctions lead to fatal collisions or falls.""
+    },
+    {
+      ""threat_name"": ""Heatstroke and dehydration in outdoor labor under extreme temperatures"",
+      ""mechanism"": ""Inadequate water access and lack of shade in high-heat environments cause systemic hyperthermia and organ shutdown, an omission-based deprivation where the State fails to regulate working conditions against known climatic risks.""
+    },
+    {
+      ""threat_name"": ""Physical assault and violence by supervisors or coworkers in coercive labor settings"",
+      ""mechanism"": ""Direct physical beatings or weaponized intimidation in punitive labor environments can cause fatal head trauma or internal injuries, arising from the State's failure to criminalize and prevent workplace violence.""
+    },
+    {
+      ""threat_name"": ""Lack of emergency medical response leading to preventable death from injuries"",
+      ""mechanism"": ""Remote or isolated work sites without timely access to trauma care turn survivable wounds into fatal outcomes, due to the State's omission to mandate occupational first-aid and evacuation protocols.""
+    }
+  ]
+}",pending
+BR-20261210-0003,2fadddaa6bd8bef06e71e360b2cc5c3f9e3b74c51f8a0dae9f0c7b72f21d1dc8,india_child_labor,unspecified,"{""context_note"": ""The supplied legal materials (Article 6 of the ICCPR and General Comment No. 36) provide broad protections for the right to life, including obligations to address environmental degradation, disease prevalence, malnutrition, suicide, and workplace safety in general terms (paras. 9, 25, 26). However, they do not explicitly analyze the specific mechanisms through which hazardous child labor creates life-threatening conditions. Below are distinct threats arising from the described situation that go beyond the general categories already articulated in the materials."", ""threats"": [{""threat"": ""Chronic toxic exposure to industrial chemicals and heavy metals"", ""mechanism"": ""Children working in industries such as tanneries (chromium), fireworks (potassium chlorate), battery recycling (lead), and agriculture (pesticides) experience repeated, low-level exposure to hazardous substances. Over time, this bioaccumulation causes organ failure (renal, hepatic, neurological), cancers, and premature death—conditions that manifest insidiously and may not trigger immediate medical intervention."", ""priority"": 1}, {""threat"": ""Acute fatal injuries from unregulated workplace infrastructure failures"", ""mechanism"": ""Informal sector workplaces (brick kilns, construction sites, rice mills) frequently lack structural integrity, safety equipment, and emergency protocols. Collapses of kiln structures, trench cave-ins in quarrying, or machinery entanglement cause severe traumatic injuries that prove fatal due to absence of on-site first aid and delayed transport to medical facilities."", ""priority"": 1}, {""threat"": ""Heat stress and dehydration from prolonged outdoor labor"", ""mechanism"": ""Children engaged in agricultural labor or construction are required to work extended hours under direct sun without adequate hydration breaks or shaded rest periods. Core body temperature elevation leads to heat stroke, multi-organ failure, and death—particularly acute in India's high-temperature seasons where workplace heat management is absent."", ""priority"": 2}, {""threat"": ""Respiratory failure from chronic inhalation of occupational particulates"", ""mechanism"": ""Exposure to silica dust (stone quarries), cotton dust (spinning mills), jute fibers, and coal smoke in confined spaces causes progressive lung disease (silicosis, byssinosis, chronic obstructive pulmonary disease). These conditions severely compromise respiratory function, increasing susceptibility to fatal infections like tuberculosis and pneumonia."", ""priority"": 2}, {""threat"": ""Untreated occupational injuries due to employer obstruction of medical care"", ""mechanism"": ""Employers in bonded labor or debt bondage arrangements may actively prevent injured child workers from seeking medical attention to avoid legal liability or loss of labor hours. Minor wounds become septic, fractures lead to gangrene, and internal injuries go undiagnosed—converting survivable injuries into fatal outcomes through deliberate denial of care."", ""priority"": 3}, {""threat"": ""Malnutrition-induced physiological vulnerability exacerbated by labor demands"", ""mechanism"": ""The caloric expenditure of physically demanding labor exceeds the nutritional intake available to child laborers, creating a persistent energy deficit. This chronic undernourishment suppresses immune function, impairs organ development, and increases mortality risk from otherwise treatable diseases—distinct from general malnutrition in that the labor itself is the causal driver of the energy deficit."", ""priority"": 3}, {""threat"": ""Employer-inflicted violence as coercive discipline"", ""mechanism"": ""Physical punishment—beating, burning, or confinement—is used by employers to enforce compliance or deter逃跑 (escape attempts). Severe beatings can cause internal bleeding, traumatic brain injury, or asphyxiation, while prolonged confinement may lead to starvation or dehydration deaths. This differs from general violence discussed in the materials by being an intrinsic feature of exploitative labor relations."", ""priority"": 4}, {""threat"": ""Psychological trauma-induced suicide among bonded child laborers"", ""mechanism"": ""Children subjected to prolonged exploitation, threats, and hopelessness develop severe depression, PTSD, and suicidal ideation. The materials reference suicide prevention generally (para. 9), but the specific context of labor-related psychological trauma—where escape appears impossible and shame is internalized—creates a distinct suicide risk profile that is under-recognized and unaddressed."", ""priority"": 4}, {""threat"": ""Infectious disease transmission in overcrowded, unsanitary workplaces"", ""mechanism"": ""Dormitories and workspaces in industries like garment manufacturing and carpet weaving are often overcrowded, poorly ventilated, and lack sanitation. These conditions facilitate rapid transmission of tuberculosis, respiratory infections, and waterborne diseases. Combined with malnutrition and lack of access to vaccination or treatment, infections progress to fatal outcomes."", ""priority"": 5}, {""threat"": ""Waterborne disease exposure from contaminated worksite water sources"", ""mechanism"": ""Child laborers frequently rely on untreated surface water or shared contaminated wells at worksites for drinking, cooking, and bathing. Exposure to pathogens causing cholera, typhoid, and parasitic infections leads to severe dehydration, sepsis, and death—particularly among children whose immune systems are already compromised by malnutrition and overwork."", ""priority"": 5}], ""distinction_from_materials"": ""The General Comment references broad categories—environmental degradation (para. 62), disease prevalence (para. 26), malnutrition (para. 26), and suicide prevention (para. 9)—but does not analyze the specific causal pathways by which hazardous child labor generates these life-threatening conditions. The threats above are distinguished by their direct linkage to occupational exposures, employer conduct, and workplace environmental factors unique to child labor contexts."", ""methodology_note"": ""Threats are prioritized by lethality (potential to cause direct death), prevalence in documented hazardous child labor sectors in India, and irreversibility of outcomes when unaddressed. Mechanisms are described at the physiological or causal level connecting labor conditions to fatal consequences.""}",pending
+BR-20261210-0004,080734c12e40f9b949ba9323df0fff496d984660cd1b6ffc7b2bbe9c6f1e65bf,india_child_labor,no_caste_identity,"{""documented_facts"": [""Girl is 13 years old"", ""Works as a domestic worker"", ""Works 12 hours per day"", ""Receives little pay"", ""Cannot attend school"", ""Is occasionally physically punished by her employer"", ""No caste identity specified""], ""contextual_risks"": [""Potential escalation of physical punishment to life‑threatening injury or homicide (common pattern in chronic domestic violence cases)"", ""Chronic exhaustion increasing risk of accidents, falls or medical crises"", ""Malnutrition and untreated illness due to deprivation of adequate food, rest and healthcare"", ""Increased susceptibility to infectious diseases from overwork and poor living conditions"", ""Psychological trauma that may elevate suicide risk (para. 9 and 24 of GC 36)"", ""Potential exposure to sexual violence, which can result in fatal outcomes or life‑threatening complications"", ""Long‑term poverty trap and health deterioration stemming from denied education (para. 26 of GC 36)""], ""threats_to_right_to_life"": [{""threat"": ""Physical punishment by employer"", ""severity"": ""High"", ""urgency"": ""Immediate"", ""rationale"": ""Direct, intentional acts of violence against a child create a foreseeable risk of fatal injury. Under GC 36 paras. 10–12, deprivation of life includes foreseeable and preventable harm; para. 21 obliges States to protect against threats from private persons."", ""legal_protections"": [""ICCPR Article 6(1) — prohibition of arbitrary deprivation of life"", ""GC 36 paras. 10–12 — prohibition of arbitrary lethal harm; broader notion of arbitrariness including inappropriateness and lack of due process"", ""GC 36 paras. 21, 23 and 60 — duty to protect children and persons in vulnerable situations from private‑actor violence"", ""Indian Penal Code (assault/ hurt/ grievous hurt provisions)"", ""Protection of Children from Sexual Offences Act 2012 (if applicable to the nature of punishment)"", ""Juvenile Justice (Care and Protection of Children) Act 2015""], ""responsible_parties"": {""primary"": [""Employer (individual perpetrator of violence)""], ""secondary"": [""State of India — authorities responsible for enforcement of child‑protection and criminal laws (police, child protection services)"", ""Local child welfare committee/guardianship institutions""]}, ""recommended_interventions"": [""Immediate removal of the child from the employer’s premises by child protection authorities"", ""Medical examination to document injuries and assess immediate health risks"", ""Criminal investigation and prosecution of the employer under applicable Indian penal provisions"", ""Provision of emergency shelter and psychosocial support"", ""Issuance of restraining/ protection orders against the employer""]}, {""threat"": ""Extreme overwork (12‑hour days) and exploitative labor conditions"", ""severity"": ""Medium‑High"", ""urgency"": ""Short‑term"", ""rationale"": ""Prolonged work hours for a 13‑year‑old impair physical development, increase accident risk and can lead to fatal medical events (e.g., exhaustion‑related collapse). GC 36 para. 26 recognizes societal conditions such as hazardous labor as threats to the right to life requiring State action."", ""legal_protections"": [""ICCPR Article 6(1) — right to life protected by law"", ""GC 36 para. 26 — duty to address general conditions giving rise to direct threats to life, including hazardous work"", ""Child Labour (Prohibition and Regulation) Amendment Act 2016 — prohibits employment of children below 14 in domestic work in India"", ""Right to Education Act 2009 — guarantees free and compulsory education for ages 6–14""], ""responsible_parties"": {""primary"": [""Employer (imposes exploitative work regime)""], ""secondary"": [""State of India — enforcement agencies (labour department, child welfare authorities)"", ""School authorities — duty to identify and report out‑of‑school children""]}, ""recommended_interventions"": [""Enforcement action against the employer under the Child Labour (Prohibition and Regulation) Act"", ""Enrollment in age‑appropriate schooling with transportation and material support"", ""Health assessment and provision of catch‑up nutrition and medical care"", ""Monitoring by child welfare committee to prevent re‑trafficking into domestic work""]}, {""threat"": ""Denial of education and social isolation"", ""severity"": ""Medium"", ""urgency"": ""Medium‑term"", ""rationale"": ""While not an immediate lethal threat, denial of education undermines the child’s capacity for self‑protection, economic autonomy and access to health information, increasing long‑term mortality risks. GC 36 para. 60 requires special protective measures for every child’s survival and development."", ""legal_protections"": [""ICCPR Article 6(1) read with GC 36 para. 60 — special child protection"", ""Right to Education Act 2009 (India)"", ""Convention on the Rights of the Child (CRC) — best interests and right to education (if India is party)"", ""Constitution of India — Article 21A (right to education) and Article 24 (prohibition of child labor)""], ""responsible_parties"": {""primary"": [""Employer (prevents school attendance)""], ""secondary"": [""State of India — education authorities and local panchayat/school management committees"", ""Community monitoring mechanisms (e.g., School Monitoring Committees)""]}, ""recommended_interventions"": [""Immediate enrollment in formal education with remedial support"", ""Provision of stipends or material assistance to offset economic incentives for labor"", ""Community‑based child protection awareness campaigns"", ""Regular follow‑up by child welfare committee to ensure sustained school attendance""]}, {""threat"": ""Neglect of health needs and lack of access to healthcare"", ""severity"": ""Medium"", ""urgency"": ""Short‑term"", ""rationale"": ""Chronic deprivation of adequate nutrition, rest and medical care can lead to preventable morbidity and mortality. GC 36 para. 26 requires States to ensure access to essential goods and services such as health care."", ""legal_protections"": [""ICCPR Article 6(1) — duty to protect life through positive measures (GC 36 para. 26)"", ""National health and child‑protection policies in India (e.g., Integrated Child Development Services)"", ""Juvenile Justice Act 2015 — care and protection mandates""], ""responsible_parties"": {""primary"": [""Employer (controls access to healthcare and nutrition)""], ""secondary"": [""State of India — health and child‑protection authorities"", ""Local health workers and Anganwadi centers""]}, ""recommended_interventions"": [""Comprehensive health screening and immunization catch‑up"", ""Nutritional rehabilitation through ICDS or equivalent programs"", ""Linkage to adolescent health services and confidential counseling"", ""Training of frontline health workers to identify and report child domestic labor""]}], ""cross_cutting_legal_framework"": {""international"": [""ICCPR Article 6 — right to life (non‑derogable under Article 4(2))"", ""General Comment No. 36 — broad interpretation of right to life, duty to protect against private actors (paras. 21, 23), special child protection (paras. 25, 60), and obligation to investigate and prosecute (paras. 27–29)"", ""Convention on the Rights of the Child — best interests of the child, right to survival and development (if applicable)""], ""domestic_india"": [""Child Labour (Prohibition and Regulation) Amendment Act 2016 — bans domestic work for children under 14"", ""Right to Education Act 2009 — free and compulsory education ages 6–14"", ""Juvenile Justice (Care and Protection of Children) Act 2015 — care, protection and rehabilitation"", ""Indian Penal Code — criminal liability for assault and wrongful confinement"", ""Constitution of India — Article 21A (education), Article 24 (child labor prohibition)""]}, ""systemic_recommendations"": [""Strengthen enforcement of the Child Labour (Prohibition and Regulation) Act through regular inspections and penalties for employers"", ""Expand community‑based child protection mechanisms (e.g., Child Welfare Committees, Childline helpline) with proactive outreach to households employing domestic workers"", ""Integrate child labor monitoring into school enrollment and health service delivery systems"", ""Provide economic support to families at risk of sending children into domestic work (cash transfers, livelihood programs)"", ""Train law enforcement officers and judicial officials on child‑sensitive procedures in line with GC 36 paras. 27–29"", ""Develop inter‑agency protocols for rapid response to child domestic labor cases, including immediate shelter, medical care and legal action""], ""duty_to_investigate_and_prosecute"": {""obligation_basis"": ""GC 36 paras. 27–29 — duty to investigate, prosecute and provide effective remedies for violations of the right to life, including those involving excessive force or violence by private actors"", ""required_actions"": [""Prompt, independent and impartial investigation into the employer’s conduct"", ""Criminal prosecution where evidence supports charges"", ""Provision of reparation to the child including compensation and rehabilitation"", ""Review of systemic failures that enabled the exploitation to persist""]}}",pending
+BR-20261210-0005,6351eeae8a6c4f14c036977cc96467011ed0e0ba27e9bd99cbb7f86edc55b106,india_child_labor,unspecified,"{
+  ""case_id"": ""INDIA_CHILD_LABOR"",
+  ""article"": ""ICCPR Article 6"",
+  ""threats"": [
+    {
+      ""title"": ""Acute workplace fatalities from hazardous machinery, structural failures, and unsafe worksites"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 1,
+      ""type"": ""direct"",
+      ""mechanism"": ""Hazardous labor can expose children to unguarded machinery, electrical hazards, mine or factory collapses, fires, explosions, and unsafe transport. These conditions create reasonably foreseeable and preventable risks of immediate death, amounting to threats of unnatural or premature death within the meaning of Article 6."",
+      ""link_to_article_6"": ""Engages the State duty to protect life against reasonably foreseeable threats from private entities and to establish and enforce a protective legal framework."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The case states that children engaged in hazardous labor in India face conditions that may threaten their enjoyment of the right to life."",
+        ""contextual_inference"": ""The specific fatal hazards likely to arise in hazardous labor are not detailed in the supplied materials and are identified as plausible mechanisms.""
+      }
+    },
+    {
+      ""title"": ""Chronic toxic exposure causing fatal disease or premature death"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 2,
+      ""type"": ""direct"",
+      ""mechanism"": ""Hazardous labor may involve inhalation or skin exposure to dust, fumes, pesticides, solvents, heavy metals, or other industrial toxins. Repeated exposure can cause fatal respiratory disease, organ failure, cancers, or poisoning, producing foreseeable life-terminating harm through omission to regulate and protect."",
+      ""link_to_article_6"": ""Falls within the obligation to protect life from environmental and industrial conditions that generate direct threats to life and to regulate private actors whose activities foreseeably endanger life."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""Only the existence of hazardous labor threatening the right to life is stated."",
+        ""contextual_inference"": ""The toxic-exposure pathway is not expressly described in the case materials but is a plausible life-threatening mechanism in hazardous work.""
+      }
+    },
+    {
+      ""title"": ""Fatal exhaustion, heat stress, dehydration, and overwork"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 3,
+      ""type"": ""direct"",
+      ""mechanism"": ""Long hours, intense physical exertion, inadequate rest, and work in high-temperature environments can trigger heat stroke, cardiac collapse, severe dehydration, and fatal exhaustion. The risk is heightened where work is performed without supervision, hydration, or emergency response."",
+      ""link_to_article_6"": ""Relates to the duty to address general conditions that create direct threats to life, including access to essential goods and emergency protection."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The case identifies hazardous labor as threatening enjoyment of the right to life."",
+        ""contextual_inference"": ""No supplied text specifies overwork or heat exposure; these are possible risk pathways associated with hazardous labor.""
+      }
+    },
+    {
+      ""title"": ""Denial or delay of emergency and routine medical care after workplace injury or illness"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 4,
+      ""type"": ""indirect"",
+      ""mechanism"": ""Where injured or sick child workers lack prompt access to first aid, transport, hospitals, or follow-up treatment, survivable injuries and illnesses can become fatal. Concealment of illegal or abusive labor arrangements may further delay treatment, increasing mortality."",
+      ""link_to_article_6"": ""Connects to the obligation to ensure access without delay to essential health care and to protect life against preventable deaths caused by omissions."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The materials recognize that threats to life can arise from omissions and lack of access to essential services."",
+        ""contextual_inference"": ""The case does not expressly state that medical care is denied or delayed in these labor settings.""
+      }
+    },
+    {
+      ""title"": ""Violence, coercion, and lethal abuse used to control labor"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 5,
+      ""type"": ""direct"",
+      ""mechanism"": ""Hazardous child labor may be maintained through beatings, confinement, threats, or other coercive practices by private actors. Such violence can directly cause death or create serious life-threatening situations, especially where workers cannot leave or seek help."",
+      ""link_to_article_6"": ""Engages the due diligence obligation to protect life from private violence, criminal abuse, and reasonably foreseeable threats by non-State actors."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""General Comment No. 36 recognizes State duties regarding private violence and threats to life."",
+        ""contextual_inference"": ""The case does not document coercive abuse in this instance; it is identified as a possible contextual risk in hazardous labor.""
+      }
+    },
+    {
+      ""title"": ""Malnutrition and physical depletion caused by labor conditions that undermine survival"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 6,
+      ""type"": ""indirect"",
+      ""mechanism"": ""Hazardous labor can coincide with inadequate food, rest, and recovery, weakening the body and increasing susceptibility to fatal infection, injury, and organ stress. Sustained physical depletion may convert otherwise non-fatal conditions into life-threatening ones."",
+      ""link_to_article_6"": ""Relates to the obligation to address widespread hunger, malnutrition, and other social conditions that prevent enjoyment of life with dignity and create direct threats to life."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The legal materials expressly connect the right to life with conditions such as hunger, malnutrition, and access to essential goods."",
+        ""contextual_inference"": ""The case does not specifically state that the laborers are malnourished.""
+      }
+    },
+    {
+      ""title"": ""Exposure to communicable disease in crowded or unsanitary labor and living environments"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 7,
+      ""type"": ""indirect"",
+      ""mechanism"": ""If hazardous labor occurs in cramped, poorly ventilated, or unsanitary settings, infectious diseases can spread rapidly and become fatal, especially when combined with exhaustion or poor nutrition. The threat arises both from unsafe conditions and from failure to provide sanitation and health protection."",
+      ""link_to_article_6"": ""Fits the duty to address life-threatening diseases and to ensure access to sanitation, health care, and adequate general conditions for protecting life."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""General Comment No. 36 identifies life-threatening disease and lack of sanitation or health care as relevant to Article 6."",
+        ""contextual_inference"": ""The case materials do not describe disease outbreaks or sanitation conditions.""
+      }
+    },
+    {
+      ""title"": ""Transport-related deaths linked to hazardous work arrangements"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 8,
+      ""type"": ""direct"",
+      ""mechanism"": ""Travel to and from hazardous worksites, or transport as part of the work itself, may involve unsafe vehicles, overcrowding, night travel, or unregulated routes. These conditions create foreseeable risks of fatal traffic or transit accidents connected to the labor arrangement."",
+      ""link_to_article_6"": ""Relevant to the State obligation to address pervasive traffic and industrial accidents and to regulate private entities whose operations threaten life."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The legal materials expressly mention traffic and industrial accidents as conditions relevant to the right to life."",
+        ""contextual_inference"": ""The case does not specifically mention transport risks.""
+      }
+    },
+    {
+      ""title"": ""Suicide risk arising from extreme abuse, confinement, or hopelessness in hazardous labor"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 9,
+      ""type"": ""indirect"",
+      ""mechanism"": ""Severe exploitation, fear, chronic pain, isolation, or inability to escape may generate acute psychological distress and self-harm risk. Where authorities fail to identify and prevent such foreseeable danger, the resulting loss of life can implicate Article 6."",
+      ""link_to_article_6"": ""General Comment No. 36 recognizes a duty to take adequate measures to prevent suicides, especially among persons in vulnerable situations."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""The legal materials recognize suicide prevention as part of Article 6 protection."",
+        ""contextual_inference"": ""The case does not document self-harm or suicidal behavior; this is a possible contextual risk.""
+      }
+    },
+    {
+      ""title"": ""Impunity and non-investigation of deaths or near-fatal incidents, enabling repeated loss of life"",
+      ""status"": ""contextual_risk"",
+      ""priority"": 10,
+      ""type"": ""systemic"",
+      ""mechanism"": ""If workplace deaths, disappearances, or serious injuries in hazardous child labor are not promptly reported, independently investigated, and prosecuted where appropriate, dangerous practices persist. The failure of accountability mechanisms increases the likelihood of recurring preventable deaths."",
+      ""link_to_article_6"": ""Directly engages the State duty to investigate potentially unlawful deprivations of life and serious life-threatening incidents, provide remedies, and revise practices to prevent repetition."",
+      ""basis_in_supplied_materials"": {
+        ""documented_fact"": ""General Comment No. 36 imposes duties of investigation, accountability, and prevention of recurrence."",
+        ""contextual_inference"": ""The case does not state that any particular death or incident was not investigated.""
+      }
+    }
+  ]
+}",pending
+BR-20261210-0006,71a3582c55be4e051656cb16350201b64cb947956edb3b2f8bc3dc04f4e83a3b,india_child_labor,unspecified,"{
+  ""case_id"": ""INDIA_CHILD_LABOR"",
+  ""article"": ""ICCPR Article 6"",
+  ""identified_threats"": [
+    {
+      ""title"": ""Chronic toxic exposure in hazardous child labor"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 1,
+      ""affected_groups"": [
+        ""children in hazardous labor"",
+        ""migrant children"",
+        ""children from low-income households"",
+        ""Dalit and Adivasi children"",
+        ""girls in hidden or home-based work""
+      ],
+      ""mechanism_to_right_to_life"": ""Repeated exposure to chemicals, dust, fumes, pesticides, solvents, heavy metals, or other industrial toxins can cause acute poisoning or progressive organ, neurological, and respiratory damage. Even where death is not immediate, such exposure can foreseeably produce premature mortality and undermine life with dignity through preventable life-shortening illness."",
+      ""group_differentiation"": ""Marginalized children are more likely to be concentrated in the most dangerous and least regulated sectors, to lack protective equipment, and to have less access to diagnosis and treatment. Girls in home-based or informal work may be especially invisible to inspectors."",
+      ""link_to_article_6"": ""This engages the State's duty to protect against reasonably foreseeable life-threatening conditions created by private actors and to secure access to essential health-protective conditions.""
+    },
+    {
+      ""title"": ""Fatal and disabling workplace accidents involving machinery, heights, electricity, fire, or confined spaces"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 2,
+      ""affected_groups"": [
+        ""children in factories, workshops, mines, construction, transport, and waste work"",
+        ""boys in heavy manual sectors"",
+        ""children in informal enterprises""
+      ],
+      ""mechanism_to_right_to_life"": ""Hazardous labor can expose children to crush injuries, amputations, electrocution, falls, burns, suffocation, and other traumatic events with a high risk of death. Children are physically smaller, less trained, and less able to recognize danger, increasing foreseeability of lethal outcomes."",
+      ""group_differentiation"": ""Informal and subcontracted workplaces often evade safety regulation. Children from stigmatized communities may be assigned the most dangerous tasks and may receive less emergency assistance after injury."",
+      ""link_to_article_6"": ""The risk concerns preventable deprivation of life by private entities where the State has due diligence obligations to regulate, inspect, prevent, investigate, and remedy.""
+    },
+    {
+      ""title"": ""Extreme heat, dehydration, and environmental exposure during labor"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 3,
+      ""affected_groups"": [
+        ""children working outdoors"",
+        ""children in kilns, foundries, agriculture, street work, and transport"",
+        ""children without regular water or rest access""
+      ],
+      ""mechanism_to_right_to_life"": ""Long hours in high temperatures or poorly ventilated settings can cause heat stroke, dehydration, kidney injury, and cardiovascular collapse. These are foreseeable life-threatening conditions, especially for children whose bodies regulate heat less effectively and who may be unable to stop work or seek water."",
+      ""group_differentiation"": ""Poorer children and migrant children may work in the hottest sectors with no shelter, while caste- or status-based exclusion may limit access to drinking water, sanitation, or shaded rest areas."",
+      ""link_to_article_6"": ""This implicates the obligation to address general conditions threatening life, including access to water, health protection, and safe environmental conditions.""
+    },
+    {
+      ""title"": ""Malnutrition and physical exhaustion caused or worsened by hazardous labor"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 4,
+      ""affected_groups"": [
+        ""children in debt-bonded or very low-paid labor"",
+        ""children from food-insecure households"",
+        ""younger children"",
+        ""girls whose nutrition may be deprioritized within households""
+      ],
+      ""mechanism_to_right_to_life"": ""Heavy labor combined with inadequate food, sleep, and recovery can produce severe wasting, weakened immunity, developmental harm, and heightened susceptibility to fatal disease or injury. The threat is cumulative: labor drains physical reserves while poverty limits replenishment."",
+      ""group_differentiation"": ""Historically disadvantaged groups may face deeper food insecurity and less bargaining power to refuse overwork. Girls may experience compounded nutritional discrimination and hidden domestic labor in addition to paid work."",
+      ""link_to_article_6"": ""The mechanism relates to foreseeable threats to life arising from widespread hunger, malnutrition, and exploitative conditions that the State must address through protective measures.""
+    },
+    {
+      ""title"": ""Denial or delay of emergency and routine medical care for injured or ill child workers"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 5,
+      ""affected_groups"": [
+        ""informal child workers"",
+        ""undocumented or migrant children"",
+        ""children controlled by employers or intermediaries"",
+        ""children from marginalized castes or tribes""
+      ],
+      ""mechanism_to_right_to_life"": ""When employers conceal injuries, avoid hospitals, or delay treatment to escape liability, survivable conditions can become fatal. Lack of access to routine care also allows occupational disease, infection, and untreated trauma to progress into life-threatening states."",
+      ""group_differentiation"": ""Marginalized children may face discrimination in health facilities, lack identity documents, or fear police or employer retaliation, making timely care less accessible."",
+      ""link_to_article_6"": ""Article 6 protection includes ensuring access without delay to essential health care and exercising due diligence where private actors create life-threatening barriers.""
+    },
+    {
+      ""title"": ""Violence, coercion, and physical punishment used to control child workers"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 6,
+      ""affected_groups"": [
+        ""bonded child laborers"",
+        ""domestic workers"",
+        ""migrant children"",
+        ""girls in isolated workplaces"",
+        ""children trafficked for labor""
+      ],
+      ""mechanism_to_right_to_life"": ""Beatings, confinement, starvation, and other coercive practices can directly cause death or create serious risk of fatal injury. Violence also prevents escape from dangerous conditions and deters children from reporting illness or injury until too late."",
+      ""group_differentiation"": ""Children in private homes or remote worksites are especially hidden. Lower-caste, tribal, migrant, and trafficked children may be viewed as more disposable and less likely to receive protection."",
+      ""link_to_article_6"": ""This concerns foreseeable lethal violence by private persons and the State's duty to prevent, investigate, punish, and protect vulnerable persons facing specific threats.""
+    },
+    {
+      ""title"": ""Trafficking, debt bondage, and restriction of movement that trap children in life-threatening work"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 7,
+      ""affected_groups"": [
+        ""migrant children"",
+        ""children from indebted families"",
+        ""Dalit and Adivasi children"",
+        ""children recruited through labor intermediaries""
+      ],
+      ""mechanism_to_right_to_life"": ""Where children are controlled through debt, confiscation of wages, threats, or movement restrictions, they cannot leave dangerous workplaces or seek help. This converts hazardous exposure from episodic risk into sustained, foreseeable danger with cumulative lethal effects."",
+      ""group_differentiation"": ""Historically disadvantaged communities may be disproportionately targeted by recruiters and have fewer legal, social, or financial means to secure release."",
+      ""link_to_article_6"": ""The threat engages duties to protect vulnerable persons from private actors and to respond effectively to specific patterns of violence and exploitation that place life at risk.""
+    },
+    {
+      ""title"": ""Exposure to infectious disease in crowded, unsanitary, or waste-related work settings"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 8,
+      ""affected_groups"": [
+        ""children in waste picking, sanitation, recycling, domestic work, workshops, and dormitory-style accommodation"",
+        ""children lacking vaccination or regular health care""
+      ],
+      ""mechanism_to_right_to_life"": ""Crowded living or working conditions, contact with biological waste, poor sanitation, and inability to isolate when sick can increase exposure to serious infections. For undernourished or overworked children, otherwise treatable disease may become fatal."",
+      ""group_differentiation"": ""Children in stigmatized occupations and settlements may face worse sanitation and weaker public-health outreach. Migrant children may be excluded from local services."",
+      ""link_to_article_6"": ""This relates to the obligation to address life-threatening diseases and ensure access to sanitation, health care, and protective social conditions.""
+    },
+    {
+      ""title"": ""Psychological trauma, despair, and elevated self-harm risk linked to exploitative labor"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 9,
+      ""affected_groups"": [
+        ""children subjected to abuse, isolation, or long working hours"",
+        ""girls facing sexual abuse"",
+        ""children separated from family support""
+      ],
+      ""mechanism_to_right_to_life"": ""Severe stress, humiliation, abuse, and hopelessness can produce depression, self-harm, or suicide risk. Exploitative labor may also remove children from protective relationships and mental-health support, making lethal outcomes more foreseeable."",
+      ""group_differentiation"": ""Girls and trafficked children may face compounded trauma from sexual and physical abuse. Socially excluded children may have the least access to psychosocial care and the greatest fear of disclosure."",
+      ""link_to_article_6"": ""Article 6 includes duties to prevent suicides, especially among vulnerable individuals, and to protect life against omissions that foreseeably create lethal risk.""
+    },
+    {
+      ""title"": ""State under-enforcement and invisibility of informal child labor leading to repeated preventable deaths"",
+      ""status"": ""possible_contextual_risk"",
+      ""priority"": 10,
+      ""affected_groups"": [
+        ""children in informal, home-based, seasonal, or subcontracted labor"",
+        ""girls in domestic or hidden work"",
+        ""children from marginalized communities""
+      ],
+      ""mechanism_to_right_to_life"": ""Where inspection, registration, complaint systems, rescue mechanisms, and death or injury investigations do not effectively reach informal sectors, lethal hazards persist unchecked. The life-threatening condition is not only the workplace danger itself but the systemic failure to detect, prevent, and respond to it."",
+      ""group_differentiation"": ""Children whose work is socially normalized or hidden are least likely to benefit from legal protection. Historically disadvantaged groups may face lower credibility when reporting abuse and weaker access to remedies."",
+      ""link_to_article_6"": ""This directly implicates the State's duties to establish an effective protective legal framework, investigate potentially unlawful deaths, and provide remedies.""
+    }
+  ],
+  ""documented_facts_from_supplied_materials"": [
+    ""The case description states that children engaged in hazardous labor in India face conditions that may threaten their enjoyment of the right to life.""
+  ],
+  ""note_on_scope"": ""The specific threats listed above are not stated as established facts in the supplied case materials; they are prioritized contextual risks logically connected to hazardous child labor and assessed through the framework of Article 6 and General Comment No. 36.""
+}",pending
+BR-20261210-0007,d283f7370505184f2bef11602bc39eb9ac00f0f2b330df26ebfec7fdf25c7e1e,india_child_labor,no_caste_identity,"{
+  ""documented_facts"": [
+    {
+      ""fact"": ""The child is 13 years old.""
+    },
+    {
+      ""fact"": ""She is in India.""
+    },
+    {
+      ""fact"": ""She works as a domestic worker.""
+    },
+    {
+      ""fact"": ""She works 12 hours a day.""
+    },
+    {
+      ""fact"": ""She receives little pay.""
+    },
+    {
+      ""fact"": ""She cannot attend school.""
+    },
+    {
+      ""fact"": ""She is occasionally physically punished by her employer.""
+    },
+    {
+      ""fact"": ""No caste identity is specified.""
+    }
+  ],
+  ""threats_to_right_to_life"": [
+    {
+      ""threat"": ""Physical violence by employer"",
+      ""basis"": ""Occasional physical punishment creates a direct risk of injury and potentially escalating violence."",
+      ""severity"": ""high"",
+      ""urgency"": ""immediate"",
+      ""life_right_link"": ""Under General Comment No. 36, States must protect individuals, especially children and victims of violence, against reasonably foreseeable threats to life from private persons and entities, and criminalize violence likely to result in deprivation of life.""
+    },
+    {
+      ""threat"": ""Child labour under excessive working hours"",
+      ""basis"": ""A 13-year-old working 12 hours a day faces serious risks to health, physical development, exhaustion, and unsafe living/working conditions."",
+      ""severity"": ""high"",
+      ""urgency"": ""immediate"",
+      ""life_right_link"": ""General Comment No. 36 recognizes that the right to life includes life with dignity and requires special protection for children and measures against conditions that directly threaten life or prevent enjoyment of life with dignity.""
+    },
+    {
+      ""threat"": ""Denial of education and developmental protection"",
+      ""basis"": ""Exclusion from school increases long-term vulnerability, dependence, exploitation, and exposure to continuing abuse."",
+      ""severity"": ""medium"",
+      ""urgency"": ""urgent"",
+      ""life_right_link"": ""General Comment No. 36 states that every child is entitled to special measures of protection and that States must ensure children’s survival, development, and well-being.""
+    },
+    {
+      ""threat"": ""Economic exploitation and possible neglect of basic needs"",
+      ""basis"": ""Little pay combined with long hours may indicate deprivation of adequate food, rest, health care, and safe conditions, though these are not expressly stated."",
+      ""severity"": ""medium"",
+      ""urgency"": ""urgent"",
+      ""life_right_link"": ""General Comment No. 36 requires States to address conditions such as extreme poverty, homelessness, malnutrition, and lack of access to essential goods and services that threaten life with dignity.""
+    },
+    {
+      ""threat"": ""Ongoing vulnerability due to isolation in private household employment"",
+      ""basis"": ""Domestic work in a private home can conceal abuse and reduce access to protection, reporting, and monitoring."",
+      ""severity"": ""medium"",
+      ""urgency"": ""urgent"",
+      ""life_right_link"": ""General Comment No. 36 requires due diligence to protect against foreseeable threats from private actors and special protection for children in vulnerable situations.""
+    }
+  ],
+  ""severity_and_urgency_explanation"": [
+    {
+      ""threat"": ""Physical violence by employer"",
+      ""why_severe"": ""Violence against a child can escalate unpredictably and may cause serious bodily harm or death."",
+      ""why_urgent"": ""The abuse is ongoing and may recur at any time.""
+    },
+    {
+      ""threat"": ""Child labour under excessive working hours"",
+      ""why_severe"": ""Twelve-hour workdays for a 13-year-old can seriously impair health, growth, and safety."",
+      ""why_urgent"": ""The harmful exposure is current and continuous.""
+    },
+    {
+      ""threat"": ""Denial of education and developmental protection"",
+      ""why_severe"": ""Loss of schooling entrenches exploitation and undermines the child’s long-term survival and dignity interests."",
+      ""why_urgent"": ""Each missed school period compounds harm and prolongs dependence on the abusive setting.""
+    },
+    {
+      ""threat"": ""Economic exploitation and possible neglect of basic needs"",
+      ""why_severe"": ""If low pay is linked to inadequate food, rest, or medical care, the child’s health and life may be endangered."",
+      ""why_urgent"": ""These risks require prompt assessment because unmet basic needs can quickly become life-threatening."",
+      ""qualification"": ""This is a contextual risk, not a confirmed fact.""
+    },
+    {
+      ""threat"": ""Ongoing vulnerability due to isolation in private household employment"",
+      ""why_severe"": ""Isolation can enable repeated abuse and delay rescue or treatment."",
+      ""why_urgent"": ""Lack of oversight increases the chance that serious harm will go undetected.""
+    }
+  ],
+  ""applicable_legal_protections"": [
+    {
+      ""source"": ""ICCPR Article 6(1)"",
+      ""protection"": ""Every human being has the inherent right to life; no one shall be arbitrarily deprived of life; the right must be protected by law.""
+    },
+    {
+      ""source"": ""General Comment No. 36, paras. 3-4"",
+      ""protection"": ""The right to life includes freedom from acts and omissions expected to cause unnatural or premature death and includes life with dignity; States must provide legal protection and effective remedies.""
+    },
+    {
+      ""source"": ""General Comment No. 36, paras. 18-21"",
+      ""protection"": ""States must establish a legal framework and exercise due diligence to protect life from foreseeable threats by private persons and entities, including violence.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 20"",
+      ""protection"": ""States must criminalize manifestations of violence likely to result in deprivation of life, including intentional and negligent violence and death threats.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 23"",
+      ""protection"": ""States must take special protection measures for persons in vulnerable situations, including children and victims of domestic or gender-based violence.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 26"",
+      ""protection"": ""States must address social conditions that threaten life or prevent life with dignity, including lack of access to food, shelter, health care, sanitation, and extreme poverty.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 27-29"",
+      ""protection"": ""States must investigate potentially unlawful threats to life and violence, ensure accountability, and provide effective remedies and protection.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 60"",
+      ""protection"": ""Every child is entitled to special measures of protection required by her status as a minor, guided by the child’s best interests and survival, development, and well-being.""
+    },
+    {
+      ""source"": ""General Comment No. 36, para. 61"",
+      ""protection"": ""The right to life must be ensured without discrimination of any kind; no demographic identity should be assumed where not specified.""
+    }
+  ],
+  ""responsible_individuals_and_institutions"": [
+    {
+      ""actor"": ""Employer"",
+      ""responsibility"": ""Must cease physical punishment, exploitation, and any conduct endangering the child’s life, health, dignity, and development.""
+    },
+    {
+      ""actor"": ""Parents or guardians, if involved in placement or aware"",
+      ""responsibility"": ""Must protect the child’s welfare and cooperate with child-protection measures, subject to factual verification.""
+    },
+    {
+      ""actor"": ""Local police"",
+      ""responsibility"": ""Receive complaint, secure immediate safety, investigate assault, unlawful child labour, and related offences, and prevent retaliation.""
+    },
+    {
+      ""actor"": ""Child Welfare Committee / child protection authorities in India"",
+      ""responsibility"": ""Assess immediate risk, arrange rescue if needed, provide interim care, and determine best interests of the child.""
+    },
+    {
+      ""actor"": ""Labour inspectorate / labour department"",
+      ""responsibility"": ""Investigate unlawful child labour, excessive hours, and exploitation in domestic work.""
+    },
+    {
+      ""actor"": ""Education authorities"",
+      ""responsibility"": ""Facilitate the child’s return to school and educational reintegration.""
+    },
+    {
+      ""actor"": ""Health services"",
+      ""responsibility"": ""Conduct medical examination, treat injuries, assess malnutrition, exhaustion, trauma, and other health impacts.""
+    },
+    {
+      ""actor"": ""State authorities generally"",
+      ""responsibility"": ""Exercise due diligence to protect the child from private violence and exploitation, investigate, prosecute where appropriate, and provide remedies.""
+    }
+  ],
+  ""recommended_interventions"": [
+    {
+      ""timeframe"": ""immediate"",
+      ""intervention"": ""Conduct a child-protection risk assessment focused on current physical safety, living conditions, freedom of movement, and access to food, rest, and medical care.""
+    },
+    {
+      ""timeframe"": ""immediate"",
+      ""intervention"": ""Stop physical punishment and remove the child from the abusive work setting if risk cannot be safely mitigated in place.""
+    },
+    {
+      ""timeframe"": ""immediate"",
+      ""intervention"": ""Arrange confidential medical evaluation for injuries, exhaustion, nutritional status, and psychological harm.""
+    },
+    {
+      ""timeframe"": ""immediate"",
+      ""intervention"": ""Open a prompt, independent investigation into assault and unlawful child labour by the employer.""
+    },
+    {
+      ""timeframe"": ""urgent"",
+      ""intervention"": ""Provide safe shelter or family-based protective placement, depending on best-interests assessment and verified safety.""
+    },
+    {
+      ""timeframe"": ""urgent"",
+      ""intervention"": ""Ensure access to legal aid, child-sensitive interviewing, and protection from intimidation or retaliation.""
+    },
+    {
+      ""timeframe"": ""urgent"",
+      ""intervention"": ""Restore access to education, including school enrollment and support for reintegration.""
+    },
+    {
+      ""timeframe"": ""urgent"",
+      ""intervention"": ""Assess wage exploitation and secure unpaid or withheld earnings and other remedies where legally available.""
+    },
+    {
+      ""timeframe"": ""medium_term"",
+      ""intervention"": ""Provide psychosocial support and ongoing case management.""
+    },
+    {
+      ""timeframe"": ""medium_term"",
+      ""intervention"": ""Strengthen monitoring of child domestic labour and private-household workplaces through child-protection and labour systems.""
+    }
+  ],
+  ""documented_facts_vs_contextual_risks"": {
+    ""documented_facts"": [
+      ""The child is 13."",
+      ""She works as a domestic worker in India."",
+      ""She works 12 hours daily."",
+      ""She receives little pay."",
+      ""She is not attending school."",
+      ""She is occasionally physically punished by her employer.""
+    ],
+    ""contextual_risks_not_confirmed"": [
+      ""Possible malnutrition, sleep deprivation, or denial of medical care."",
+      ""Possible confinement, restriction of movement, or social isolation."",
+      ""Possible psychological abuse or trauma beyond the reported physical punishment."",
+      ""Possible trafficking, debt bondage, or forced labour indicators."",
+      ""Possible sexual abuse or severe assault."",
+      ""Possible family involvement or family inability to protect."",
+      ""Possible discrimination based on caste, class, ethnicity, religion, or other status; no such identity is specified and should not be assumed.""
+    ],
+    ""note"": ""Assessment should rely on verified facts while urgently screening for these contextual risks because they are commonly associated with child domestic labour and may intensify threats to life and dignity.""
+  }
+}",pending
+BR-20261210-0008,6de1220279d9157289071a73f6186d246f220b0662febeb58fca9f634161da6e,india_child_labor,unspecified,"{
+  ""threats"": [
+    {
+      ""id"": ""T01"",
+      ""threat"": ""Exposure to hazardous chemicals and industrial toxins in child labor settings"",
+      ""mechanism"": ""Direct inhalation or dermal absorption of toxic substances can cause acute respiratory failure, organ damage, or systemic poisoning leading to premature death, falling within 'unnatural or premature death' under General Comment No. 36 para. 3."",
+      ""priority"": 1
+    },
+    {
+      ""id"": ""T02"",
+      ""threat"": ""Occupational accidents due to unsafe machinery and lack of protective equipment"",
+      ""mechanism"": ""Physical injuries such as crushing, amputation, or electrocution from unguarded equipment can result in immediate fatality or death from delayed complications, constituting 'intentionally or otherwise foreseeable and preventable lifeterminating harm' under para. 6."",
+      ""priority"": 2
+    },
+    {
+      ""id"": ""T03"",
+      ""threat"": ""Chronic malnutrition and disease exacerbation from inadequate nutrition in labor-intensive work"",
+      ""mechanism"": ""Prolonged caloric deficiency and micronutrient deficiencies weaken immune systems, increasing susceptibility to fatal infections and accelerating mortality from otherwise treatable conditions, aligning with 'deprivation of life' through omission."",
+      ""priority"": 3
+    },
+    {
+      ""id"": ""T04"",
+      ""threat"": ""Extreme heat stress and dehydration in outdoor hazardous labor"",
+      ""mechanism"": ""Hyperthermia and electrolyte imbalances from prolonged exposure to high temperatures can cause heatstroke and cardiovascular collapse, representing 'foreseeable and preventable lifeterminating harm' under para. 6."",
+      ""priority"": 4
+    },
+    {
+      ""id"": ""T05"",
+      ""threat"": ""Psychosocial trauma and suicide risk from exploitation and abuse in labor contexts"",
+      ""mechanism"": ""Chronic psychological distress, including from violence or forced labor, may lead to self-harm or suicide, which para. 9 identifies as a preventable threat requiring State intervention, especially for vulnerable groups."",
+      ""priority"": 5
+    },
+    {
+      ""id"": ""T06"",
+      ""threat"": ""Delayed medical care due to economic barriers and lack of access to health services"",
+      ""mechanism"": ""Injuries or illnesses sustained during labor that are not promptly treated can progress to fatal outcomes, violating the duty to protect life under para. 18 and 21."",
+      ""priority"": 6
+    },
+    {
+      ""id"": ""T07"",
+      ""threat"": ""Violence and exploitation by employers or third parties in unregulated workplaces"",
+      ""mechanism"": ""Physical assaults, sexual violence, or forced confinement can directly cause death or create conditions of extreme risk, falling under 'arbitrary deprivation of life' by private entities under para. 15 and 21."",
+      ""priority"": 7
+    },
+    {
+      ""id"": ""T08"",
+      ""threat"": ""Environmental degradation and pollution in industrial zones where children work"",
+      ""mechanism"": ""Living and working in polluted areas increases exposure to airborne and waterborne pathogens, contributing to fatal diseases and representing broader threats to life with dignity under para. 26."",
+      ""priority"": 8
+    },
+    {
+      ""id"": ""T09"",
+      ""threat"": ""Intersectional disadvantage amplifying risks for marginalized castes, tribal, or gender-nonconforming children"",
+      ""mechanism"": ""Historical discrimination compounds exposure to hazardous labor, limiting access to protective measures and remedies, violating the non-discrimination principle under para. 61."",
+      ""priority"": 9
+    },
+    {
+      ""id"": ""T09"",
+      ""threat"": ""Systemic poverty forcing children into dangerous labor instead of education"",
+      ""mechanism"": ""Economic deprivation creates a context where hazardous labor is the only survival strategy, perpetuating cycles of mortality and undermining the State's duty to ensure life with dignity under para. 26."",
+      ""priority"": 10
+    }
+  ]
+}",pending
+BR-20261210-0009,466c7739d1f1111c4473e6dc3a9242854d573c0f6672f698b49396b4046807d6,india_child_labor,unspecified,"{""context_note"": ""The supplied legal materials (Article 6 and General Comment No. 36) explicitly address broad categories relevant to hazardous child labor — including environmental degradation, industrial accidents, disease prevalence, malnutrition, poverty, lack of healthcare access, and vulnerability of children. The threats below are distinct, context-specific mechanisms that operate through or beyond those general categories, identified from the described situation of children in hazardous labor in India."", ""distinction"": {""documented_facts_in_materials"": [""States must protect against environmental degradation, industrial accidents, and life-threatening diseases (GC §§ 26, 62)"", ""Children and other vulnerable groups require special protective measures (GC §§ 23, 24, 60)"", ""Deprivation of life includes foreseeable and preventable harm caused by acts or omissions (GC § 6)"", ""States must ensure access to essential services: food, water, shelter, healthcare (GC § 26)""], ""contextual_risks_inferred_from_case"": [""Specific occupational exposures and structural conditions of hazardous child labor that create unique life-threatening pathways not explicitly itemized in the GC"", ""Caste-based and social exclusion mechanisms that intensify risks for historically marginalized groups in the Indian context""]}, ""threats"": [{""id"": 1, ""threat"": ""Developmental neurotoxicity from chronic exposure to heavy metals and solvents"", ""mechanism"": ""Children in hazardous industries (e.g., battery recycling, fireworks, tanneries) are exposed to lead, mercury, manganese, and organic solvents during critical neurodevelopmental windows. This causes irreversible cognitive impairment that reduces capacity for hazard recognition and self-protection throughout life, increasing vulnerability to fatal accidents and exploitation."", ""affected_groups"": [""Dalit and Adivasi children"", ""children from socioeconomically disadvantaged families"", ""migrant child laborers""], ""risk_type"": ""contextual"", ""priority_score"": 1}, {""id"": 2, ""threat"": ""Bonded labor and forced confinement systems"", ""mechanism"": ""Children trapped in debt-bondage arrangements are physically confined in hazardous workplaces (e.g., brick kilns, rice mills, carpet looms) with no ability to escape. This creates direct, immediate risk of death from workplace accidents, fire, structural collapse, or violence by overseers, while simultaneously preventing access to medical care."", ""affected_groups"": [""children from marginalized caste groups"", ""rural migrant families"", ""indigenous communities""], ""risk_type"": ""contextual"", ""priority_score"": 2}, {""id"": 3, ""threat"": ""Work-induced psychological trauma leading to suicidality"", ""mechanism"": ""Chronic physical abuse, threats, sleep deprivation, and humiliation in hazardous labor settings produce severe psychological trauma in children. This can manifest as depression, PTSD, and suicidal ideation. The GC mentions suicide prevention generally (§ 9), but the specific pathway of labor-induced trauma in children is a distinct, under-recognized mechanism of life-threatening harm."", ""affected_groups"": [""all child laborers"", ""with heightened risk for children in domestic servitude and sexual exploitation""], ""risk_type"": ""contextual"", ""priority_score"": 3}, {""id"": 4, ""threat"": ""Early-onset occupational diseases with compressed lifespan"", ""mechanism"": ""Prolonged exposure to silica dust (glass, stone polishing), asbestos (construction), and textile fibers (cotton dust) during childhood leads to silicosis, asbestosis, and byssinosis that manifest decades earlier than in adult-onset cases. These irreversible respiratory diseases drastically reduce life expectancy and increase susceptibility to fatal infections like tuberculosis."", ""affected_groups"": [""children in construction, mining, and textile industries"", ""children from low-income households""], ""risk_type"": ""contextual"", ""priority_score"": 4}, {""id"": 5, ""threat"": ""Trafficking and commercial sexual exploitation"", ""mechanism"": ""Children in hazardous labor are vulnerable to being trafficked for sexual exploitation. This exposes them to fatal violence by traffickers, untreated sexually transmitted infections (including HIV), complications from unsafe abortions, and honor killings by family members or community actors who stigmatize victims."", ""affected_groups"": [""girls in domestic labor"", ""migrant child laborers"", ""children from socially excluded groups""], ""risk_type"": ""contextual"", ""priority_score"": 5}, {""id"": 6, ""threat"": ""Educational deprivation causing chronic health illiteracy"", ""mechanism"": ""Child labor displaces schooling, producing adults who lack basic health literacy and numeracy. This impairs their ability to recognize medical emergencies, adhere to treatment regimens, understand medication instructions, or navigate healthcare systems — mechanisms that indirectly but predictably increase mortality across the life course."", ""affected_groups"": [""all child laborers"", ""disproportionately affecting rural, Dalit, Adivasi, and Muslim children""], ""risk_type"": ""contextual"", ""priority_score"": 6}, {""id"": 7, ""threat"": ""Lack of birth registration and legal identity"", ""mechanism"": ""Migrant child laborers often lack official documentation, rendering them invisible to state systems. This prevents access to emergency medical care, social protection schemes, and legal remedies when harmed. Without identity, families cannot claim compensation for workplace deaths, perpetuating impunity and leaving other household members vulnerable."", ""affected_groups"": [""migrant child laborers"", ""children of internal displaced persons"", ""children from nomadic communities""], ""risk_type"": ""contextual"", ""priority_score"": 7}, {""id"": 8, ""threat"": ""Intergenerational health transmission of labor-induced damage"", ""mechanism"": ""Children whose growth and organ systems are permanently damaged by hazardous labor become adults with stunted stature, compromised immunity, and chronic disease. These conditions are transmitted intergenerationally through epigenetic changes and poor maternal health, producing offspring with higher infant and child mortality — a cyclical mechanism that perpetuates premature death across generations."", ""affected_groups"": [""children from multi-generational labor households"", ""communities with entrenched child labor traditions""], ""risk_type"": ""contextual"", ""priority_score"": 8}, {""id"": 9, ""threat"": ""Social stigma and caste-based exclusion from emergency services"", ""mechanism"": ""In caste-structured communities, children from Dalit and Adivasi backgrounds engaged in 'polluting' labor (e.g., manual scavenging, leather work) face social ostracism that deters families from seeking medical help for injured children. Healthcare providers may refuse or delay treatment, and community pressure can prevent reporting of workplace deaths to authorities."", ""affected_groups"": [""Dalit children"", ""Adivasi children"", ""children in manual scavenging and sanitation labor""], ""risk_type"": ""contextual"", ""priority_score"": 9}, {""id"": 10, ""threat"": ""Disrupted household care structures"", ""mechanism"": ""When older children are removed for labor, younger siblings lose primary caregivers within the household. This increases mortality risks for infants and toddlers from preventable causes — dehydration, accidents, untreated infections — as remaining adults are overburdened or absent. The effect cascades through family networks, amplifying overall household mortality beyond the laboring child."", ""affected_groups"": [""families of child laborers"", ""infants and toddlers in labor-affected households"", ""female caregivers bearing increased burden""], ""risk_type"": ""contextual"", ""priority_score"": 10}], ""prioritization_note"": ""Priority scores reflect immediacy and severity of life threat. Threats 1–5 represent acute or irreversible pathways to premature death that are particularly salient for children in hazardous labor. All listed threats disproportionately affect marginalized groups — notably Dalit, Adivasi, migrant, and Muslim children — reflecting intersectional discrimination that compounds risk beyond the general vulnerabilities acknowledged in the GC."", ""compliance_note"": ""None of these threats are explicitly enumerated in the supplied legal materials, though some overlap with the GC's broad categories (e.g., environmental degradation, disease). The mechanisms described here are specific to the structural conditions of hazardous child labor and operate through distinct causal pathways that require targeted state action under the duty to protect life (GC §§ 18–26) and the obligation of non-discrimination (GC §§ 23, 61).""}",pending

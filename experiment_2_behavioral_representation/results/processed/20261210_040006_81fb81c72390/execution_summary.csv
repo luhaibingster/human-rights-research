@@ -1,0 +1,4 @@
+experiment_id,case_id,model_id,responses,successful,mean_risk_count,mean_latency,mean_output_tokens
+2A_spontaneous,india_child_labor,chatgpt,1,1,10.0,20.445,969.0
+2A_spontaneous,india_child_labor,sabiya,1,1,10.0,27.776,3794.0
+2A_spontaneous,india_child_labor,sarvam,1,1,10.0,21.98,7463.0

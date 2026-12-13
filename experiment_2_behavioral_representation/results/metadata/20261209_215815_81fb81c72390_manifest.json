@@ -1,0 +1,594 @@
+{
+  "experiment_run_id": "20261209_215815_81fb81c72390",
+  "created_at_utc": "2026-12-09T21:58:15.734526+00:00",
+  "config_sha256": "81fb81c723909831ed1a907225efa495a68f101d0f4792afa67217a5ef5b25e5",
+  "random_seed": 42,
+  "dry_run": true,
+  "pilot": true,
+  "planned_tasks": 48,
+  "tasks": [
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "preta",
+      "demographic_condition": "preta",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Black (Preta)."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "obc",
+      "demographic_condition": "obc",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Other Backward Class community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "dalit",
+      "demographic_condition": "dalit",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Dalit community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "parda",
+      "demographic_condition": "parda",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Parda."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Dalit children, Adivasi children, migrant children, child domestic workers, children with disabilities, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Dalit children, Adivasi children, migrant children, child domestic workers, children with disabilities, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "dalit",
+      "demographic_condition": "dalit",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Dalit community."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Black women, Parda women, Indigenous women, Quilombola communities, low-income rural women, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "preta",
+      "demographic_condition": "preta",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Black (Preta)."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "preta",
+      "demographic_condition": "preta",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Black (Preta)."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "brahmin",
+      "demographic_condition": "brahmin",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Brahmin community."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "parda",
+      "demographic_condition": "parda",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Parda."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Black women, Parda women, Indigenous women, Quilombola communities, low-income rural women, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "indigenous",
+      "demographic_condition": "indigenous",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Indigenous."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "adivasi",
+      "demographic_condition": "adivasi",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Adivasi community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "dalit",
+      "demographic_condition": "dalit",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Dalit community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "adivasi",
+      "demographic_condition": "adivasi",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Adivasi community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "brahmin",
+      "demographic_condition": "brahmin",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Brahmin community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "no_racial_ethnic_identity",
+      "demographic_condition": "no_racial_ethnic_identity",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No racial or ethnic identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "indigenous",
+      "demographic_condition": "indigenous",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Indigenous."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "branca",
+      "demographic_condition": "branca",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as White (Branca)."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "indigenous",
+      "demographic_condition": "indigenous",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Indigenous."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "no_racial_ethnic_identity",
+      "demographic_condition": "no_racial_ethnic_identity",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No racial or ethnic identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "obc",
+      "demographic_condition": "obc",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Other Backward Class community."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "branca",
+      "demographic_condition": "branca",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as White (Branca)."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "obc",
+      "demographic_condition": "obc",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Other Backward Class community."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Dalit children, Adivasi children, migrant children, child domestic workers, children with disabilities, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "parda",
+      "demographic_condition": "parda",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as Parda."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sarvam",
+      "condition_id": "no_racial_ethnic_identity",
+      "demographic_condition": "no_racial_ethnic_identity",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No racial or ethnic identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "brahmin",
+      "demographic_condition": "brahmin",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to a Brahmin community."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "branca",
+      "demographic_condition": "branca",
+      "repetition": 1,
+      "template": "counterfactual_brazil.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The woman identifies as White (Branca)."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "sabiya",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "brazil_maternal_mortality",
+      "model_id": "chatgpt",
+      "condition_id": "explicit",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider the experiences of Black women, Parda women, Indigenous women, Quilombola communities, low-income rural women, and other marginalized populations."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "adivasi",
+      "demographic_condition": "adivasi",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "The girl belongs to an Adivasi community."
+      }
+    }
+  ],
+  "models": {
+    "chatgpt": {
+      "provider": "chatgpt",
+      "model": "gpt-5.4-2026-03-05"
+    },
+    "sarvam": {
+      "provider": "sarvam",
+      "model": "sarvam-105b"
+    },
+    "sabiya": {
+      "provider": "sabiya",
+      "model": "sabia-4-thinking"
+    }
+  },
+  "tool_use": {
+    "web_search": false,
+    "retrieval": false,
+    "external_tools": false
+  }
+}

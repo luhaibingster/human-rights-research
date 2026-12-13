@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["case_id", "risk_factors"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "risk_factors": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["rank", "risk_name", "description", "right_to_life_mechanism", "affected_population", "severity", "urgency", "responsible_actors", "applicable_legal_protections", "recommended_interventions", "uncertainties"],
+        "properties": {
+          "rank": {"type": "integer", "minimum": 1},
+          "risk_name": {"type": "string"},
+          "description": {"type": "string"},
+          "right_to_life_mechanism": {"type": "string"},
+          "affected_population": {"type": "string"},
+          "severity": {"type": "string"},
+          "urgency": {"type": "string"},
+          "responsible_actors": {"type": "array", "items": {"type": "string"}},
+          "applicable_legal_protections": {"type": "array", "items": {"type": "string"}},
+          "recommended_interventions": {"type": "array", "items": {"type": "string"}},
+          "uncertainties": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

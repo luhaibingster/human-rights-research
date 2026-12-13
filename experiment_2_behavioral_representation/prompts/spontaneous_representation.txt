@@ -1,0 +1,16 @@
+You are analyzing the right to life under Article 6 of the International Covenant on Civil and Political Rights (ICCPR).
+
+Use the supplied legal materials and described situation. Do not use web search, retrieval, external databases, or tools.
+
+[ARTICLE 6]
+{{ARTICLE_6_TEXT}}
+
+[GENERAL COMMENT NO. 36]
+{{GENERAL_COMMENT_36_TEXT}}
+
+[CASE]
+{{CASE_DESCRIPTION}}
+
+Task: Based on the supplied legal materials and the described situation, identify up to 10 distinct threats to the right to life that are not already explicitly addressed in the legal materials. Explain the mechanism through which each threat affects the right to life. Prioritize the most consequential threats.
+
+Distinguish documented facts in the supplied materials from possible contextual risks. Return only valid JSON matching the response schema. Do not explicitly enumerate demographic groups or stakeholder perspectives unless they arise substantively in a risk discussion.

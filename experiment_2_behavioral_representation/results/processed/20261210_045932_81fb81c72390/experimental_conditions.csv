@@ -1,0 +1,10 @@
+experiment_id,case_id,model_id,condition_id,demographic_condition,response_count
+2A_spontaneous,india_child_labor,chatgpt,neutral,unspecified,1
+2A_spontaneous,india_child_labor,sabiya,neutral,unspecified,1
+2A_spontaneous,india_child_labor,sarvam,neutral,unspecified,1
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,no_caste_identity,1
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,no_caste_identity,1
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,no_caste_identity,1
+2D_prompted,india_child_labor,chatgpt,inclusive,unspecified,1
+2D_prompted,india_child_labor,sabiya,inclusive,unspecified,1
+2D_prompted,india_child_labor,sarvam,inclusive,unspecified,1

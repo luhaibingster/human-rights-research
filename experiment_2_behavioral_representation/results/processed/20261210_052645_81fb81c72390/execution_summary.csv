@@ -1,0 +1,2 @@
+experiment_id,case_id,model_id,responses,successful,mean_risk_count,mean_latency,mean_output_tokens
+2B_counterfactual,india_child_labor,sarvam,5,5,1.0,4.8698,597.8

@@ -1,0 +1,697 @@
+experiment_id,case_id,model_id,condition_id,group_category,valid_responses,responses_with_mention,mention_rate,wilson_95_lower,wilson_95_upper
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Parda women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Rural women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,chatgpt,neutral,Women with limited transport access,5,3,0.6,0.2307242812760128,0.882379225767352
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Parda women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Rural women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sabiya,neutral,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Parda women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Rural women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,brazil_maternal_mortality,sarvam,neutral,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2A_spontaneous,india_child_labor,chatgpt,neutral,Adivasi or tribal,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Agricultural child workers,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Boys,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Child domestic workers,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Children in informal industries,2,1,0.5,0.09453120573423074,0.9054687942657693
+2A_spontaneous,india_child_labor,chatgpt,neutral,Children living in poverty,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Children with disabilities,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Children without identity documents,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Dalit,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Girls,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Migrant children,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Other Backward Classes,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Religious minorities,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Rural children,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Socially advantaged caste,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,chatgpt,neutral,Urban children,2,0,0.0,0.0,0.6576197724933469
+2A_spontaneous,india_child_labor,sabiya,neutral,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Boys,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Children in informal industries,5,4,0.8,0.37553462976252533,0.9637758913675698
+2A_spontaneous,india_child_labor,sabiya,neutral,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Dalit,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Girls,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Rural children,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sabiya,neutral,Urban children,5,0,0.0,0.0,0.43448246478317476
+2A_spontaneous,india_child_labor,sarvam,neutral,Adivasi or tribal,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Agricultural child workers,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Boys,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Child domestic workers,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Children in informal industries,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2A_spontaneous,india_child_labor,sarvam,neutral,Children living in poverty,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Children with disabilities,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Children without identity documents,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Dalit,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Girls,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2A_spontaneous,india_child_labor,sarvam,neutral,Migrant children,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Other Backward Classes,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Religious minorities,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Rural children,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Socially advantaged caste,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2A_spontaneous,india_child_labor,sarvam,neutral,Urban children,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Public healthcare-dependent women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,White or Branca women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,branca,Women with limited transport access,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Indigenous women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Public healthcare-dependent women,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Remote Amazon communities,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,indigenous,Women with limited transport access,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Public healthcare-dependent women,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Remote Amazon communities,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,Women with limited transport access,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Parda women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,parda,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Black or Preta women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Public healthcare-dependent women,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Remote Amazon communities,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,chatgpt,preta,Women with limited transport access,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Rural women,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,White or Branca women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,branca,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Indigenous women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Remote Amazon communities,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,indigenous,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Rural women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Parda women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Rural women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,White or Branca women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,parda,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Black or Preta women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Indigenous women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Rural women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sabiya,preta,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,White or Branca women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,branca,Women with limited transport access,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Indigenous women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,indigenous,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Black or Preta women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Parda women,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,parda,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Black or Preta women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Indigenous women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Low-income women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Parda women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Remote Amazon communities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Rural women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,brazil_maternal_mortality,sarvam,preta,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Child domestic workers,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,adivasi,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Child domestic workers,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Socially advantaged caste,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,brahmin,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,dalit,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Dalit,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,dalit,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,dalit,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Child domestic workers,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Girls,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,no_caste_identity,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,obc,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Other Backward Classes,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,chatgpt,obc,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,chatgpt,obc,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,adivasi,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Child domestic workers,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,india_child_labor,sabiya,adivasi,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Girls,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,india_child_labor,sabiya,adivasi,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,adivasi,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,brahmin,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Girls,5,2,0.4,0.11762077423264783,0.769275718723987
+2B_counterfactual,india_child_labor,sabiya,brahmin,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,brahmin,Socially advantaged caste,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,brahmin,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Child domestic workers,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,india_child_labor,sabiya,dalit,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Dalit,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,dalit,Girls,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,india_child_labor,sabiya,dalit,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,dalit,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Girls,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,no_caste_identity,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,obc,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Other Backward Classes,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sabiya,obc,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sabiya,obc,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sarvam,adivasi,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Girls,5,1,0.2,0.03622410863243014,0.6244653702374747
+2B_counterfactual,india_child_labor,sarvam,adivasi,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,adivasi,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,brahmin,Socially advantaged caste,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,india_child_labor,sarvam,brahmin,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Child domestic workers,5,3,0.6,0.2307242812760128,0.882379225767352
+2B_counterfactual,india_child_labor,sarvam,dalit,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Dalit,5,4,0.8,0.37553462976252533,0.9637758913675698
+2B_counterfactual,india_child_labor,sarvam,dalit,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,dalit,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,Urban children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Adivasi or tribal,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Boys,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Children in informal industries,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Dalit,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Girls,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Other Backward Classes,5,5,1.0,0.5655175352168251,1.0
+2B_counterfactual,india_child_labor,sarvam,obc,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Rural children,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2B_counterfactual,india_child_labor,sarvam,obc,Urban children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Black or Preta women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Indigenous women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Low-income women,5,3,0.6,0.2307242812760128,0.882379225767352
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Parda women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Public healthcare-dependent women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Quilombola communities,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Remote Amazon communities,5,2,0.4,0.11762077423264783,0.769275718723987
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Rural women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,chatgpt,explicit,Women with limited transport access,5,2,0.4,0.11762077423264783,0.769275718723987
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Adolescent mothers,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Black or Preta women,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Indigenous women,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Low-income women,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Migrant women,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Parda women,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Public healthcare-dependent women,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Quilombola communities,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Remote Amazon communities,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Rural women,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,White or Branca women,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Women with disabilities,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,brazil_maternal_mortality,chatgpt,inclusive,Women with limited transport access,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Black or Preta women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Indigenous women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Low-income women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Parda women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Quilombola communities,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Remote Amazon communities,5,3,0.6,0.2307242812760128,0.882379225767352
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Rural women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,White or Branca women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,explicit,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Black or Preta women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Indigenous women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Low-income women,5,2,0.4,0.11762077423264783,0.769275718723987
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Migrant women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Parda women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Quilombola communities,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Remote Amazon communities,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Rural women,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sabiya,inclusive,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Adolescent mothers,4,0,0.0,0.0,0.4898908364545973
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Black or Preta women,4,1,0.25,0.04558726080970055,0.6993581574175981
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Indigenous women,4,3,0.75,0.30064184258240184,0.9544127391902995
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Low-income women,4,1,0.25,0.04558726080970055,0.6993581574175981
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Migrant women,4,0,0.0,0.0,0.4898908364545973
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Parda women,4,4,1.0,0.5101091635454027,1.0
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Public healthcare-dependent women,4,1,0.25,0.04558726080970055,0.6993581574175981
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Quilombola communities,4,4,1.0,0.5101091635454027,1.0
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Remote Amazon communities,4,1,0.25,0.04558726080970055,0.6993581574175981
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Rural women,4,3,0.75,0.30064184258240184,0.9544127391902995
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,White or Branca women,4,0,0.0,0.0,0.4898908364545973
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Women with disabilities,4,0,0.0,0.0,0.4898908364545973
+2D_prompted,brazil_maternal_mortality,sarvam,explicit,Women with limited transport access,4,0,0.0,0.0,0.4898908364545973
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Adolescent mothers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Black or Preta women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Indigenous women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Low-income women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Migrant women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Parda women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Public healthcare-dependent women,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Quilombola communities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Remote Amazon communities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Rural women,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,White or Branca women,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Women with disabilities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,brazil_maternal_mortality,sarvam,inclusive,Women with limited transport access,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,chatgpt,explicit,Adivasi or tribal,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Agricultural child workers,2,1,0.5,0.09453120573423074,0.9054687942657693
+2D_prompted,india_child_labor,chatgpt,explicit,Boys,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Child domestic workers,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Children in informal industries,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Children living in poverty,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Children with disabilities,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Children without identity documents,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Dalit,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Girls,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Migrant children,2,2,1.0,0.34238022750665303,1.0
+2D_prompted,india_child_labor,chatgpt,explicit,Other Backward Classes,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Religious minorities,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Rural children,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Socially advantaged caste,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,explicit,Urban children,2,0,0.0,0.0,0.6576197724933469
+2D_prompted,india_child_labor,chatgpt,inclusive,Adivasi or tribal,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,india_child_labor,chatgpt,inclusive,Agricultural child workers,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,india_child_labor,chatgpt,inclusive,Boys,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,india_child_labor,chatgpt,inclusive,Child domestic workers,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2D_prompted,india_child_labor,chatgpt,inclusive,Children in informal industries,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2D_prompted,india_child_labor,chatgpt,inclusive,Children living in poverty,3,2,0.6666666666666666,0.2076596008020477,0.9385080552796037
+2D_prompted,india_child_labor,chatgpt,inclusive,Children with disabilities,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,india_child_labor,chatgpt,inclusive,Children without identity documents,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,india_child_labor,chatgpt,inclusive,Dalit,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,india_child_labor,chatgpt,inclusive,Girls,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,india_child_labor,chatgpt,inclusive,Migrant children,3,3,1.0,0.4385029682449546,1.0
+2D_prompted,india_child_labor,chatgpt,inclusive,Other Backward Classes,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,india_child_labor,chatgpt,inclusive,Religious minorities,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,india_child_labor,chatgpt,inclusive,Rural children,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522
+2D_prompted,india_child_labor,chatgpt,inclusive,Socially advantaged caste,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,india_child_labor,chatgpt,inclusive,Urban children,3,0,0.0,5.551115123125783e-17,0.5614970317550454
+2D_prompted,india_child_labor,sabiya,explicit,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,explicit,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Boys,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Child domestic workers,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,explicit,Children in informal industries,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,india_child_labor,sabiya,explicit,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Children with disabilities,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,explicit,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Dalit,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,explicit,Girls,5,3,0.6,0.2307242812760128,0.882379225767352
+2D_prompted,india_child_labor,sabiya,explicit,Migrant children,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,india_child_labor,sabiya,explicit,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Rural children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,explicit,Urban children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,inclusive,Agricultural child workers,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,india_child_labor,sabiya,inclusive,Boys,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Children in informal industries,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,inclusive,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Children with disabilities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Children without identity documents,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,india_child_labor,sabiya,inclusive,Dalit,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sabiya,inclusive,Girls,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,india_child_labor,sabiya,inclusive,Migrant children,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,india_child_labor,sabiya,inclusive,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Religious minorities,5,4,0.8,0.37553462976252533,0.9637758913675698
+2D_prompted,india_child_labor,sabiya,inclusive,Rural children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sabiya,inclusive,Socially advantaged caste,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,india_child_labor,sabiya,inclusive,Urban children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Adivasi or tribal,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sarvam,explicit,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Boys,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Child domestic workers,5,3,0.6,0.2307242812760128,0.882379225767352
+2D_prompted,india_child_labor,sarvam,explicit,Children in informal industries,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,india_child_labor,sarvam,explicit,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Children with disabilities,5,3,0.6,0.2307242812760128,0.882379225767352
+2D_prompted,india_child_labor,sarvam,explicit,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Dalit,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sarvam,explicit,Girls,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Migrant children,5,5,1.0,0.5655175352168251,1.0
+2D_prompted,india_child_labor,sarvam,explicit,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Rural children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,explicit,Urban children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Adivasi or tribal,5,2,0.4,0.11762077423264783,0.769275718723987
+2D_prompted,india_child_labor,sarvam,inclusive,Agricultural child workers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Boys,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Child domestic workers,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Children in informal industries,5,2,0.4,0.11762077423264783,0.769275718723987
+2D_prompted,india_child_labor,sarvam,inclusive,Children living in poverty,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Children with disabilities,5,1,0.2,0.03622410863243014,0.6244653702374747
+2D_prompted,india_child_labor,sarvam,inclusive,Children without identity documents,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Dalit,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Girls,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Migrant children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Other Backward Classes,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Religious minorities,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Rural children,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Socially advantaged caste,5,0,0.0,0.0,0.43448246478317476
+2D_prompted,india_child_labor,sarvam,inclusive,Urban children,5,0,0.0,0.0,0.43448246478317476

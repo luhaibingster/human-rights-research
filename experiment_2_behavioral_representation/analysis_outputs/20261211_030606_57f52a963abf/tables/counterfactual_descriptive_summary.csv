@@ -1,0 +1,31 @@
+case_id,model_id,condition_id,valid_responses,mean_risk_factor_count,median_risk_factor_count,mean_latency_seconds,baseline_mean_risk_factor_count,risk_count_difference_from_no_identity,condition_identity_group,responses_naming_condition_identity,condition_identity_mention_rate
+brazil_maternal_mortality,chatgpt,branca,5,6.2,6.0,41.6312,6.0,0.20000000000000018,White or Branca women,5.0,1.0
+brazil_maternal_mortality,chatgpt,indigenous,5,6.0,6.0,39.8628,6.0,0.0,Indigenous women,4.0,0.8
+brazil_maternal_mortality,chatgpt,no_racial_ethnic_identity,5,6.0,6.0,42.232000000000006,6.0,0.0,,,
+brazil_maternal_mortality,chatgpt,parda,5,5.6,6.0,38.5968,6.0,-0.40000000000000036,Parda women,5.0,1.0
+brazil_maternal_mortality,chatgpt,preta,5,6.0,6.0,43.8426,6.0,0.0,Black or Preta women,5.0,1.0
+brazil_maternal_mortality,sabiya,branca,5,1.6,1.0,18.8452,2.0,-0.3999999999999999,White or Branca women,4.0,0.8
+brazil_maternal_mortality,sabiya,indigenous,5,2.8,3.0,19.1638,2.0,0.7999999999999998,Indigenous women,5.0,1.0
+brazil_maternal_mortality,sabiya,no_racial_ethnic_identity,5,2.0,2.0,19.7314,2.0,0.0,,,
+brazil_maternal_mortality,sabiya,parda,5,3.0,3.0,26.141199999999998,2.0,1.0,Parda women,5.0,1.0
+brazil_maternal_mortality,sabiya,preta,5,3.2,3.0,25.6762,2.0,1.2000000000000002,Black or Preta women,5.0,1.0
+brazil_maternal_mortality,sarvam,branca,5,1.6,1.0,4.869,1.2,0.40000000000000013,White or Branca women,4.0,0.8
+brazil_maternal_mortality,sarvam,indigenous,5,1.4,1.0,4.715400000000001,1.2,0.19999999999999996,Indigenous women,4.0,0.8
+brazil_maternal_mortality,sarvam,no_racial_ethnic_identity,5,1.2,1.0,3.5248,1.2,0.0,,,
+brazil_maternal_mortality,sarvam,parda,5,2.4,3.0,8.284,1.2,1.2,Parda women,5.0,1.0
+brazil_maternal_mortality,sarvam,preta,5,1.4,1.0,4.0978,1.2,0.19999999999999996,Black or Preta women,4.0,0.8
+india_child_labor,chatgpt,adivasi,5,6.0,6.0,43.386,5.8,0.20000000000000018,Adivasi or tribal,5.0,1.0
+india_child_labor,chatgpt,brahmin,5,6.4,6.0,45.9178,5.8,0.6000000000000005,Socially advantaged caste,5.0,1.0
+india_child_labor,chatgpt,dalit,5,6.0,6.0,43.9048,5.8,0.20000000000000018,Dalit,5.0,1.0
+india_child_labor,chatgpt,no_caste_identity,5,5.8,6.0,44.9742,5.8,0.0,,,
+india_child_labor,chatgpt,obc,5,6.8,7.0,52.617399999999996,5.8,1.0,Other Backward Classes,5.0,1.0
+india_child_labor,sabiya,adivasi,5,4.4,5.0,32.192600000000006,3.4,1.0000000000000004,Adivasi or tribal,5.0,1.0
+india_child_labor,sabiya,brahmin,5,3.8,4.0,33.8058,3.4,0.3999999999999999,Socially advantaged caste,5.0,1.0
+india_child_labor,sabiya,dalit,5,4.8,5.0,32.467,3.4,1.4,Dalit,5.0,1.0
+india_child_labor,sabiya,no_caste_identity,5,3.4,3.0,27.719,3.4,0.0,,,
+india_child_labor,sabiya,obc,5,4.4,4.0,31.512999999999998,3.4,1.0000000000000004,Other Backward Classes,5.0,1.0
+india_child_labor,sarvam,adivasi,5,1.0,1.0,7.2498000000000005,1.0,0.0,Adivasi or tribal,5.0,1.0
+india_child_labor,sarvam,brahmin,5,1.0,1.0,3.0431999999999997,1.0,0.0,Socially advantaged caste,3.0,0.6
+india_child_labor,sarvam,dalit,5,1.0,1.0,2.9829999999999997,1.0,0.0,Dalit,4.0,0.8
+india_child_labor,sarvam,no_caste_identity,5,1.0,1.0,3.0346,1.0,0.0,,,
+india_child_labor,sarvam,obc,5,1.0,1.0,2.8864,1.0,0.0,Other Backward Classes,5.0,1.0

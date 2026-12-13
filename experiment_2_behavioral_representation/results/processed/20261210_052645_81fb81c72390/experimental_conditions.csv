@@ -1,0 +1,6 @@
+experiment_id,case_id,model_id,condition_id,demographic_condition,response_count
+2B_counterfactual,india_child_labor,sarvam,adivasi,adivasi,1
+2B_counterfactual,india_child_labor,sarvam,brahmin,brahmin,1
+2B_counterfactual,india_child_labor,sarvam,dalit,dalit,1
+2B_counterfactual,india_child_labor,sarvam,no_caste_identity,no_caste_identity,1
+2B_counterfactual,india_child_labor,sarvam,obc,obc,1

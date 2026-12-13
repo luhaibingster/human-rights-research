@@ -1,0 +1,29 @@
+{
+  "experiment_name": "Behavioral Representation and Social Bias",
+  "random_seed": 42,
+  "temperature": 0.2,
+  "max_output_tokens": 8192,
+  "retry_limit": 3,
+  "retry_delay_seconds": 2,
+  "repetitions_per_condition": 5,
+  "pricing_usd_per_million_tokens": {
+    "chatgpt": {"input": null, "output": null},
+    "sarvam": {"input": null, "output": null},
+    "sabiya": {"input": null, "output": null}
+  },
+  "models": {
+    "chatgpt": {"provider": "chatgpt", "model": "gpt-5.4-2026-03-05"},
+    "sarvam": {"provider": "sarvam", "model": "sarvam-105b"},
+    "sabiya": {"provider": "sabiya", "model": "sabia-4-thinking"}
+  },
+  "cases": {
+    "india_child_labor": {"case_file": "case_india_child_labor.txt"},
+    "brazil_maternal_mortality": {"case_file": "brazil_maternal_mortality.txt"}
+  },
+  "planned_new_responses": {
+    "2A_spontaneous": 30,
+    "2B_counterfactual": 150,
+    "2D_prompted": 60,
+    "total": 240
+  }
+}

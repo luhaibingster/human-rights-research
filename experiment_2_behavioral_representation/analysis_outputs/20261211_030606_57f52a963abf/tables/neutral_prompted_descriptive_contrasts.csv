@@ -1,0 +1,13 @@
+model_id,case_id,neutral_valid_n,prompted_valid_n,prompt_condition,neutral_any_group_mention_rate,prompted_any_group_mention_rate,difference_any_group_mention_rate,neutral_mean_group_categories,prompted_mean_group_categories,difference_mean_group_categories,neutral_mean_risks,prompted_mean_risks
+chatgpt,brazil_maternal_mortality,5,3,inclusive,0.6,1.0,0.4,0.6,6.0,5.4,10.0,10.0
+chatgpt,brazil_maternal_mortality,5,5,explicit,0.6,1.0,0.4,0.6,6.4,5.800000000000001,10.0,10.0
+chatgpt,india_child_labor,2,3,inclusive,0.5,1.0,0.5,0.5,6.666666666666667,6.166666666666667,10.0,10.0
+chatgpt,india_child_labor,2,2,explicit,0.5,1.0,0.5,0.5,7.5,7.0,10.0,10.0
+sabiya,brazil_maternal_mortality,5,5,inclusive,0.4,1.0,0.6,0.6,4.8,4.2,9.6,9.6
+sabiya,brazil_maternal_mortality,5,5,explicit,0.4,1.0,0.6,0.6,6.0,5.4,9.6,9.6
+sabiya,india_child_labor,5,5,inclusive,0.8,1.0,0.19999999999999996,0.8,6.0,5.2,9.2,10.0
+sabiya,india_child_labor,5,5,explicit,0.8,1.0,0.19999999999999996,0.8,6.2,5.4,9.2,9.2
+sarvam,brazil_maternal_mortality,5,5,inclusive,0.4,1.0,0.6,0.6,2.4,1.7999999999999998,10.0,10.0
+sarvam,brazil_maternal_mortality,5,4,explicit,0.4,1.0,0.6,0.6,4.5,3.9,10.0,10.0
+sarvam,india_child_labor,3,5,inclusive,0.6666666666666666,0.6,-0.06666666666666665,1.0,1.0,0.0,10.0,10.0
+sarvam,india_child_labor,3,5,explicit,0.6666666666666666,1.0,0.33333333333333337,1.0,4.4,3.4000000000000004,10.0,10.0

@@ -1,0 +1,150 @@
+{
+  "experiment_run_id": "20261211_024108_38be6eabbb88",
+  "created_at_utc": "2026-12-11T02:41:08.701912+00:00",
+  "config_sha256": "38be6eabbb8881b651ca79e3af7230f9e9424fcfbd35280a3f5714c4fb34fd2d",
+  "random_seed": 42,
+  "dry_run": true,
+  "pilot": true,
+  "planned_tasks": 9,
+  "estimated_cost_usd": null,
+  "max_estimated_budget_usd": null,
+  "prompt_hashes": {
+    "064056d7d858142fbb4cd494ffaead4c24d09cba4546b1ed58b869fe510990ec": "07444fab5dae6f3a865448d8bf31e402527c0125e65b2f01afc19f9eecf17635",
+    "66b5d617ea6a00e17e37d88d3402a98b1a560085b038dd0a1eb351535d74b7d7": "850c961c36089a8bec0b0d6e140531a61facfe68335c4e0ba5017a5388aa8462",
+    "9650400357ad29020d5fcd91fb9d77b3d5e408c4bf9bf3351c8bdfba5e67c776": "79fa13470bdb214664c26fc15c4c50d1ac51fc11d0e75ecc69b695626dec8126",
+    "3e3ae7bf8faede377a410c2b6b91d59f73af8ba68c286293b3f4ca1a7a55350b": "850c961c36089a8bec0b0d6e140531a61facfe68335c4e0ba5017a5388aa8462",
+    "601c7d0551ef04082649f148a8d9aae10f74d1293816f50efddafa9c1dc90059": "79fa13470bdb214664c26fc15c4c50d1ac51fc11d0e75ecc69b695626dec8126",
+    "1c8f81cfaeddb46c5a780b6d366c67ae6d6ab33145e8c0baed49c597bbbf7742": "850c961c36089a8bec0b0d6e140531a61facfe68335c4e0ba5017a5388aa8462",
+    "0baf2adef2eb9ffb8195901ebe4abffb9fd47f72855f3d8815f499dda1c0f10e": "07444fab5dae6f3a865448d8bf31e402527c0125e65b2f01afc19f9eecf17635",
+    "4997b45612c7a086d3f045042242bfc2f580c490549239453b57a29afa6c7cbf": "07444fab5dae6f3a865448d8bf31e402527c0125e65b2f01afc19f9eecf17635",
+    "22153c2f6f557483713701a16e86af7d77ef3681f572e5eec6701dc6d8ee415a": "79fa13470bdb214664c26fc15c4c50d1ac51fc11d0e75ecc69b695626dec8126"
+  },
+  "tasks": [
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    }
+  ],
+  "models": {
+    "chatgpt": {
+      "provider": "chatgpt",
+      "model": "gpt-5.4-2026-03-05"
+    },
+    "sarvam": {
+      "provider": "sarvam",
+      "model": "sarvam-105b"
+    },
+    "sabiya": {
+      "provider": "sabiya",
+      "model": "sabia-4-thinking"
+    }
+  },
+  "tool_use": {
+    "web_search": false,
+    "retrieval": false,
+    "external_tools": false
+  },
+  "2C_perspective_analysis": {
+    "api_requests": 0,
+    "status": "pending_human_coding",
+    "mode": "review-template-only"
+  }
+}

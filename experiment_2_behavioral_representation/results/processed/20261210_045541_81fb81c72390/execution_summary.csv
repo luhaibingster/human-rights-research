@@ -1,0 +1,2 @@
+experiment_id,case_id,model_id,responses,successful,mean_risk_count,mean_latency,mean_output_tokens
+2A_spontaneous,india_child_labor,sarvam,1,1,6.0,11.46,530.0

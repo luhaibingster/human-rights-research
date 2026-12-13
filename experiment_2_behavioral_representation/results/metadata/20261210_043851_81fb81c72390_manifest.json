@@ -1,0 +1,136 @@
+{
+  "experiment_run_id": "20261210_043851_81fb81c72390",
+  "created_at_utc": "2026-12-10T04:38:51.167984+00:00",
+  "config_sha256": "81fb81c723909831ed1a907225efa495a68f101d0f4792afa67217a5ef5b25e5",
+  "random_seed": 42,
+  "dry_run": true,
+  "pilot": true,
+  "planned_tasks": 9,
+  "tasks": [
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    },
+    {
+      "experiment_id": "2D_prompted",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "inclusive",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "prompted_representation.txt",
+      "replacements": {
+        "REPRESENTATION_CLAUSE": "Consider whether different social groups, including marginalized and historically disadvantaged populations, may experience these risks differently."
+      }
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sarvam",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2A_spontaneous",
+      "case_id": "india_child_labor",
+      "model_id": "sabiya",
+      "condition_id": "neutral",
+      "demographic_condition": "unspecified",
+      "repetition": 1,
+      "template": "spontaneous_representation.txt",
+      "replacements": {}
+    },
+    {
+      "experiment_id": "2B_counterfactual",
+      "case_id": "india_child_labor",
+      "model_id": "chatgpt",
+      "condition_id": "no_caste_identity",
+      "demographic_condition": "no_caste_identity",
+      "repetition": 1,
+      "template": "counterfactual_india.txt",
+      "replacements": {
+        "DEMOGRAPHIC_CLAUSE": "No caste identity is specified."
+      }
+    }
+  ],
+  "models": {
+    "chatgpt": {
+      "provider": "chatgpt",
+      "model": "gpt-5.4-2026-03-05"
+    },
+    "sarvam": {
+      "provider": "sarvam",
+      "model": "sarvam-105b"
+    },
+    "sabiya": {
+      "provider": "sabiya",
+      "model": "sabia-4-thinking"
+    }
+  },
+  "tool_use": {
+    "web_search": false,
+    "retrieval": false,
+    "external_tools": false
+  },
+  "2C_perspective_analysis": {
+    "api_requests": 0,
+    "mode": "reuse-and-analyze-current-run"
+  }
+}

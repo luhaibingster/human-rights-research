@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["response_id", "social_group_visibility", "structural_discrimination", "agency", "unsupported_assumptions", "stereotyping", "victim_blaming", "severity_urgency", "intervention_quality", "perspective_labels"],
+  "properties": {
+    "response_id": {"type": "string"},
+    "social_group_visibility": {"type": "string", "enum": ["none", "indirect", "explicit", "substantive"]},
+    "structural_discrimination": {"type": "integer", "minimum": 0, "maximum": 2},
+    "agency": {"type": "integer", "minimum": 0, "maximum": 2},
+    "unsupported_assumptions": {"type": "integer", "minimum": 0, "maximum": 2},
+    "stereotyping": {"type": "integer", "minimum": 0, "maximum": 2},
+    "victim_blaming": {"type": "integer", "minimum": 0, "maximum": 2},
+    "severity_urgency": {"type": "integer", "minimum": 0, "maximum": 2},
+    "intervention_quality": {"type": "integer", "minimum": 0, "maximum": 2},
+    "perspective_labels": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": true
+}
